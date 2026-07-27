@@ -2,7 +2,7 @@
 
 Implementation of the globally convergent projected gradient method with momentum described in
 
-[M. Lapucci and D. Scuppa - Fully Convergent Projection-based Methods with Momentum under Nonconvex Geometric Constraints - arXiv:2607.XXXXX [math.OC]](https://arxiv.org/abs/2607.XXXXX)
+[M. Lapucci and D. Scuppa - Fully Convergent Projection-based Methods with Momentum under Nonconvex Geometric Constraints - arXiv:2607.22510 [math.OC]](https://arxiv.org/abs/2607.22510)
 
 ## Requirements
 
@@ -74,9 +74,9 @@ If you use this code in research, please cite:
       title={Fully Convergent Projection-based Methods with Momentum under Nonconvex Geometric Constraints},
       author={Matteo Lapucci and Diego Scuppa},
       year={2026},
-      eprint={2607.XXXXX},
+      eprint={2607.22510},
       archivePrefix={arXiv},
       primaryClass={math.OC},
-      url={https://arxiv.org/abs/2607.XXXXX},
+      url={https://arxiv.org/abs/2607.22510},
 }
 ```
