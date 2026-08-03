@@ -6,191 +6,177 @@ from utils import sigmoid
 
 
 class Problem:
-    ''' "Abstract" class for problems '''
+    '''Abstract base class for optimization problems.'''
     
     def __init__(self):
         
-        # set starting solution with default one
+        # Initialize the starting point using the problem-specific default.
         self.x0 = self.default_x0()
 
     def f(self, x):
-        '''objective function'''
+        '''Objective function.'''
         
-        # abstract method
+        # Abstract method.
         pass
-
 
     def grad_f(self, x):
-        '''gradient of objective function'''
+        '''Gradient of the objective function.'''
         
-        # abstract method
+        # Abstract method.
         pass
 
-
     def dist_D(self, x):
-        '''compute distance from x to difficult set D'''
+        '''Distance from x to the difficult set D.'''
         
-        # abstract method
+        # Abstract method.
         pass
 
     def get_x0(self):
-        '''getter function for starting solution'''
+        '''Return a copy of the starting point.'''
         
         return np.copy(self.x0)
     
     def default_x0(self):
-        '''return default starting solution for the problem'''
+        '''Return the default starting point for the problem.'''
         
-        # abstract method
+        # Abstract method.
         pass
     
     def set_x0(self,x):
-        '''set new starting solution'''
+        '''Set a new starting point.'''
         
         self.x0 = np.copy(x)
 
     def proj_D(self, x):
-        '''projection operator onto difficult set D'''
+        '''Projection operator onto the difficult set D.'''
         
-        # abstract method
+        # Abstract method.
         pass
 
     def dist(self, x, y):
-        '''distance between to points in variables space'''
+        '''Distance between two points in the variable space.'''
         
-        # distance is computed based on norm of variables spaces, specified in self.norm function 
+        # The distance follows the norm defined by self.norm.
         return self.norm(x-y)
 
     def norm(self, x):
-        '''compute norm of point in variable space'''
+        '''Norm in the variable space.'''
         
-        # default norm is Euclidean norm for vectors, Frobenius for matrices 
+        # Default to the Euclidean norm for vectors and the Frobenius norm for matrices.
         return np.linalg.norm(x)
 
     def inner_prod(self, x, y):
-        '''compute inner product of two points in variables space'''
+        '''Inner product of two points in the variable space.'''
         
-        # abstract method
+        # Abstract method.
         pass
 
     
-
 class VectorProblem(Problem):
-    ''' "Abstract" class for problems with 1-D vectors variables'''
+    '''Abstract base class for problems with vector-valued variables.'''
     
     def __init__(self):
         super().__init__()
 
-
     def inner_prod(self, x,y):
-        '''inner product in vector space'''
+        '''Inner product in a vector space.'''
         
-        # standard dot product
+        # Standard dot product.
         return np.dot(x,y)
 
 
-
-
 class MatrixProblem(Problem):
-    ''' "Abstract" class for problems with matrix variables'''
+    '''Abstract base class for problems with matrix-valued variables.'''
     
     def __init__(self):
         super().__init__()
 
     def inner_prod(self, x,y):
-        '''compute Frobenius inner product'''
+        '''Frobenius inner product.'''
         
         return np.dot(x.flatten(),y.flatten())
 
     
-
-
 class CardConstrProblem(VectorProblem):
-    '''Sparsity constrained optimization problems'''
+    '''Optimization problems with sparsity constraints.'''
     
     def __init__(self, s):
         super().__init__()
         
-        # bound of carsinality constraint
+        # Sparsity level of the cardinality constraint.
         self.s = s
 
-
     def l0(self,x, threshold=1e-6):
-        '''compute l0 norm of vector x; variables such that |x_i|<threshold are considered zero'''
+        '''Compute the l0 norm of x using a small zero threshold.'''
         
         return np.sum(np.abs(x) > threshold)
 
-
-
     def proj_D(self, x):
-        '''projection onto the sparse set; set to zero the n-s smallest components in absolute value'''
+        '''Projection onto the sparse set.
+
+        The smallest n-s entries in absolute value are set to zero.
+        '''
         
-        # number of problem variables
+        # Number of variables.
         n = x.shape[0]
         
-        #number of variables to be set to zero
+        # Number of entries to remove.
         n_zeros = n - self.s
         
-        # initialize projection as zeros
+        # Start from the zero vector and keep only the largest entries.
         new_x = np.zeros(n)
         
-        # partition variables vector in two groups: last n-s indices denote largest variables in absoulte value
+        # Partition the indices so that the largest entries come last.
         indices = np.argpartition(np.abs(x), n_zeros)
         
-        # largest variables keep the value as the original point
+        # Preserve the largest entries and zero out the rest.
         new_x[indices[n_zeros:]] = x[indices[n_zeros:]]
         
-        #return projection
+        # Return the projected vector.
         return new_x
 
 
-
-
 class SparseQuadraticProblem(CardConstrProblem):
-    '''Quadratic problem with sparsity constraints'''
+    '''Quadratic problem with sparsity constraints.'''
     
     def __init__(self, s, Q, c, lam=1):
         
-        # Hessian matrix
+        # Hessian matrix.
         self.Q  = Q
         
-        #linear coefficients
+        # Linear coefficients.
         self.c = c
         
-        # trade-off coefficient
+        # Trade-off coefficient.
         self.lam = lam
         
         super().__init__(s)
         
-
-
     def f(self, x):
-        '''compute 1/2 x^TQx + lambda*c^Tx'''
+        '''Compute 1/2 x^T Q x + lambda * c^T x.'''
         
         return 0.5*np.dot(x, np.matmul(self.Q,x)) + self.lam*np.dot(x,self.c)
 
-
     def grad_f(self, x):
-        '''gradient of f is given by Qx + lambda*c'''
+        '''Gradient of f: Qx + lambda * c.'''
         
         return np.matmul(self.Q,x) + self.lam*self.c
 
     def default_x0(self):
-        '''default starting solution is the origin'''
+        '''Default starting point is the origin.'''
         
         return np.zeros(len(self.c))
-
     
 
 class SparseLogisticRegression(CardConstrProblem):
-    '''Logistic regression with sparsity constraints'''
+    '''Logistic regression with sparsity constraints.'''
     
     def __init__(self, s, X, y, w0=None):
         
-        # Data matrix
+        # Data matrix.
         self.X  = X
         
-        # Labels vector
+        # Labels vector.
         self.y = y
 
         self.w0 = w0
@@ -200,18 +186,20 @@ class SparseLogisticRegression(CardConstrProblem):
         
 
     def f(self, w):
-        '''mean logistic loss computed in a numerically stable way.
-        Compute the two branches separately to prevent overflow from
-        evaluating both exponentials simultaneously.'''
+        '''Mean logistic loss computed in a numerically stable way.
+
+        The two branches are evaluated separately to avoid overflow from
+        computing both exponentials on the full vector.
+        '''
         z = -self.y * (self.X @ w)
         
         loss = np.empty_like(z)
         pos = z > 0
-        # branch where z>0: log(1+exp(z)) = log(exp(z)(1+exp(-z))) = z + log1p(exp(-z))
+        # For z > 0: log(1 + exp(z)) = z + log1p(exp(-z)).
         if np.any(pos):
             zp = z[pos]
             loss[pos] = zp + np.log1p(np.exp(-zp))
-        # branch where z<=0: log(1+exp(z)) = log1p(exp(z))
+        # For z <= 0: log(1 + exp(z)) = log1p(exp(z)).
         if np.any(~pos):
             zn = z[~pos]
             loss[~pos] = np.log1p(np.exp(zn))
@@ -219,42 +207,40 @@ class SparseLogisticRegression(CardConstrProblem):
         return np.mean(loss)
 
     def grad_f(self, w):
-        '''gradient of the logistic regression problem.
-        Uses stable sigmoid implementation from utils to avoid overflow.'''
+        '''Gradient of the logistic regression objective.
+
+        Uses the stable sigmoid implementation from utils to avoid overflow.
+        '''
         d = self.X.shape[0]
         z = -self.y * (self.X @ w)
         frac = (-self.y) * sigmoid(z)
         return (self.X.T @ frac) / d
 
     def default_x0(self):
-        '''default starting solution is the origin'''
-        # number of features is second dimension of X
+        '''Default starting point is the origin.'''
+        # The number of features is the second dimension of X.
         if self.w0 is not None:
             return  self.proj_D(self.w0)
         else:
             return np.zeros(self.X.shape[1])
 
 
-
-
 class LowRankProblem(MatrixProblem):
-    '''Matrix optimization problem with low-rank constraints'''
+    '''Matrix optimization problem with low-rank constraints.'''
     
     def __init__(self, s):
         super().__init__()
         
-        # upper bound on solution rank
+        # Upper bound on the solution rank.
         self.s = s
-    
-    
+        
     def rank(self,x):
-        '''compute rank of matrix x'''
+        '''Rank of matrix x.'''
         
         return np.linalg.matrix_rank(x) 
 
-
     def proj_D(self, x):
-        '''project matrix x onto low-rank space'''
+        '''Project matrix x onto the low-rank space.'''
         
         return self.svd_proj(x)
 
@@ -268,16 +254,17 @@ class LowRankProblem(MatrixProblem):
         m, n = x.shape
         r = min(m, n)
 
-        # Degenerate and no-op cases.
+        # Handle degenerate and no-op cases first.
         if self.s <= 0:
             return np.zeros_like(x)
         if self.s >= r:
             return np.array(x, copy=True)
 
-
-        # For small target rank, truncated SVD is typically much cheaper.
+        # For small target rank, truncated SVD is typically cheaper.
         if self.s < r:
             try:
+                # Keep only the leading singular triplets and store the factors
+                # needed later by the SVD-based stopping criterion.
                 U, SV, Vt = sp.linalg.svds(x, k=self.s, which='LM')
                 order = np.argsort(SV)[::-1]
                 U = U[:, order]
@@ -287,18 +274,13 @@ class LowRankProblem(MatrixProblem):
                 self.Vt = Vt
                 return (U * SV) @ Vt
             except Exception:
-                # Robust fallback for edge cases where iterative svds may fail.
+                # Fall back to the full SVD if the iterative solver fails.
                 pass
 
         U, SV, Vt = np.linalg.svd(x, full_matrices=False)
         self.U = U[:, :self.s]
         self.Vt = Vt[:self.s, :]
         return (U[:, :self.s] * SV[:self.s]) @ Vt[:self.s, :]
-
-
-    
-    
-
 
 
 class OneBitMatrixCompletion(LowRankProblem):
@@ -310,7 +292,7 @@ class OneBitMatrixCompletion(LowRankProblem):
     '''
 
     def __init__(self, s, Y, seed=None):
-        # allow passing either a sparse matrix or a dense ndarray
+        # Allow passing either a sparse matrix or a dense ndarray.
         if isinstance(Y, dict) and 'X' in Y:
             Y = Y['X']
 
@@ -332,6 +314,7 @@ class OneBitMatrixCompletion(LowRankProblem):
             self.shape = self.Y.shape
 
         # Cache flattened observed indices and constants used in f/grad_f.
+        # This avoids recomputing the observed-entry mask at every iteration.
         self.obs_linear_idx = np.ravel_multi_index((self.obs_rows, self.obs_cols), self.shape)
         self.n_obs = self.obs_vals.size
         self.neg_obs_vals = -self.obs_vals
@@ -340,23 +323,25 @@ class OneBitMatrixCompletion(LowRankProblem):
         super().__init__(s)
 
     def f(self, X):
-        '''Mean logistic loss on observed entries.'''
+        '''Mean logistic loss on the observed entries.'''
 
         if self.n_obs == 0:
             return 0.0
 
+        # Evaluate the loss only on the observed entries.
         x_obs = np.take(X, self.obs_linear_idx)
         z = self.neg_obs_vals * x_obs
         return np.logaddexp(0.0, z).mean()
 
     def grad_f(self, X):
-        '''Gradient of the mean logistic loss on observed entries.'''
+        '''Gradient of the mean logistic loss on the observed entries.'''
         
         grad_flat = np.zeros(X.size, dtype=float)
 
         if self.n_obs == 0:
             return grad_flat.reshape(X.shape)
 
+        # The gradient is nonzero only at observed positions.
         x_obs = np.take(X, self.obs_linear_idx)
         z = self.neg_obs_vals * x_obs
         coeff = self.neg_obs_vals_over_n * sigmoid(z)
@@ -364,11 +349,11 @@ class OneBitMatrixCompletion(LowRankProblem):
         return grad_flat.reshape(X.shape)
 
     def default_x0(self):
-        '''Default starting solution is the zero matrix.'''
+        '''Default starting point is the zero matrix.'''
         if self.seed is not None:
+            # Use a small random initialization and project it back to the constraint set.
             np.random.seed(self.seed)
             return self.proj_D(np.random.randn(*self.shape) * 0.1)
-            #return np.random.randn(*self.shape) * 0.1
         else:
             return np.zeros(self.shape)
 
@@ -381,6 +366,3 @@ class OneBitMatrixCompletion(LowRankProblem):
         '''Gradient of the null distance term.'''
 
         return np.zeros(self.shape)
-
-
-

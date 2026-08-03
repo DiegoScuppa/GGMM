@@ -7,38 +7,43 @@ import itertools
 import os
 from sklearn.datasets import load_svmlight_file
 
+
 def sigmoid(z):
     '''Numerically stable sigmoid function.
     For large positive z the exp(-z) term is safe;
     for large negative z we compute exp(z)/(1+exp(z)) to avoid overflow.'''
 
-    # use float array
+    # Work on a floating-point array to avoid integer truncation.
     z = np.array(z, dtype=float)
     
     out = np.empty_like(z)
-    # positive entries
+    # Positive entries use the direct formulation.
     pos = z >= 0
     neg = ~pos
     out[pos] = 1.0 / (1.0 + np.exp(-z[pos]))
-    # when z is negative, exp(-z) can overflow; use alternative form
+    # For negative entries, rewrite the sigmoid to avoid overflow.
     out[neg] = np.exp(z[neg]) / (1.0 + np.exp(z[neg]))
     
     return out
 
 
-
 def read_lr_dataset(problem):
+    '''Read an LIBSVM dataset and map its labels to {-1, +1}.'''
+
     f = 'problems_LR_txt/{}.txt'.format(problem)
     data = load_svmlight_file(f)
     X = data[0]
     y = np.array(data[1], dtype=float)
+    # Map the largest label to +1 and the rest to -1.
     y_max = y.max()
     y = np.where(y == y_max, 1, -1)
+    # Quick sanity checks while generating benchmarks.
     print(X[:10,:10])
     print(y[:10])
     print(X.shape)
     print(y.shape)
     return X, y
+
 
 def read_movies_dataset(problem, threshold=3.0, save_pkl=True):
     '''
@@ -57,6 +62,7 @@ def read_movies_dataset(problem, threshold=3.0, save_pkl=True):
     if not os.path.exists(path):
         raise FileNotFoundError('movie dataset not found: {}'.format(path))
 
+    # Build compact integer ids for users and movies on the fly.
     with open(path, 'r', encoding='utf-8') as f:
         header = f.readline().strip().split(',')
         if len(header) < 3:
@@ -84,6 +90,7 @@ def read_movies_dataset(problem, threshold=3.0, save_pkl=True):
             except ValueError:
                 continue
 
+            # Store only observed ratings; missing entries stay implicit.
             if user_id not in user_to_idx:
                 user_to_idx[user_id] = len(user_to_idx)
             if movie_id not in movie_to_idx:
@@ -101,6 +108,7 @@ def read_movies_dataset(problem, threshold=3.0, save_pkl=True):
     n_movies = len(movie_to_idx)
     X = sp.csr_matrix((vals, (rows, cols)), shape=(n_users, n_movies), dtype=np.int8)
 
+    # Save the sparse matrix together with the index maps.
     P = {
         'X': X,
         'threshold': threshold,
@@ -119,20 +127,26 @@ def read_movies_dataset(problem, threshold=3.0, save_pkl=True):
     print('nnz = {}'.format(X.nnz))
     return X, P
 
+
 def generate_movies_benchmark():
-    '''generate benchmark of movie rating datasets'''
+    '''Generate the MovieLens benchmark datasets.'''
     
+    # Extend this list if more movie datasets are added.
     for problem in ['ratings']:
         read_movies_dataset(problem)
 
 
 def generate_lr_benchmark():
-    
+    '''Generate all logistic-regression benchmark problems.'''
+
+    # Each name corresponds to a dataset in problems_LR_txt/.
     for problem in ['mushrooms','a1a','a9a','w1a','w8a','phishing','gisette','splice','sonar','madelon','australian','breast-cancer','cod-rna','diabetes','germannumer','heart','ionosphere','svmguide3','duke','colon-cancer', 'ijcnn1', 'leu', 'rcv1', 'real-sim']:
         generate_lr_problem(problem)
 
 
 def generate_lr_problem(problem):
+    '''Convert one LIBSVM dataset into the pickle format used by the solver.'''
+
     print(problem)
     
     [X,y] = read_lr_dataset(problem)
@@ -142,19 +156,20 @@ def generate_lr_problem(problem):
 
 
 def load_lr_problem(path):
-    '''load previously saved lr problem (pickle format)'''
+    '''Load a previously saved logistic-regression problem.'''
     
     P = pickle.load(open(path, "rb"))
     return P['X'], P['y']
 
 
-
-
-
 def make_random_psd_matrix(size, ncond=None, eigenvalues=None):
-    '''generate random positve semidefinite matrix given desired condition number 
-    or eigenvalues '''
+    '''Generate a random positive semidefinite matrix.
+
+    The spectrum can be controlled either by a condition number or by an
+    explicit list of eigenvalues.
+    '''
     
+    # Start from a random Householder reflection so the matrix is symmetric.
     y = np.random.uniform(low=-1, high=1, size=(size,1))
     if ncond:
         ncond_ = np.log(ncond)
@@ -167,8 +182,9 @@ def make_random_psd_matrix(size, ncond=None, eigenvalues=None):
 
 
 def generate_QP_benchmark():
-    '''generate benchmark of sparse QP problems'''
+    '''Generate the quadratic-program benchmark suite.'''
     
+    # Sweep both the size and the conditioning of the Hessian.
     for n in [10, 100, 500, 1000, 5000, 10000]:
         for size in [50, 100, 200, 500, 1000]:
             for i in range(10):
@@ -176,26 +192,26 @@ def generate_QP_benchmark():
 
 
 def generate_QP_problem(size, idf, ncond=1):
-    '''generate random QP problem given size and condition number of Hessian matrix'''
+    '''Generate one random QP instance.'''
     
     Q = make_random_psd_matrix(size, ncond=ncond)
     c = np.random.uniform(low=-1, high=1, size=size)
     P = {'Q': Q, 'c':c}
     with open('problems_prova/QP_{}_{}_{}.pkl'.format(size,ncond,idf), 'wb') as output:
             pickle.dump(P, output, pickle.HIGHEST_PROTOCOL)
-            
+
+
 def load_QP_problem(path):
-    '''load previously saved QP problem (pickle format)'''
+    '''Load a previously saved QP problem.'''
     
     P = pickle.load(open(path, "rb"))
     return P['Q'], P['c']
 
 
-
-
 def generate_MC_benchmark():
-    '''generate benchmark of sparse MC problems'''
+    '''Generate the matrix-completion benchmark suite.'''
     
+    # Rank and observation percentage are both varied in the benchmark.
     for n in [50, 100, 200, 500, 1000, 2000]:
         for r in [2, 3, 5, 10, 20]:
             for p in [1, 2, 5, 10, 20]:
@@ -203,41 +219,40 @@ def generate_MC_benchmark():
 
 
 def generate_MC_problem(size, perc, rank):
-    '''generate random Matrix Completion problem given size and rank'''
+    '''Generate one random matrix-completion problem.'''
+
     U = np.random.uniform(low=-1, high=1, size=(size, rank))
     V = np.random.uniform(low=-1, high=1, size=(size, rank))
     M = U @ V.T
-    M = np.sign(M) # binary matrix with entries in {-1,1}
-    # Mask: observe roughly perc% of the entries
+    # Convert the low-rank matrix into a binary sign matrix.
+    M = np.sign(M)
+    # Observe roughly perc% of the entries.
     mask = np.random.rand(size, size) < perc/100
     M_observed = M * mask
-    # Unknown entries are represented by zeros (or NaN)
+    # Missing entries are represented by zeros.
     M_observed[~mask] = 0
     P = {'X': M_observed, 'r': rank}
     with open('problems_MC/MC_{}_{}_{}.pkl'.format(size, rank, perc), 'wb') as output:
             pickle.dump(P, output, pickle.HIGHEST_PROTOCOL)
-            
+
+
 def load_MC_problem(path):
-    '''load previously saved Matrix Completion problem (pickle format)'''
+    '''Load a previously saved matrix-completion problem.'''
     
     P = pickle.load(open(path, "rb"))
     return P['X'], P['r']
 
 
-
-
-
 def make_perf_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='runtime'):
-    '''plot performance profiles of scores (a list of metric values for each considered algorithm);
-    max_tau and step denote the scale and the stepsizes on the x axis'''
-    
+    '''Plot a performance profile for the provided score lists.
+
+    Each score list contains one metric value per problem and solver.
+    '''    
     n_solv = len(scores)
     n_probs = len(scores[0])
 
+    # Sample the x-axis on a logarithmic grid.
     taus = [x * step for x in range(int(1/step), int(max_tau*(1/step)))]
-
-
-
 
     if not labels:
         labels = ['']*n_solv
@@ -249,11 +264,11 @@ def make_perf_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='
         for tau in taus:
             perfs[i][tau] = 0
 
-    counted = 0
     for j in range(n_probs):
         if all(np.isinf(scores[i][j]) for i in range(n_solv)):
             continue
 
+        # Normalize each problem by its best solver value.
         ref = min([scores[i][j] for i in range(n_solv)])
         for tau in taus:
             for i in range(n_solv):
@@ -264,11 +279,9 @@ def make_perf_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='
         for i in range(n_solv):
             perfs[i][tau] /= n_probs
 
-    print('Metric: {}'.format(metric_name))
+    print('\nMetric: {}'.format(metric_name))
     for i in range(n_solv):
         print('{} wins {} times'.format(labels[i], perfs[i][taus[0]]))
-
-
 
     f, ax = plt.subplots(1,1)
     ax.set_xlim([1,max_tau])
@@ -288,31 +301,26 @@ def make_perf_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='
     ax.set_xlabel('performance ratio - {}'.format(metric_name), fontsize=13)
     ax.set_ylabel('fraction of problems', fontsize=13)
 
-
     for i in range(n_solv):
-        lists = sorted(perfs[i].items()) # sorted by key, return a list of tuples
+        # Sort by tau before plotting the profile curve.
+        lists = sorted(perfs[i].items())
         x, y = zip(*lists,)
 
         ax.plot(x,y,next(markers_cycler), markersize=8,
                     markevery=0.15, linestyle=next(linestyle_cycler),label=labels[i])
-
 
     plt.legend(loc=4)
     f.savefig('pp_{}.pdf'.format(metric_name))
 
 
 def make_fval_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='f_val'):
-    '''plot cumulative distribution of absolute distance from optimum for group of solvers
-    on problems benchmark; scores scores contains a list of metric values for each considered algorithm;
-    max_tau and step denote the scale and the stepsizes on the x axis'''
+    '''Plot a cumulative profile for relative objective gaps.'''
     
     n_solv = len(scores)
     n_probs = len(scores[0])
 
+    # Use a dense grid on the x-axis because objective gaps can be small.
     taus = [x * step for x in range(int(max_tau*(1/step)))]
-
-
-
 
     if not labels:
         labels = ['']*n_solv
@@ -324,11 +332,11 @@ def make_fval_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='
         for tau in taus:
             perfs[i][tau] = 0
 
-    counted = 0
     for j in range(n_probs):
         if all(np.isinf(scores[i][j]) for i in range(n_solv)):
             continue
         
+        # Compare every solver against the best value on the same problem.
         ref = min([scores[i][j] for i in range(n_solv)])
         for tau in taus:
             for i in range(n_solv):
@@ -341,8 +349,6 @@ def make_fval_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='
 
     for i in range(n_solv):
         print('{} wins {} times'.format(labels[i], perfs[i][taus[0]]))
-
-
 
     f, ax = plt.subplots(1,1)
     ax.set_xlim([0.01,max_tau])
@@ -362,23 +368,21 @@ def make_fval_profile(scores, max_tau=100, step=0.01, labels=None, metric_name='
     ax.set_xlabel('t', fontsize=13)
     ax.set_ylabel('p(rel_gap)<t', fontsize=13)
 
-
     for i in range(n_solv):
-        if labels[i] == 'MIP':
-            continue
-        else:
-            lists = sorted(perfs[i].items()) # sorted by key, return a list of tuples
-            x, y = zip(*lists,)
+        
+        # Sort by threshold before plotting the cumulative curve.
+        lists = sorted(perfs[i].items())
+        x, y = zip(*lists,)
 
-            ax.plot(x,y,next(markers_cycler), markersize=8,
-                    markevery=0.15, linestyle=next(linestyle_cycler),label=labels[i])
-
+        ax.plot(x,y,next(markers_cycler), markersize=8,
+                markevery=0.15, linestyle=next(linestyle_cycler),label=labels[i])
 
     plt.legend(loc=4)
     f.savefig('pp_{}.pdf'.format(metric_name))
 
 
 
+"""Uncomment the following lines to generate the benchmark datasets."""
 #generate_lr_benchmark()
 #generate_movies_benchmark()
 #generate_MC_benchmark()

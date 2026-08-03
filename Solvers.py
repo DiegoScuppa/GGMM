@@ -2,20 +2,19 @@ import numpy as np
 from time import time
 
 
-
-
 class Solver:
-    
-    
+
+        
     def __init__(self, problem, type=None, momentum=True, panoc=False, tol=1e-4, timelimit=600, max_iters=1e9, linesearch="max", M=10, p=0.1, c=1e-5, a=0, tau=1e-7, delta=0.5, alpha_min=1e-6, alpha_max=1e6, alpha_init=1.0, alpha_lim=1e-12, beta_max=1e6, store=False, debug=False):
         
-        # retrieve starting solution from problem
+        # Retrieve the initial point from the problem instance.
         self.x = problem.get_x0()
                   
-        # set problem to be solved 
+        # Store the problem to be solved.
         self.problem = problem
-        # set stopping condition type: either 'cardinality' for problems with cardinality constraints, 'matrix' for problems with low-rank matrix constraints
-        #if not specified, stopping condition is based on function value progress
+        # Select the stopping criterion.
+        # 'cardinality' is used for sparse problems, 'matrix' for low-rank matrix constraints.
+        # If no type is provided, fall back to function-value progress.
         if type == 'cardinality':
             self.stopping = 'bf'
         elif type == 'matrix':
@@ -23,42 +22,44 @@ class Solver:
         else:
             self.stopping = None
 
-        # use of momentum in spectral gradient method: yes or no
+        # Enable or disable momentum in the spectral-gradient method.
         self.momentum = momentum
 
-        #boolean for using PANOC+ variant instead of GGMM (default: False)
+        # Switch to the PANOC+ variant instead of GGMM.
         self.panoc = panoc 
 
-        # set tolerances for stopping conditions (default: 1e-4)
+        # Tolerance used by the stopping condition.
         self.tol = tol 
         
-        # maximum number of iterations (default: 1e9)
+        # Maximum number of outer iterations.
         self.max_iters = max_iters
 
-        # time limit for the algorithm (default: 600)
+        # Time limit for the run, in seconds.
         self.timelimit = timelimit
 
-        #type of line search: "max" for nonmonotone line search with memory, "average" for nonmonotone line search with exponential moving average, "monotone" for classic monotone line search
+        # Line-search strategy.
+        # 'max' uses a memory window, 'average' uses an exponential moving average,
+        # and 'monotone' uses the current objective value only.
         self.linesearch = linesearch 
 
-        # store optimization process information for debugging or visualization purposes: function values, stationarity measures, runtime, stepsizes, etc. (default: False)
+        # Store traces useful for debugging and plotting.
         self.store = store
         
-        # enable logging prints 
+        # Print progress information while solving.
         self.debug = debug 
                
-        # parameters setting; variables are named according to notation in our work
-        self.M = M #maximum number of past function values to keep in memory for "max" nonmonotone line search (default: 10)
-        self.p = p #weight for "average" nonmonotone line search (default: 0.1)
-        self.c = c #parameter for Armijo condition in line search (default: 1e-5)
-        self.a = a #exponent for momentum term in GGMM (default: 0, i.e. no decrease of momentum term over iterations)
-        self.tau = tau #threshold for momentum term in GGMM (default: 1e-7)
-        self.alpha_min = alpha_min #minimum stepsize for the initial parameter in the line search (default: 1e-6)
-        self.alpha_max = alpha_max #maximum stepsize for the initial parameter in the line search (default: 1e6)
-        self.alpha_init = alpha_init  #initial stepsize for the first iteration (default: 1)
-        self.alpha_lim = alpha_lim #minimum stepsize for line search before declaring failure (default: 1e-12)
-        self.delta = delta #parameter for adaptive stepsize selection in line search (default: 0.5)
-        self.beta_max = beta_max #maximum momentum parameter for GGMM (default: 1e6)
+        # Algorithm parameters.
+        self.M = M  # Memory size for the max-type nonmonotone line search.
+        self.p = p  # Weight for the average-type nonmonotone line search.
+        self.c = c  # Armijo parameter.
+        self.a = a  # Momentum decay exponent in GGMM.
+        self.tau = tau  # Threshold used in the GGMM momentum update.
+        self.alpha_min = alpha_min  # Minimum safeguarded stepsize.
+        self.alpha_max = alpha_max  # Maximum safeguarded stepsize.
+        self.alpha_init = alpha_init  # Initial stepsize for the first iteration.
+        self.alpha_lim = alpha_lim  # Lower bound before declaring line-search failure.
+        self.delta = delta  # Backtracking contraction factor.
+        self.beta_max = beta_max  # Maximum momentum parameter.
         
         # initialize counters
         self.iters = 0
@@ -71,10 +72,9 @@ class Solver:
         self.betas = []
 
 
-
     def solve(self):
         
-        # start measuring runtime and iterations
+        # Start measuring runtime.
         tic = time()
 
         if self.panoc:
@@ -82,22 +82,19 @@ class Solver:
         else:
             self.x, _ =  self.ggmm(self.x)
 
-        #"""
-        # log for debugging purposes at the end of the algorithm
+        # Optional debug output.
         if self.debug:
             print('time_proj', self.time_proj)
 
-        # always print solution process final information
-        #print(self.problem.norm(self.x))        
+        # Always print the final summary.
         print('f(y*) = {}, flag = {}, time = {}, iters = {}, inner_iters = {}'.format(self.problem.f(self.x), self.flag, time()-tic, self.iters, self.inner_iters))
 
-        # return solution and optimization process information
+        # Return the final objective value, time and iteration counts.
         return {'f':self.problem.f(self.x),'t':time()-tic,'sol':self.x,'iters': self.iters, 'inner_iters': self.inner_iters, 'flag': self.flag}
 
 
-
     def termination(self,x,g,f,past,time0):
-        # check stopping condition based on type specified for the problem; if not specified, check nonmonotone function value progress
+        # Check the selected stopping criterion.
         
         if self.stopping == 'bf':
             support = np.where(np.abs(x)>1e-7)[0]          
@@ -128,12 +125,11 @@ class Solver:
         return check
 
 
-
     def ggmm(self,x0):
 
-        # clone current solution
+        # Work on a copy of the starting point.
         x = np.copy(x0)
-        # set parameters for GGMM method; variables are named according to notation in our work
+        # Local aliases for readability.
         tau = self.tau
         momentum = self.momentum
         linesearch = self.linesearch
@@ -151,23 +147,24 @@ class Solver:
         store = self.store
         max_iters = self.max_iters 
 
-        # compute initial gradient, function value and nonmonotone line search memory
+        # Initial gradient, function value and line-search memory.
         g = self.problem.grad_f(x)
         f = self.problem.f(x)
+        # 'past' stores the values used by the nonmonotone stopping test and line search.
         past = [f]
         mu = f
         
         time0 = time()
         
-        # main gradient with momentum loop
+        # Main GGMM loop.
         while True:
 
-            # set tentative stepsize 
+            # Reset the tentative stepsize.
             alpha0 = alpha_init
             beta0 = 0.
             
             if self.iters > 0:
-                # compute spectral stepsize and momentum parameter based on previous iterates and gradients
+                # Update the spectral stepsize and momentum parameter from the previous step.
                 s = x - x_prev
                 y = g - g_prev
                 sy = self.problem.inner_prod(s, y)
@@ -175,41 +172,41 @@ class Solver:
                 if sy > 0: 
                     eps = 1e-12
                     snorm = self.problem.norm(s)
-                    alpha0 = snorm**2 / (sy + eps) # Barzilai-Borwein spectral stepsize
-                    alpha0 = max(alpha_min, min(alpha0, alpha_max)) # safeguard for spectral stepsize
+                    alpha0 = snorm**2 / (sy + eps)  # Barzilai-Borwein spectral stepsize.
+                    alpha0 = max(alpha_min, min(alpha0, alpha_max))  # Safeguard the stepsize.
      
                     if momentum:
                         gs = self.problem.inner_prod(g, s)
                         gy = self.problem.inner_prod(g, y)
                         y2 = self.problem.inner_prod(y, y)
                         gnorm = self.problem.norm(g)
-                        # compute momentum parameter according to Hager-Zhang conjugate gradient formuala
+                        # Hager-Zhang-style momentum estimate.
                         beta0 = max(0, min(beta_max, gy / (sy + eps) - 2 * y2 / (sy + eps)**2 * gs))
-                        # safeguard for momentum parameter with adaptive decrease based on spectral stepsize and gradient information
+                        # Apply a conservative safeguard to the momentum term.
                         beta0 = alpha0 * max(0.01, -gs / (gnorm * snorm + eps)) * beta0
 
             self.alphas.append(alpha0) if store else None
             self.betas.append(beta0) if store else None
-            alpha = alpha0 #initialize tentative stepsize for line search with spectral stepsize
+            alpha = alpha0  # Initialize the line search from the spectral stepsize.
 
-            # Nonmonotone projected gradient line search
+            # Projected-gradient line search.
             while True:
 
                 self.inner_iters += 1
                 z = x - alpha * g
 
-                if beta0 > 0: # add momentum term if momentum is enabled and momentum parameter is positive
+                if beta0 > 0:  # Add momentum only when it is active.
                     beta = beta0 * (max(0, alpha-tau) / (alpha0-tau))**(1+a)
                     z += beta * s 
                     
                 tic = time()
                 
-                # project the point obtained by gradient (and momentum) onto the difficult constraint D
+                # Project onto the hard constraint set D.
                 x_trial = self.problem.proj_D(z)
 
                 self.time_proj += time() - tic
 
-                # if nonmonotone Armijo condition is satisfied accept the step and update the solution
+                # Accept the step when the Armijo condition is satisfied.
                 
                 f_trial = self.problem.f(x_trial)
 
@@ -221,63 +218,58 @@ class Solver:
                     x = np.copy(x_trial)
                     f = f_trial
                     break
-                    
-                    
-                # otherwise decrease tentative stepsize
+                                        
+                # Otherwise backtrack.
                 else:
                     alpha = alpha * delta
     
-                    
-             
             if alpha * delta < alpha_lim:
-                # if stepsize becomes too small, declare failure and exit
+                # Stop if the stepsize becomes too small.
                 print('Stepsize alpha became too small ({})'.format(alpha))
                 self.flag = 3
                 break
             
             self.iters += 1
             if self.iters >= max_iters:
-                # if maximum number of iterations is reached, declare failure and exit
+                # Stop if the maximum number of iterations is reached.
                 print('Maximum iterations reached')
                 self.flag = 2
                 break
 
             if time() - time0 > time_limit:
-                # if time limit is exceeded, declare failure and exit
+                # Stop if the time limit is exceeded.
                 print('Time limit exceeded at iteration {}'.format(self.iters))
                 self.flag = 1
                 break          
 
             if self.termination(x,g,f,past,time0):
-                # if stopping condition is satisfied, declare success and exit
+                # Stop once the selected termination criterion is met.
                 self.flag = 0
                 break
             
-            # update nonmonotone line search value based on specified type of line search
+            # Update the nonmonotone reference value.
             if linesearch == 'max':    
-                # store value in memory
+                # Keep a short memory of past objective values.
                 past.append(f) 
-                # if memory is full, delete oldest element
+                # Drop the oldest entry when the memory window is full.
                 if len(past) > M:
                     past.pop(0)
                 mu = np.max(past)
             elif linesearch == 'average':
-                # update nonmonotone line search value with exponential moving average
+                # Exponential moving average of past objective values.
                 mu = (1-p)*mu + p*f
-            else: #monotone line search
+            else:  # Monotone line search.
                 mu = f
         
-        # return obtained solution
+        # Return the final iterate.
         return x, 0
     
-
-
 
     def panocplus(self, x0):
 
         # PANOC+ variant with two direction modes:
-        # - if momentum: custom momentum-like direction
-        # - else: classic PANOC+ style L-BFGS direction on residual
+        # - with momentum: use a momentum-like direction
+        # - otherwise: use an L-BFGS direction built from the residual
     
         alpha = 0.95
         beta = 0.5
@@ -293,16 +285,19 @@ class Solver:
 
         x = np.copy(x0)
         z = np.copy(x)
+        # Store recent FBE values for the nonmonotone acceptance test.
         fbe_memory = []
+        # Reuse objective values for the termination test.
         past = []
 
+        # Approximate the local Lipschitz constant from two nearby gradients.
         x_ = x + np.ones_like(x)
         g = self.problem.grad_f(x)
         g_ = self.problem.grad_f(x_)
         Lf = self.problem.norm(g - g_) / np.sqrt(len(x))
         gamma = alpha / min(1e6, max(Lf, 1e-6))
 
-        # State for L-BFGS direction.
+        # History used to build the L-BFGS direction.
         s_hist = []
         y_hist = []
         rho_hist = []
@@ -339,6 +334,7 @@ class Solver:
         while True:
 
             if self.iters == 0:
+                # The first PANOC+ step uses the current point as a reference.
                 x_trial = np.copy(x)
                 fx_trial = self.problem.f(x_trial)
                 g_trial = self.problem.grad_f(x_trial)
@@ -356,7 +352,7 @@ class Solver:
                 tau = 1.0
                 tau_backtracks = 0
 
-                # Non-monotone threshold: max over recent FBE values.
+                # Non-monotone threshold based on recent FBE values.
                 sigma = beta * (0.5 / gamma) * (1 - alpha)
                 tol_threshold = 10 * np.finfo(float).eps * (1 + abs(fbe))
                 threshold = max(fbe_memory) - sigma * self.problem.inner_prod(res, res) + tol_threshold
@@ -381,7 +377,7 @@ class Solver:
                 fz_upper  = fx_trial + prod + 0.5 * alpha / gamma * norm2_res_trial
                 tol_gamma = 10 * np.finfo(float).eps * (1 + abs(fz_trial))
 
-                # Backtrack gamma when local model upper bound is violated.
+                # Backtrack gamma when the local model is violated.
                 if fz_trial > fz_upper + tol_gamma and gamma >= minimum_gamma:
                     gamma *= 0.5
                     if gamma < minimum_gamma:
@@ -399,7 +395,6 @@ class Solver:
                 tau = 0.0 if tau_backtracks >= max_backtracks - 1 else tau / 2
                 tau_backtracks += 1
 
-
             if gamma < minimum_gamma:
                 print('Stepsize gamma became too small ({})'.format(gamma))
                 self.flag = 3
@@ -412,6 +407,7 @@ class Solver:
 
             x = np.copy(x_trial)
             z = np.copy(z_trial)
+            # Gradient at the projected point, needed by the stopping criterion.
             gz = self.problem.grad_f(z)
             res = np.copy(res_trial)
             g = np.copy(g_trial)
@@ -420,7 +416,7 @@ class Solver:
 
             if self.iters > 0:
 
-                # Update direction states.
+                # Update the direction history.
                 if not momentum:
                     s = x - x_prev
                     y = res - res_prev
@@ -440,6 +436,7 @@ class Solver:
                     sy = self.problem.inner_prod(s, y)
                     gnorm = self.problem.norm(g)
                     snorm = self.problem.norm(s)
+                    # Build a momentum parameter from the current gradient and step information.
                     gs = self.problem.inner_prod(g, s)
                     gy = self.problem.inner_prod(g, y)
                     y2 = self.problem.norm(y)**2
@@ -449,7 +446,6 @@ class Solver:
             fbe_memory.append(fbe)
             if len(fbe_memory) > memory:
                 fbe_memory.pop(0)
-            #self.ff.append(fz)    if store else None    
             
             self.iters += 1
             if self.iters >= self.max_iters:
@@ -471,4 +467,3 @@ class Solver:
                 past.pop(0)
 
         return z, 0
-    
