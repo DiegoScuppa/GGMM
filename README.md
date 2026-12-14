@@ -33,15 +33,15 @@ At every iteration GGMM tries $z = x - \alpha g + \beta s$, with $g = \nabla f(x
 $y = g - g_{\rm prev}$, and $x_{\rm new} = P_D(z)$. The initial pair $(\alpha, \beta)$ of the line search minimizes the
 quadratic model
 
-$$q(\alpha, \beta) = -\alpha\, g^\top g + \beta\, g^\top s + \tfrac12 \left(\alpha^2\, g^\top B g - 2\alpha\beta\, g^\top B s + \beta^2\, s^\top B s\right)$$
+$$q(\alpha, \beta) = -\alpha g^\top g + \beta g^\top s + \tfrac12 \left(\alpha^2 g^\top B g - 2\alpha\beta g^\top B s + \beta^2 s^\top B s\right)$$
 
-on $[\alpha_0/100,\ 10\,\alpha_0] \times [0, \beta_{\max}]$, with $\alpha_0$ the safeguarded Barzilai-Borwein stepsize
+on $[\alpha_0/100,\ 10\alpha_0] \times [0, \beta_{\max}]$, with $\alpha_0$ the safeguarded Barzilai-Borwein stepsize
 $s^\top s / s^\top y$ ($\alpha_{\max}$ if $s^\top y \le 0$). Every vector is first restricted to the reduced space at $x$
 (support, tangent space of the fixed-rank manifold, tangent space of the face of the $\ell_1$ sphere). No matrix
 $B$ and no memory of pairs are used: $g^\top B s = g^\top y$ and $s^\top B s = s^\top y$ (secant equation), and
 $g^\top B g$ is estimated as in Dai, Kou (2016):
 
-$$g^\top B g = \lambda \frac{\Vert y\Vert^2}{s^\top y} \Vert g\Vert^2, \qquad \lambda = \texttt{dk\_factor} > 1,$$
+$$g^\top B g = \lambda \frac{\Vert y\Vert^2}{s^\top y} \Vert g\Vert^2, \qquad \lambda = 1.1,$$
 
 which makes the model strictly convex. If $s^\top y \le 0$ the initial pair is $(\alpha_0, 0)$. PANOC+ with momentum uses the same model with the residual in place of the gradient,
 and the forward-backward direction when $s^\top y \le 0$.
