@@ -1,0 +1,32 @@
+[ 1/32] movies_ratings_r15               ggmm         converged  f =  3.1469042561e+03  it = 5609    f_ev = 5763    g_ev = 5610    time = 4617.61 s
+[ 2/32] movies_ratings_r20               ggmm         converged  f =  2.1426331801e+03  it = 5320    f_ev = 5616    g_ev = 5321    time = 5072.37 s
+[ 3/32] movies_ratings_r10               ggmm         converged  f =  7.5833044151e+03  it = 7302    f_ev = 7416    g_ev = 7303    time = 5110.48 s
+[ 4/32] movies_ratings_r15               pgm          max_time   f =  3.1778049877e+03  it = 5753    f_ev = 8365    g_ev = 5754    time = 7200.16 s
+[ 5/32] movies_ratings_r20               p+m          max_time   f =  2.1556375411e+03  it = 3927    f_ev = 11935   g_ev = 9894    time = 7200.32 s
+[ 6/32] movies_ratings_r20               p+           max_time   f =  2.1514991243e+03  it = 4064    f_ev = 8715    g_ev = 8421    time = 7200.49 s
+[ 7/32] movies_ratings_r15               p+           max_time   f =  3.1474137381e+03  it = 4434    f_ev = 9247    g_ev = 9057    time = 7200.81 s
+[ 8/32] movies_ratings_r20               pgm          max_time   f =  2.1523872538e+03  it = 5343    f_ev = 7329    g_ev = 5344    time = 7201.52 s
+[ 9/32] movies_ratings_r15               p+m          max_time   f =  3.1559006523e+03  it = 4881    f_ev = 13291   g_ev = 11526   time = 7203.06 s
+[10/32] movies_ratings_r7                p+m          converged  f =  1.3294741892e+04  it = 4199    f_ev = 9307    g_ev = 8852    time = 4006.01 s
+[11/32] movies_ratings_r7                ggmm         converged  f =  1.3275157644e+04  it = 5374    f_ev = 5468    g_ev = 5375    time = 4339.42 s
+[12/32] movies_ratings_r10               p+           converged  f =  7.6265222960e+03  it = 4468    f_ev = 9229    g_ev = 9082    time = 6570.67 s
+[13/32] movies_ratings_r10               pgm          max_time   f =  7.7161048352e+03  it = 6504    f_ev = 10393   g_ev = 6505    time = 7200.23 s
+[14/32] movies_ratings_r5                ggmm         converged  f =  1.8335361505e+04  it = 6348    f_ev = 6495    g_ev = 6349    time = 4893.18 s
+[15/32] movies_ratings_r10               p+m          max_time   f =  7.6306510267e+03  it = 6111    f_ev = 13437   g_ev = 12829   time = 7200.11 s
+[16/32] movies_ratings_r4                ggmm         converged  f =  2.1277923902e+04  it = 1493    f_ev = 1521    g_ev = 1494    time = 880.92 s
+[17/32] movies_ratings_r4                p+m          converged  f =  2.1277786345e+04  it = 1581    f_ev = 3230    g_ev = 3196    time = 1489.41 s
+[18/32] movies_ratings_r5                p+           converged  f =  1.8339871673e+04  it = 2045    f_ev = 4148    g_ev = 4119    time = 2880.81 s
+[19/32] movies_ratings_r3                ggmm         converged  f =  2.4638892011e+04  it = 3013    f_ev = 3092    g_ev = 3014    time = 1801.22 s
+[20/32] movies_ratings_r7                pgm          max_time   f =  1.3316807809e+04  it = 5633    f_ev = 9146    g_ev = 5634    time = 7200.48 s
+[21/32] movies_ratings_r7                p+           max_time   f =  1.3315891136e+04  it = 4909    f_ev = 10173   g_ev = 9995    time = 7201.12 s
+[22/32] movies_ratings_r5                pgm          max_time   f =  1.8376312084e+04  it = 5844    f_ev = 9371    g_ev = 5845    time = 7202.24 s
+[23/32] movies_ratings_r2                ggmm         converged  f =  2.8467885750e+04  it = 1023    f_ev = 1049    g_ev = 1024    time = 678.96 s
+[24/32] movies_ratings_r2                p+           converged  f =  2.8467885754e+04  it = 736     f_ev = 1540    g_ev = 1506    time = 1189.07 s
+[25/32] movies_ratings_r4                p+           converged  f =  2.1281994014e+04  it = 2262    f_ev = 4596    g_ev = 4560    time = 3590.66 s
+[26/32] movies_ratings_r2                p+m          converged  f =  2.8467402999e+04  it = 843     f_ev = 1788    g_ev = 1737    time = 757.48 s
+[27/32] movies_ratings_r3                p+           converged  f =  2.4638623411e+04  it = 1853    f_ev = 3816    g_ev = 3761    time = 2475.33 s
+[28/32] movies_ratings_r5                p+m          converged  f =  1.8319054985e+04  it = 5913    f_ev = 12242   g_ev = 12034   time = 5252.43 s
+[29/32] movies_ratings_r3                p+m          converged  f =  2.4638623440e+04  it = 3217    f_ev = 6770    g_ev = 6602    time = 2544.10 s
+[30/32] movies_ratings_r2                pgm          converged  f =  2.8467885759e+04  it = 4677    f_ev = 8402    g_ev = 4678    time = 3779.63 s
+[31/32] movies_ratings_r4                pgm          max_time   f =  2.1283293399e+04  it = 8086    f_ev = 13668   g_ev = 8087    time = 7201.16 s
+[32/32] movies_ratings_r3                pgm          max_time   f =  2.4628316437e+04  it = 8885    f_ev = 15392   g_ev = 8886    time = 7200.36 s
