@@ -1,356 +1,149 @@
-import itertools
+"""
+Runs the solvers of config.SOLVERS on the instances of the chosen benchmark, in parallel on N_JOBS processes
+(one task = one (instance, solver) pair), and saves every output in
+
+    results/run_<date>_<time>_<benchmark>/
+        config.txt      copy of config.py
+        tasks.pkl       list of the tasks of the run (used by --resume)
+        runs/<instance>/<solver>.pkl   result of every run (statistics, and traces if stored)
+        stats.csv       final statistics of every (instance, solver) pair
+        summary.txt     termination flags and mean ratios with respect to the first solver
+        profiles/       performance profiles and f_val profile (or traces/ for "movies")
+        log.txt         one line per completed run
+
+Usage:
+    python main.py                          benchmark, solvers and parameters of config.py
+    python main.py --benchmark LR --jobs 8  override BENCHMARK and N_JOBS
+    python main.py --resume results/run_... runs only the tasks of that run without a result file
+    python report.py results/run_...        redoes stats, summary and profiles of a run
+"""
+
+import argparse
 import os
 import pickle
+import shutil
+import sys
+from datetime import datetime
+from time import perf_counter
 
-import numpy as np
+import config
 
-from Problems import OneBitMatrixCompletion, SparseLogisticRegression, SparseQuadraticProblem
-from Solvers import Solver
-from utils import make_fval_profile, make_perf_profile
+# BLAS/OpenMP threads of each process: set before numpy is imported (also here, in the main process), and
+# inherited by the worker processes.
+for _var in ("OMP_NUM_THREADS", "OPENBLAS_NUM_THREADS", "MKL_NUM_THREADS", "VECLIB_MAXIMUM_THREADS",
+             "NUMEXPR_NUM_THREADS"):
+    os.environ[_var] = str(config.BLAS_THREADS)
+
+from concurrent.futures import ProcessPoolExecutor, as_completed   # noqa: E402
+
+import report                                                     # noqa: E402
+from benchmarks import BENCHMARKS, build_instances                # noqa: E402
+from runner import result_path, run_task                          # noqa: E402
+
+DEFAULTS = {'ggmm': config.GGMM, 'panoc': config.PANOC}
 
 
-# Set these two parameters before running the script.
+def solver_options(spec, benchmark):
+    """Options of a solver: defaults of its method, then the options of config.SOLVERS, then the stopping rule."""
+    spec = dict(spec)
+    method = spec.pop('method')
+    spec.pop('benchmarks', None)
+    options = {**DEFAULTS[method], **spec}
+    options.update(method=method, tol=config.TOL[benchmark], tol_mode=config.TOL_MODE,
+                   timelimit=config.TIME_LIMIT[benchmark], max_iters=config.MAX_ITERS,
+                   store=config.STORE_TRACES or benchmark == 'movies')
+    return options
 
-use_panoc = True  # Set to False to compare only PGM and GGMM.
-problem = 'QP'  # Select one of: 'QP', 'LR', 'MC', 'movies'.
 
-# For 'movies' there is only one instance, so performance profiles are not informative.
-# In that case, the code stores the time evolution of the function value and stopping criterion.
+def active_solvers(benchmark):
+    """Solvers of config.SOLVERS run on this benchmark (option "benchmarks": only on those)."""
+    return {label: spec for label, spec in config.SOLVERS.items()
+            if benchmark in spec.get('benchmarks', BENCHMARKS)}
 
 
-# Run the three solvers on the quadratic problems (QP).
+def build_tasks(benchmark, run_dir):
+    instances = build_instances(config, benchmark)
+    tasks = []
+    for inst in instances:
+        for label, spec in active_solvers(benchmark).items():
+            tasks.append({'instance': inst, 'label': label, 'options': solver_options(spec, benchmark),
+                          'run_dir': run_dir, 'save_solution': config.SAVE_SOLUTIONS})
+    return tasks
 
-def test_QP():
-    res_list = []
 
-    if use_panoc:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters', 'panoc_flag', 'panoc_val', 'panoc_time', 'panoc_iters', 'panoc_inner_iters')
-    else:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters')
-    
-    D = {'header': res_header}
+def format_result(res):
+    if res['error']:
+        return '{:<32} {:<12} error: {}'.format(res['instance'], res['solver'], res['error'])
+    return '{:<32} {:<12} {:<10} f = {: .10e}  it = {:<7} f_ev = {:<7} g_ev = {:<7} time = {:.2f} s'.format(
+        res['instance'], res['solver'], res['status'], res['f'], res['iters'], res['f_evals'], res['g_evals'],
+        res['time'])
 
-    for filename in os.listdir('problems_QP/'):
-        P_data = pickle.load(open('problems_QP/'+filename, "rb"))
 
-        Q, c = P_data['Q'], P_data['c']
+def run_all(tasks, n_jobs, log_path):
+    n = len(tasks)
+    if n == 0:
+        print('Nothing to run.')
+        return
+    # Most expensive instances first, to balance the load at the end of the run.
+    tasks = sorted(tasks, key=lambda t: -t['instance']['size'])
+    tic = perf_counter()
+    with open(log_path, 'a', encoding='utf-8') as log:
+        def done(k, res):
+            line = '[{:>{w}}/{}] {}'.format(k, n, format_result(res), w=len(str(n)))
+            print(line, flush=True)
+            log.write(line + '\n')
+            log.flush()
 
-        # In these benchmark instances, the sparsity level is set to 10% of the dimension.
-        s = int(len(c) / 10)
-
-        P = SparseQuadraticProblem(s=s, Q=Q, c=c)
-
-        pgm = Solver(problem=P, type='cardinality', momentum=False)
-        ggmm = Solver(problem=P, type='cardinality')
-        if use_panoc:
-            panoc = Solver(problem=P, type='cardinality', panoc=True)
-
-        print('=================')
-        print('Problem {}, s={}'.format(filename, s))
-        print('=================')
-        print('pgm')
-        dict_pgm = pgm.solve()
-        print('=================')
-        print('ggmm')
-        dict_ggmm = ggmm.solve()
-        if use_panoc:
-            print('=================')
-            print('panoc+')
-            dict_panoc = panoc.solve()
-        print('=================')
-        if use_panoc:
-            data = (filename+str(s), dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'], dict_panoc['flag'], dict_panoc['f'], dict_panoc['t'], dict_panoc['iters'], dict_panoc['inner_iters'])
+        if n_jobs <= 1:
+            for k, task in enumerate(tasks, 1):
+                done(k, run_task(task))
         else:
-            data = (filename+str(s), dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'])
-        res_list.append(data)
+            with ProcessPoolExecutor(max_workers=n_jobs) as pool:
+                futures = [pool.submit(run_task, t) for t in tasks]
+                try:
+                    for k, fut in enumerate(as_completed(futures), 1):
+                        done(k, fut.result())
+                except KeyboardInterrupt:
+                    print('\nInterrupted: cancelling the pending runs (resume with --resume).')
+                    pool.shutdown(wait=False, cancel_futures=True)
+                    raise
+    print('{} runs in {:.1f} s with {} process(es)'.format(n, perf_counter() - tic, n_jobs))
 
-    D['data'] = res_list
 
-    with open('results_QP.pkl', 'wb') as output:
-        pickle.dump(D, output, pickle.HIGHEST_PROTOCOL)
+def main():
+    parser = argparse.ArgumentParser(description='GGMM benchmark (settings in config.py).')
+    parser.add_argument('--benchmark', choices=BENCHMARKS, help='override config.BENCHMARK')
+    parser.add_argument('--jobs', type=int, help='override config.N_JOBS')
+    parser.add_argument('--resume', metavar='RUN_DIR', help='complete an interrupted run')
+    args = parser.parse_args()
+    n_jobs = args.jobs if args.jobs is not None else config.N_JOBS
 
-
-# Run the three solvers on the logistic regression problems (LR).
-
-def test_LR():
-    res_list = []
-
-    if use_panoc:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters', 'panoc_flag', 'panoc_val', 'panoc_time', 'panoc_iters', 'panoc_inner_iters')
+    if args.resume:
+        run_dir = os.path.abspath(args.resume)
+        with open(os.path.join(run_dir, 'tasks.pkl'), 'rb') as fh:
+            all_tasks = pickle.load(fh)
+        for t in all_tasks:
+            t['run_dir'] = run_dir
+        tasks = [t for t in all_tasks
+                 if not os.path.exists(result_path(run_dir, t['instance']['name'], t['label']))]
+        print('Resuming {}: {} of {} runs left'.format(run_dir, len(tasks), len(all_tasks)))
     else:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters')
+        benchmark = args.benchmark or config.BENCHMARK
+        stamp = datetime.now().strftime('%Y-%m-%d_%H-%M-%S')
+        run_dir = os.path.join(config.ROOT, 'results', 'run_{}_{}'.format(stamp, benchmark))
+        os.makedirs(run_dir)
+        shutil.copy(os.path.join(config.ROOT, 'config.py'), os.path.join(run_dir, 'config.txt'))
+        tasks = build_tasks(benchmark, run_dir)
+        with open(os.path.join(run_dir, 'tasks.pkl'), 'wb') as fh:
+            pickle.dump(tasks, fh, pickle.HIGHEST_PROTOCOL)
+        n_solvers = len(active_solvers(benchmark))
+        print('{}: {} instances x {} solvers = {} runs on {} process(es)'.format(
+            benchmark, len(tasks) // max(1, n_solvers), n_solvers, len(tasks), n_jobs))
 
-    D = {'header': res_header}
-
-    for filename in os.listdir('problems_LR/'):
-        print(filename)
-        P_data = pickle.load(open('problems_LR/'+filename, "rb"))
-
-        X, y = P_data['X'], P_data['y']
-        n = X.shape[1]
-
-        for s in range(3, 9):
-
-            # Sweep over a small range of sparsity levels for the same dataset.
-            P = SparseLogisticRegression(s=s, X=X, y=y)
-
-            pgm = Solver(problem=P, type='cardinality', momentum=False)
-            ggmm = Solver(problem=P, type='cardinality')
-            if use_panoc:
-                panoc = Solver(problem=P, type='cardinality', panoc=True)
-
-            print('=================')
-            print('Problem {}, s={}'.format(filename, s))
-            print('=================')
-            print('pgm')
-            dict_pgm = pgm.solve()
-            print('=================')
-            print('ggmm')
-            dict_ggmm = ggmm.solve()
-            if use_panoc:
-                print('=================')
-                print('panoc+')
-                dict_panoc = panoc.solve()
-            print('=================')
-            if use_panoc:
-                data = (filename+str(s), dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'], dict_panoc['flag'], dict_panoc['f'], dict_panoc['t'], dict_panoc['iters'], dict_panoc['inner_iters'])
-            else:
-                data = (filename+str(s), dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'])
-            res_list.append(data)
-
-    D['data'] = res_list
-
-    with open('results_LR.pkl', 'wb') as output:
-        pickle.dump(D, output, pickle.HIGHEST_PROTOCOL)
+    run_all(tasks, n_jobs, os.path.join(run_dir, 'log.txt'))
+    report.make_report(run_dir)
+    print('\nResults saved in {}'.format(run_dir))
 
 
-# Run the three solvers on the low-rank matrix completion problems (MC).
-
-def test_MC():
-    res_list = []
-
-    if use_panoc:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters', 'panoc_flag', 'panoc_val', 'panoc_time', 'panoc_iters', 'panoc_inner_iters')
-    else:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters')
-
-    D = {'header': res_header}
-
-    for filename in os.listdir('problems_MC/'):
-        P_data = pickle.load(open('problems_MC/'+filename, "rb"))
-        # Each matrix-completion instance stores the target rank in P_data['r'].
-        P = OneBitMatrixCompletion(s=P_data['r'], Y=P_data)
-        tol = 1e-5
-        pgm = Solver(problem=P, type='matrix', tol=tol, momentum=False)
-        ggmm = Solver(problem=P, type='matrix', tol=tol)
-        if use_panoc:
-            panoc = Solver(problem=P, type='matrix', tol=tol, panoc=True)
-
-        print('=================')
-        print('Problem {}'.format(filename))
-        print('=================')
-        print('pgm')
-        dict_pgm = pgm.solve()
-        print('=================')
-        print('ggmm')
-        dict_ggmm = ggmm.solve()
-        if use_panoc:
-            print('=================')
-            print('panoc+')
-            dict_panoc = panoc.solve()
-        print('=================')
-        if use_panoc:
-            data = (filename, dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'], dict_panoc['flag'], dict_panoc['f'], dict_panoc['t'], dict_panoc['iters'], dict_panoc['inner_iters'])
-        else:
-            data = (filename, dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'])
-        res_list.append(data)
-    D['data'] = res_list
-
-    with open('results_MC.pkl', 'wb') as output:
-        pickle.dump(D, output, pickle.HIGHEST_PROTOCOL)
-
-
-# Run the three solvers on the real matrix completion problem (MovieLens).
-
-def test_movies():
-    res_list = []
-
-    if use_panoc:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters', 'panoc_flag', 'panoc_val', 'panoc_time', 'panoc_iters', 'panoc_inner_iters')
-    else:
-        res_header = ('filename', 'pgm_flag', 'pgm_val', 'pgm_time', 'pgm_iters', 'pgm_inner_iters', 'ggmm_flag', 'ggmm_val', 'ggmm_time', 'ggmm_iters', 'ggmm_inner_iters')
-
-    D = {'header': res_header}
-
-    P_data = pickle.load(open('problems_movies/ratings.pkl', "rb"))
-    P = OneBitMatrixCompletion(s=5, Y=P_data)
-    tol = 1e-5
-    timelimit = 3600
-    pgm = Solver(problem=P, type='matrix', tol=tol, momentum=False, timelimit=timelimit, store=True)
-    ggmm = Solver(problem=P, type='matrix', tol=tol, timelimit=timelimit, store=True)
-    if use_panoc:
-        panoc = Solver(problem=P, type='matrix', tol=tol, panoc=True, timelimit=timelimit, store=True)
-
-    print('=================')
-    print('Problem ratings')
-    print('=================')
-    print('pgm')
-    dict_pgm = pgm.solve()
-    print('=================')
-    print('ggmm')
-    dict_ggmm = ggmm.solve()
-    if use_panoc:
-        print('=================')
-        print('panoc+')
-        dict_panoc = panoc.solve()
-    print('=================')
-    if use_panoc:
-        data = ('ratings', dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'], dict_panoc['flag'], dict_panoc['f'], dict_panoc['t'], dict_panoc['iters'], dict_panoc['inner_iters'])
-    else:
-        data = ('ratings', dict_pgm['flag'], dict_pgm['f'], dict_pgm['t'], dict_pgm['iters'], dict_pgm['inner_iters'], dict_ggmm['flag'], dict_ggmm['f'], dict_ggmm['t'], dict_ggmm['iters'], dict_ggmm['inner_iters'])
-    res_list.append(data)
-    D['data'] = res_list
-
-    if use_panoc:
-        M = [pgm.tt, pgm.ff, pgm.nn, ggmm.tt, ggmm.ff, ggmm.nn, panoc.tt, panoc.ff, panoc.nn]
-    else:
-        M = [pgm.tt, pgm.ff, pgm.nn, ggmm.tt, ggmm.ff, ggmm.nn]
-
-    with open('results_movies.pkl', 'wb') as output:
-        pickle.dump(D, output, pickle.HIGHEST_PROTOCOL)
-
-    # Store the function value and stopping criterion as a function of time for plotting.
-    with open('store_movies.pkl', 'wb') as output:
-        pickle.dump(M, output, pickle.HIGHEST_PROTOCOL)
-
-
-def perf_prof_ccqp(metric, problem):
-    """Extract performance profiles."""
-
-    D = pickle.load(open('results_'+problem+'.pkl', "rb"))
-
-    results = D['data']
-    pgm = []
-    ggmm = []
-    panoc = []
-
-    labels = ['pgm', 'ggmm', 'p+'] if use_panoc else ['pgm', 'ggmm']
-
-    # Function evaluations are counted through inner iterations.
-    # PANOC+ uses two function evaluations per inner iteration.
-    if metric == 'f_evals':
-        for d in results:
-            pgm.append(d[5] + 1) if d[1] == 0 else pgm.append(np.inf)
-            ggmm.append(d[10] + 1) if d[6] == 0 else ggmm.append(np.inf)
-            if use_panoc:
-                panoc.append(2 * d[15]) if d[11] == 0 else panoc.append(np.inf)
-
-    else:
-        if metric == 'runtime':
-            i = 3
-        elif metric == 'f_val':
-            i = 2
-        elif metric == 'iters':
-            i = 4
-        elif metric == 'inner_iters':
-            i = 5
-
-        for d in results:
-            pgm.append(d[i]) if d[1] == 0 else pgm.append(np.inf)
-            ggmm.append(d[i + 5]) if d[6] == 0 else ggmm.append(np.inf)
-            if use_panoc:
-                panoc.append(d[i + 10]) if d[11] == 0 else panoc.append(np.inf)
-
-
-    scores = [pgm, ggmm, panoc] if use_panoc else [pgm, ggmm]
-
-    if metric == 'f_val':
-        make_fval_profile(scores, labels=labels, metric_name=metric, max_tau=50)
-    else:
-        make_perf_profile(scores, labels=labels, metric_name=metric, max_tau=100)
-
-
-def count_flag(problem):
-    """Extract statistics on solver termination flags."""
-
-    D = pickle.load(open('results_'+problem+'.pkl', "rb"))
-
-    results = D['data']
-    cont = np.zeros((4,3)) if use_panoc else np.zeros((4,2))
-
-    for d in results:
-        cont[d[1], 0] += 1
-        cont[d[6], 1] += 1
-        if use_panoc:
-            cont[d[11], 2] += 1
-    print('Convergence:\t pgm: {},\t ggmm: {},\t panoc: {}'.format(int(cont[0, 0]), int(cont[0, 1]), int(cont[0, 2])) if use_panoc else 'Convergence:\t pgm: {},\t ggmm: {}'.format(int(cont[0, 0]), int(cont[0, 1])))
-    print('max time:\t pgm: {},\t ggmm: {},\t panoc: {}'.format(int(cont[1, 0]), int(cont[1, 1]), int(cont[1, 2])) if use_panoc else 'max time:\t pgm: {},\t ggmm: {}'.format(int(cont[1, 0]), int(cont[1, 1])))
-    print('max iter:\t pgm: {},\t ggmm: {},\t panoc: {}'.format(int(cont[2, 0]), int(cont[2, 1]), int(cont[2, 2])) if use_panoc else 'max iterations:\t pgm: {},\t ggmm: {}'.format(int(cont[2, 0]), int(cont[2, 1])))
-    print('min stepsize:\t pgm: {},\t ggmm: {},\t panoc: {}'.format(int(cont[3, 0]), int(cont[3, 1]), int(cont[3, 2])) if use_panoc else 'min stepsize:\t pgm: {},\t ggmm: {}'.format(int(cont[3, 0]), int(cont[3, 1])))
-
-
-def plot_fn(metric_name='movies'):
-    M = pickle.load(open('store_movies.pkl', "rb"))
-    import matplotlib.pyplot as plt
-
-    linestyles = ['--', '-.', ':']
-    markers = ['^', 'o',  's']
-
-    fig1, ax1 = plt.subplots()
-    markers_cycler = itertools.cycle(markers)
-    linestyle_cycler = itertools.cycle(linestyles)
-    # The stored PANOC+ trace alternates time and value entries; keep only the values here.
-    mm = np.copy(M[7])
-    M[7] = []
-    for i in range(len(M[6])):
-        M[7].append(mm[2 * i])
-    ax1.plot(M[0], M[1], next(markers_cycler), markersize=8,
-                    markevery=0.148, linestyle=next(linestyle_cycler), label='pgm')
-    ax1.plot(M[3], M[4], next(markers_cycler), markersize=8,
-                    markevery=0.133, linestyle=next(linestyle_cycler), label='ggmm')
-    ax1.plot(M[6], M[7], next(markers_cycler), markersize=8,
-                    markevery=0.15, linestyle=next(linestyle_cycler), label='p+') if len(M) > 6 else None
-    ax1.set_xlabel('time [s]')
-    ax1.set_ylabel('function value')
-    ax1.legend()
-    ax1.grid()
-
-    fig2, ax2 = plt.subplots()
-    markers_cycler = itertools.cycle(markers)
-    linestyle_cycler = itertools.cycle(linestyles)
-    ax2.plot(M[0], M[2], next(markers_cycler), markersize=8,
-                    markevery=0.15, linestyle=next(linestyle_cycler), label='pgm')
-    ax2.plot(M[3], M[5], next(markers_cycler), markersize=8,
-                    markevery=0.15, linestyle=next(linestyle_cycler), label='ggmm')
-    ax2.plot(M[6], M[8], next(markers_cycler), markersize=8,
-                    markevery=0.15, linestyle=next(linestyle_cycler), label='p+') if len(M) > 6 else None
-    ax2.set_yscale('log')
-    ax2.set_xlabel('time [s]')
-    ax2.set_ylabel('stopping criterion')
-    ax2.legend()
-    ax2.grid()
-
-    fig1.savefig('pp_{}_fval.pdf'.format(metric_name))
-    fig2.savefig('pp_{}_criterion.pdf'.format(metric_name))
-
-
-"""main function"""
-
-# Run the branch selected above and generate the corresponding outputs.
-if problem == 'QP':
-    test_QP()
-elif problem == 'LR':
-    test_LR()
-elif problem == 'MC':
-    test_MC()
-elif problem == 'movies':
-    test_movies()
-
-if not problem == 'movies':
-    count_flag(problem)
-    perf_prof_ccqp('runtime', problem)
-    perf_prof_ccqp('f_val', problem)
-    perf_prof_ccqp('iters', problem)
-    perf_prof_ccqp('f_evals', problem)
-else:
-    plot_fn()
+if __name__ == '__main__':
+    sys.exit(main())

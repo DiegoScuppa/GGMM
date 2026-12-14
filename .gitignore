@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+results/
+
+# Larger than the GitHub file size limit (100 MB): rebuilt by data_generation.py (see README.md)
+data/LR/LR_gisette.pkl

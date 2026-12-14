@@ -1,0 +1,5 @@
+numpy>=2.0
+scipy>=1.13
+matplotlib>=3.8
+scikit-learn>=1.5    # only for data_generation.py (LIBSVM files, rcv1)
+certifi              # only for data_generation.py (certificates for the downloads)
