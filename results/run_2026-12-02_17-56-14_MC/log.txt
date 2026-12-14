@@ -1,0 +1,688 @@
+[  1/688] MC_2000_2_os5                    ggmm         converged  f =  6.0183422374e+03  it = 25      f_ev = 26      g_ev = 26      time = 10.07 s
+[  2/688] MC_2000_2_os3                    ggmm         converged  f =  4.0912107526e+03  it = 26      f_ev = 27      g_ev = 27      time = 10.36 s
+[  3/688] MC_2000_2_os3                    pgm          converged  f =  4.0912107928e+03  it = 38      f_ev = 40      g_ev = 39      time = 12.96 s
+[  4/688] MC_2000_2_os2                    ggmm         converged  f =  2.9172599381e+03  it = 52      f_ev = 55      g_ev = 53      time = 21.51 s
+[  5/688] MC_2000_2_os2                    pgm          converged  f =  2.9172601841e+03  it = 59      f_ev = 70      g_ev = 60      time = 25.44 s
+[  6/688] MC_2000_2_os8                    ggmm         converged  f =  8.5036137991e+03  it = 26      f_ev = 27      g_ev = 27      time = 10.60 s
+[  7/688] MC_2000_2_os5                    pgm          converged  f =  6.0183421773e+03  it = 62      f_ev = 65      g_ev = 63      time = 26.26 s
+[  8/688] MC_2000_2_os8                    pgm          converged  f =  8.5036138240e+03  it = 38      f_ev = 39      g_ev = 39      time = 11.91 s
+[  9/688] MC_2000_2_os3                    p+           converged  f =  4.0912111394e+03  it = 57      f_ev = 124     g_ev = 120     time = 38.97 s
+[ 10/688] MC_2000_2_os3                    p+m          converged  f =  4.0912113632e+03  it = 61      f_ev = 166     g_ev = 145     time = 40.97 s
+[ 11/688] MC_2000_2_os5                    p+m          converged  f =  6.0183422324e+03  it = 66      f_ev = 164     g_ev = 149     time = 33.16 s
+[ 12/688] MC_2000_2_os12                   ggmm         converged  f =  1.1354280929e+04  it = 31      f_ev = 32      g_ev = 32      time = 10.26 s
+[ 13/688] MC_2000_2_os12                   pgm          converged  f =  1.1354280866e+04  it = 51      f_ev = 52      g_ev = 52      time = 15.70 s
+[ 14/688] MC_2000_2_os5                    p+           converged  f =  6.0183422250e+03  it = 57      f_ev = 126     g_ev = 121     time = 48.74 s
+[ 15/688] MC_2000_2_os2                    p+m          converged  f =  2.9175028512e+03  it = 123     f_ev = 318     g_ev = 283     time = 61.94 s
+[ 16/688] MC_2000_3_os2                    ggmm         converged  f =  3.8783226753e+03  it = 68      f_ev = 70      g_ev = 69      time = 23.08 s
+[ 17/688] MC_2000_2_os8                    p+           converged  f =  8.5036141337e+03  it = 48      f_ev = 110     g_ev = 104     time = 40.69 s
+[ 18/688] MC_2000_2_os12                   p+m          converged  f =  1.1354281854e+04  it = 57      f_ev = 160     g_ev = 138     time = 31.97 s
+[ 19/688] MC_2000_2_os8                    p+m          converged  f =  8.5036142651e+03  it = 56      f_ev = 176     g_ev = 145     time = 44.23 s
+[ 20/688] MC_2000_3_os3                    ggmm         converged  f =  5.6122537644e+03  it = 34      f_ev = 35      g_ev = 35      time = 11.80 s
+[ 21/688] MC_2000_2_os12                   p+           converged  f =  1.1354281050e+04  it = 57      f_ev = 128     g_ev = 122     time = 50.87 s
+[ 22/688] MC_2000_3_os5                    ggmm         converged  f =  8.6560977996e+03  it = 26      f_ev = 27      g_ev = 27      time = 8.96 s
+[ 23/688] MC_2000_3_os2                    pgm          converged  f =  3.8783231561e+03  it = 95      f_ev = 114     g_ev = 96      time = 42.88 s
+[ 24/688] MC_2000_3_os3                    pgm          converged  f =  5.6122535869e+03  it = 56      f_ev = 59      g_ev = 57      time = 27.12 s
+[ 25/688] MC_2000_3_os5                    pgm          converged  f =  8.6560975760e+03  it = 55      f_ev = 57      g_ev = 56      time = 23.03 s
+[ 26/688] MC_2000_2_os2                    p+           converged  f =  2.9175039844e+03  it = 140     f_ev = 310     g_ev = 296     time = 117.53 s
+[ 27/688] MC_2000_3_os8                    ggmm         converged  f =  1.2534729395e+04  it = 36      f_ev = 37      g_ev = 37      time = 18.55 s
+[ 28/688] MC_2000_3_os5                    p+           converged  f =  8.6560979511e+03  it = 55      f_ev = 120     g_ev = 116     time = 37.77 s
+[ 29/688] MC_2000_3_os3                    p+           converged  f =  5.6122538402e+03  it = 78      f_ev = 174     g_ev = 166     time = 54.77 s
+[ 30/688] MC_2000_3_os5                    p+m          converged  f =  8.6560980854e+03  it = 66      f_ev = 174     g_ev = 154     time = 35.54 s
+[ 31/688] MC_2000_3_os8                    pgm          converged  f =  1.2534729474e+04  it = 50      f_ev = 52      g_ev = 51      time = 19.59 s
+[ 32/688] MC_2000_3_os12                   ggmm         converged  f =  1.7105300740e+04  it = 38      f_ev = 39      g_ev = 39      time = 13.12 s
+[ 33/688] MC_2000_3_os3                    p+m          converged  f =  5.6122538175e+03  it = 98      f_ev = 260     g_ev = 229     time = 67.04 s
+[ 34/688] MC_2000_3_os2                    p+m          converged  f =  3.8783230057e+03  it = 165     f_ev = 436     g_ev = 384     time = 88.85 s
+[ 35/688] MC_2000_3_os12                   pgm          converged  f =  1.7105300689e+04  it = 57      f_ev = 60      g_ev = 58      time = 21.22 s
+[ 36/688] MC_2000_3_os8                    p+           converged  f =  1.2534729507e+04  it = 62      f_ev = 134     g_ev = 130     time = 53.36 s
+[ 37/688] MC_2000_4_os2                    ggmm         converged  f =  4.6838487721e+03  it = 83      f_ev = 86      g_ev = 84      time = 28.38 s
+[ 38/688] MC_2000_3_os12                   p+m          converged  f =  1.7105301782e+04  it = 59      f_ev = 148     g_ev = 134     time = 38.88 s
+[ 39/688] MC_2000_3_os8                    p+m          converged  f =  1.2534729618e+04  it = 73      f_ev = 192     g_ev = 170     time = 54.54 s
+[ 40/688] MC_2000_3_os12                   p+           converged  f =  1.7105301050e+04  it = 59      f_ev = 142     g_ev = 131     time = 44.46 s
+[ 41/688] MC_2000_4_os3                    ggmm         converged  f =  6.9190063241e+03  it = 42      f_ev = 43      g_ev = 43      time = 18.93 s
+[ 42/688] MC_2000_4_os5                    ggmm         converged  f =  1.0873934100e+04  it = 36      f_ev = 37      g_ev = 37      time = 12.18 s
+[ 43/688] MC_2000_3_os2                    p+           converged  f =  3.8783231756e+03  it = 166     f_ev = 354     g_ev = 344     time = 142.01 s
+[ 44/688] MC_2000_4_os3                    pgm          converged  f =  6.9190065104e+03  it = 86      f_ev = 87      g_ev = 87      time = 29.27 s
+[ 45/688] MC_2000_4_os8                    ggmm         converged  f =  1.5782353807e+04  it = 39      f_ev = 40      g_ev = 40      time = 13.75 s
+[ 46/688] MC_2000_4_os5                    p+           converged  f =  1.0873934354e+04  it = 60      f_ev = 132     g_ev = 127     time = 42.32 s
+[ 47/688] MC_2000_4_os5                    pgm          converged  f =  1.0873934203e+04  it = 97      f_ev = 102     g_ev = 98      time = 43.39 s
+[ 48/688] MC_2000_4_os8                    pgm          converged  f =  1.5782353879e+04  it = 57      f_ev = 58      g_ev = 58      time = 19.18 s
+[ 49/688] MC_2000_4_os3                    p+m          converged  f =  6.9190065785e+03  it = 96      f_ev = 256     g_ev = 225     time = 62.24 s
+[ 50/688] MC_2000_4_os2                    pgm          converged  f =  4.6839956976e+03  it = 138     f_ev = 169     g_ev = 139     time = 90.77 s
+[ 51/688] MC_2000_4_os5                    p+m          converged  f =  1.0873934561e+04  it = 70      f_ev = 178     g_ev = 160     time = 46.62 s
+[ 52/688] MC_2000_4_os3                    p+           converged  f =  6.9190065084e+03  it = 84      f_ev = 190     g_ev = 180     time = 73.94 s
+[ 53/688] MC_2000_4_os12                   ggmm         converged  f =  2.1797429935e+04  it = 42      f_ev = 43      g_ev = 43      time = 14.67 s
+[ 54/688] MC_2000_4_os2                    p+m          converged  f =  4.6839364747e+03  it = 207     f_ev = 550     g_ev = 483     time = 110.40 s
+[ 55/688] MC_2000_4_os12                   pgm          converged  f =  2.1797429852e+04  it = 58      f_ev = 64      g_ev = 59      time = 27.46 s
+[ 56/688] MC_2000_4_os8                    p+           converged  f =  1.5782354202e+04  it = 65      f_ev = 146     g_ev = 139     time = 46.87 s
+[ 57/688] MC_2000_4_os8                    p+m          converged  f =  1.5782354707e+04  it = 67      f_ev = 180     g_ev = 158     time = 46.00 s
+[ 58/688] MC_2000_5_os2                    ggmm         converged  f =  5.3192091198e+03  it = 85      f_ev = 89      g_ev = 86      time = 42.22 s
+[ 59/688] MC_2000_5_os3                    ggmm         converged  f =  7.9969075540e+03  it = 42      f_ev = 43      g_ev = 43      time = 15.07 s
+[ 60/688] MC_2000_4_os12                   p+m          converged  f =  2.1797430031e+04  it = 76      f_ev = 194     g_ev = 174     time = 48.10 s
+[ 61/688] MC_2000_4_os12                   p+           converged  f =  2.1797429945e+04  it = 64      f_ev = 146     g_ev = 138     time = 57.48 s
+[ 62/688] MC_2000_5_os3                    pgm          converged  f =  7.9969085182e+03  it = 66      f_ev = 70      g_ev = 67      time = 30.34 s
+[ 63/688] MC_2000_5_os5                    ggmm         converged  f =  1.2733889738e+04  it = 41      f_ev = 42      g_ev = 42      time = 16.66 s
+[ 64/688] MC_2000_5_os5                    pgm          converged  f =  1.2733889749e+04  it = 88      f_ev = 91      g_ev = 89      time = 41.39 s
+[ 65/688] MC_2000_5_os2                    pgm          converged  f =  5.3192126639e+03  it = 169     f_ev = 206     g_ev = 170     time = 92.51 s
+[ 66/688] MC_2000_5_os3                    p+m          converged  f =  7.9969077797e+03  it = 98      f_ev = 254     g_ev = 226     time = 53.24 s
+[ 67/688] MC_2000_5_os8                    ggmm         converged  f =  1.8714952996e+04  it = 36      f_ev = 37      g_ev = 37      time = 16.45 s
+[ 68/688] MC_2000_5_os5                    p+m          converged  f =  1.2733889872e+04  it = 76      f_ev = 198     g_ev = 176     time = 52.48 s
+[ 69/688] MC_2000_5_os8                    pgm          converged  f =  1.8714952932e+04  it = 59      f_ev = 65      g_ev = 60      time = 23.28 s
+[ 70/688] MC_2000_5_os5                    p+           converged  f =  1.2733889811e+04  it = 69      f_ev = 156     g_ev = 148     time = 61.24 s
+[ 71/688] MC_2000_5_os3                    p+           converged  f =  7.9969078671e+03  it = 92      f_ev = 202     g_ev = 194     time = 80.96 s
+[ 72/688] MC_2000_5_os12                   ggmm         converged  f =  2.5708746098e+04  it = 47      f_ev = 48      g_ev = 48      time = 21.85 s
+[ 73/688] MC_2000_5_os12                   pgm          converged  f =  2.5708746070e+04  it = 75      f_ev = 79      g_ev = 76      time = 28.18 s
+[ 74/688] MC_2000_5_os8                    p+           converged  f =  1.8714952958e+04  it = 67      f_ev = 140     g_ev = 138     time = 48.01 s
+[ 75/688] MC_2000_4_os2                    p+           converged  f =  4.6838496573e+03  it = 370     f_ev = 790     g_ev = 766     time = 254.81 s
+[ 76/688] MC_2000_5_os2                    p+           converged  f =  5.3192096375e+03  it = 211     f_ev = 440     g_ev = 432     time = 144.49 s
+[ 77/688] MC_2000_5_os8                    p+m          converged  f =  1.8714953088e+04  it = 73      f_ev = 200     g_ev = 174     time = 54.88 s
+[ 78/688] MC_2000_5_os2                    p+m          converged  f =  5.3192095993e+03  it = 236     f_ev = 600     g_ev = 537     time = 157.63 s
+[ 79/688] MC_2000_7_os3                    ggmm         converged  f =  9.7630527347e+03  it = 53      f_ev = 54      g_ev = 54      time = 19.79 s
+[ 80/688] MC_2000_5_os12                   p+m          converged  f =  2.5708746043e+04  it = 84      f_ev = 224     g_ev = 197     time = 64.28 s
+[ 81/688] MC_2000_7_os2                    ggmm         converged  f =  6.3807447046e+03  it = 97      f_ev = 100     g_ev = 98      time = 49.12 s
+[ 82/688] MC_2000_5_os12                   p+           converged  f =  2.5708746140e+04  it = 73      f_ev = 164     g_ev = 156     time = 68.34 s
+[ 83/688] MC_2000_7_os5                    ggmm         converged  f =  1.5829218871e+04  it = 41      f_ev = 42      g_ev = 42      time = 18.91 s
+[ 84/688] MC_2000_7_os3                    pgm          converged  f =  9.7630533136e+03  it = 82      f_ev = 96      g_ev = 83      time = 50.28 s
+[ 85/688] MC_2000_7_os5                    pgm          converged  f =  1.5829218962e+04  it = 61      f_ev = 66      g_ev = 62      time = 30.62 s
+[ 86/688] MC_2000_7_os8                    ggmm         converged  f =  2.3554624585e+04  it = 41      f_ev = 42      g_ev = 42      time = 19.66 s
+[ 87/688] MC_2000_7_os3                    p+m          converged  f =  9.7630531686e+03  it = 132     f_ev = 356     g_ev = 311     time = 71.74 s
+[ 88/688] MC_2000_7_os8                    pgm          converged  f =  2.3554624845e+04  it = 67      f_ev = 71      g_ev = 68      time = 32.86 s
+[ 89/688] MC_2000_7_os5                    p+           converged  f =  1.5829218999e+04  it = 68      f_ev = 154     g_ev = 146     time = 63.39 s
+[ 90/688] MC_2000_7_os2                    pgm          converged  f =  6.3807483050e+03  it = 218     f_ev = 271     g_ev = 219     time = 116.88 s
+[ 91/688] MC_2000_7_os5                    p+m          converged  f =  1.5829219141e+04  it = 89      f_ev = 230     g_ev = 205     time = 63.04 s
+[ 92/688] MC_2000_7_os12                   ggmm         converged  f =  3.2579959877e+04  it = 40      f_ev = 41      g_ev = 41      time = 18.59 s
+[ 93/688] MC_2000_7_os3                    p+           converged  f =  9.7630528896e+03  it = 115     f_ev = 252     g_ev = 242     time = 102.55 s
+[ 94/688] MC_2000_7_os2                    p+m          converged  f =  6.3807458716e+03  it = 236     f_ev = 582     g_ev = 528     time = 120.68 s
+[ 95/688] MC_2000_7_os12                   pgm          converged  f =  3.2579959747e+04  it = 84      f_ev = 89      g_ev = 85      time = 42.11 s
+[ 96/688] MC_2000_7_os8                    p+           converged  f =  2.3554624846e+04  it = 72      f_ev = 156     g_ev = 151     time = 65.97 s
+[ 97/688] MC_2000_7_os8                    p+m          converged  f =  2.3554624660e+04  it = 82      f_ev = 234     g_ev = 200     time = 50.86 s
+[ 98/688] MC_2000_7_os2                    p+           converged  f =  6.3807446308e+03  it = 232     f_ev = 486     g_ev = 476     time = 156.05 s
+[ 99/688] MC_2000_7_os12                   p+           converged  f =  3.2579960237e+04  it = 67      f_ev = 144     g_ev = 140     time = 50.02 s
+[100/688] MC_2000_10_os3                   ggmm         converged  f =  1.1816801675e+04  it = 59      f_ev = 60      g_ev = 60      time = 29.10 s
+[101/688] MC_2000_7_os12                   p+m          converged  f =  3.2579959832e+04  it = 77      f_ev = 210     g_ev = 183     time = 57.19 s
+[102/688] MC_2000_10_os2                   ggmm         converged  f =  7.5829984117e+03  it = 117     f_ev = 121     g_ev = 118     time = 59.61 s
+[103/688] MC_2000_10_os5                   ggmm         converged  f =  1.9602567737e+04  it = 41      f_ev = 42      g_ev = 42      time = 20.32 s
+[104/688] MC_2000_10_os3                   pgm          converged  f =  1.1816802285e+04  it = 99      f_ev = 117     g_ev = 100     time = 51.26 s
+[105/688] MC_2000_10_os5                   pgm          converged  f =  1.9602567759e+04  it = 74      f_ev = 77      g_ev = 75      time = 35.70 s
+[106/688] MC_2000_10_os8                   ggmm         converged  f =  2.9656729055e+04  it = 48      f_ev = 49      g_ev = 49      time = 18.85 s
+[107/688] MC_2000_10_os3                   p+           converged  f =  1.1816801680e+04  it = 129     f_ev = 274     g_ev = 267     time = 91.07 s
+[108/688] MC_2000_10_os3                   p+m          converged  f =  1.1816801678e+04  it = 154     f_ev = 394     g_ev = 352     time = 84.74 s
+[109/688] MC_2000_10_os5                   p+           converged  f =  1.9602567928e+04  it = 75      f_ev = 162     g_ev = 157     time = 66.94 s
+[110/688] MC_2000_10_os8                   pgm          converged  f =  2.9656729209e+04  it = 81      f_ev = 84      g_ev = 82      time = 42.26 s
+[111/688] MC_2000_10_os5                   p+m          converged  f =  1.9602567815e+04  it = 90      f_ev = 238     g_ev = 210     time = 66.89 s
+[112/688] MC_2000_10_os12                  ggmm         converged  f =  4.1355442451e+04  it = 50      f_ev = 51      g_ev = 51      time = 20.98 s
+[113/688] MC_2000_10_os8                   p+           converged  f =  2.9656729308e+04  it = 80      f_ev = 170     g_ev = 166     time = 60.25 s
+[114/688] MC_2000_10_os12                  pgm          converged  f =  4.1355443616e+04  it = 79      f_ev = 82      g_ev = 80      time = 45.88 s
+[115/688] MC_2000_10_os8                   p+m          converged  f =  2.9656729594e+04  it = 86      f_ev = 212     g_ev = 193     time = 50.70 s
+[116/688] MC_2000_15_os2                   ggmm         converged  f =  9.0427839873e+03  it = 148     f_ev = 153     g_ev = 149     time = 70.07 s
+[117/688] MC_2000_10_os12                  p+           converged  f =  4.1355442544e+04  it = 83      f_ev = 172     g_ev = 170     time = 83.19 s
+[118/688] MC_2000_10_os12                  p+m          converged  f =  4.1355442741e+04  it = 99      f_ev = 258     g_ev = 229     time = 78.68 s
+[119/688] MC_2000_10_os2                   pgm          converged  f =  7.5830125317e+03  it = 295     f_ev = 368     g_ev = 296     time = 220.59 s
+[120/688] MC_2000_10_os2                   p+           converged  f =  7.5829951421e+03  it = 349     f_ev = 728     g_ev = 714     time = 240.81 s
+[121/688] MC_2000_15_os3                   ggmm         converged  f =  1.4481362092e+04  it = 74      f_ev = 75      g_ev = 75      time = 34.36 s
+[122/688] MC_2000_15_os5                   ggmm         converged  f =  2.4587595031e+04  it = 49      f_ev = 50      g_ev = 50      time = 22.37 s
+[123/688] MC_2000_10_os2                   p+m          converged  f =  7.5830099581e+03  it = 356     f_ev = 920     g_ev = 817     time = 246.20 s
+[124/688] MC_2000_15_os3                   pgm          converged  f =  1.4481364822e+04  it = 107     f_ev = 119     g_ev = 108     time = 73.94 s
+[125/688] MC_2000_15_os5                   pgm          converged  f =  2.4587595055e+04  it = 87      f_ev = 93      g_ev = 88      time = 45.06 s
+[126/688] MC_2000_15_os8                   ggmm         converged  f =  3.7997526327e+04  it = 55      f_ev = 56      g_ev = 56      time = 33.32 s
+[127/688] MC_2000_15_os5                   p+           converged  f =  2.4587595053e+04  it = 96      f_ev = 212     g_ev = 203     time = 79.45 s
+[128/688] MC_2000_15_os8                   pgm          converged  f =  3.7997527059e+04  it = 89      f_ev = 99      g_ev = 90      time = 49.90 s
+[129/688] MC_2000_15_os5                   p+m          converged  f =  2.4587595330e+04  it = 95      f_ev = 250     g_ev = 221     time = 90.12 s
+[130/688] MC_2000_15_os12                  ggmm         converged  f =  5.3146545975e+04  it = 53      f_ev = 54      g_ev = 54      time = 25.40 s
+[131/688] MC_2000_15_os3                   p+m          converged  f =  1.4481362693e+04  it = 172     f_ev = 454     g_ev = 400     time = 149.56 s
+[132/688] MC_2000_15_os3                   p+           converged  f =  1.4481362250e+04  it = 146     f_ev = 312     g_ev = 303     time = 151.27 s
+[133/688] MC_2000_15_os2                   pgm          converged  f =  9.0428172026e+03  it = 327     f_ev = 422     g_ev = 328     time = 229.70 s
+[134/688] MC_2000_15_os8                   p+m          converged  f =  3.7997526729e+04  it = 98      f_ev = 260     g_ev = 229     time = 71.21 s
+[135/688] MC_2000_15_os8                   p+           converged  f =  3.7997526819e+04  it = 93      f_ev = 208     g_ev = 198     time = 96.44 s
+[136/688] MC_2000_15_os2                   p+m          converged  f =  9.0427961458e+03  it = 394     f_ev = 1018    g_ev = 904     time = 252.33 s
+[137/688] MC_2000_15_os12                  p+           converged  f =  5.3146546123e+04  it = 79      f_ev = 180     g_ev = 170     time = 69.57 s
+[138/688] MC_2000_15_os12                  pgm          converged  f =  5.3146546205e+04  it = 110     f_ev = 119     g_ev = 111     time = 81.44 s
+[139/688] MC_2000_20_os3                   ggmm         converged  f =  1.6660746809e+04  it = 75      f_ev = 76      g_ev = 76      time = 39.80 s
+[140/688] MC_2000_15_os12                  p+m          converged  f =  5.3146546035e+04  it = 112     f_ev = 278     g_ev = 252     time = 104.86 s
+[141/688] MC_2000_15_os2                   p+           converged  f =  9.0427845442e+03  it = 333     f_ev = 696     g_ev = 682     time = 324.15 s
+[142/688] MC_2000_20_os2                   ggmm         converged  f =  1.0270488477e+04  it = 196     f_ev = 205     g_ev = 197     time = 140.25 s
+[143/688] MC_2000_20_os5                   ggmm         converged  f =  2.8585086660e+04  it = 62      f_ev = 63      g_ev = 63      time = 43.74 s
+[144/688] MC_2000_20_os3                   pgm          converged  f =  1.6660748720e+04  it = 136     f_ev = 154     g_ev = 137     time = 85.26 s
+[145/688] MC_2000_20_os8                   ggmm         converged  f =  4.4780572984e+04  it = 56      f_ev = 57      g_ev = 57      time = 32.65 s
+[146/688] MC_2000_20_os5                   pgm          converged  f =  2.8585086668e+04  it = 103     f_ev = 114     g_ev = 104     time = 83.34 s
+[147/688] MC_2000_20_os3                   p+m          converged  f =  1.6660747341e+04  it = 178     f_ev = 456     g_ev = 407     time = 142.71 s
+[148/688] MC_2000_20_os8                   pgm          converged  f =  4.4780574158e+04  it = 101     f_ev = 116     g_ev = 102     time = 72.36 s
+[149/688] MC_2000_20_os5                   p+           converged  f =  2.8585086766e+04  it = 101     f_ev = 218     g_ev = 211     time = 119.44 s
+[150/688] MC_2000_20_os5                   p+m          converged  f =  2.8585086832e+04  it = 102     f_ev = 274     g_ev = 240     time = 113.59 s
+[151/688] MC_2000_20_os3                   p+           converged  f =  1.6660746417e+04  it = 189     f_ev = 402     g_ev = 391     time = 216.73 s
+[152/688] MC_2000_20_os12                  ggmm         converged  f =  6.3558696908e+04  it = 63      f_ev = 64      g_ev = 64      time = 37.61 s
+[153/688] MC_1000_2_os2                    ggmm         converged  f =  1.0415334485e+03  it = 47      f_ev = 48      g_ev = 48      time = 3.97 s
+[154/688] MC_2000_20_os8                   p+           converged  f =  4.4780573057e+04  it = 88      f_ev = 186     g_ev = 182     time = 105.80 s
+[155/688] MC_1000_2_os2                    pgm          converged  f =  1.0415335740e+03  it = 134     f_ev = 152     g_ev = 135     time = 12.50 s
+[156/688] MC_2000_20_os8                   p+m          converged  f =  4.4780573007e+04  it = 112     f_ev = 282     g_ev = 254     time = 94.63 s
+[157/688] MC_1000_2_os2                    p+m          converged  f =  1.0415335076e+03  it = 118     f_ev = 282     g_ev = 260     time = 14.58 s
+[158/688] MC_1000_2_os2                    p+           converged  f =  1.0415335188e+03  it = 95      f_ev = 208     g_ev = 200     time = 19.26 s
+[159/688] MC_1000_2_os3                    ggmm         converged  f =  1.5123464266e+03  it = 43      f_ev = 44      g_ev = 44      time = 3.83 s
+[160/688] MC_1000_2_os3                    pgm          converged  f =  1.5123464483e+03  it = 78      f_ev = 82      g_ev = 79      time = 6.96 s
+[161/688] MC_1000_2_os5                    ggmm         converged  f =  2.2731806757e+03  it = 29      f_ev = 30      g_ev = 30      time = 2.73 s
+[162/688] MC_1000_2_os3                    p+m          converged  f =  1.5123465026e+03  it = 94      f_ev = 248     g_ev = 219     time = 12.77 s
+[163/688] MC_1000_2_os5                    pgm          converged  f =  2.2731806696e+03  it = 78      f_ev = 80      g_ev = 79      time = 6.70 s
+[164/688] MC_1000_2_os3                    p+           converged  f =  1.5123464916e+03  it = 107     f_ev = 238     g_ev = 227     time = 23.01 s
+[165/688] MC_1000_2_os5                    p+           converged  f =  2.2731807093e+03  it = 62      f_ev = 144     g_ev = 135     time = 11.51 s
+[166/688] MC_1000_2_os5                    p+m          converged  f =  2.2731807026e+03  it = 73      f_ev = 204     g_ev = 176     time = 10.80 s
+[167/688] MC_1000_2_os8                    ggmm         converged  f =  3.1892296037e+03  it = 36      f_ev = 37      g_ev = 37      time = 3.86 s
+[168/688] MC_1000_2_os8                    pgm          converged  f =  3.1892296407e+03  it = 59      f_ev = 60      g_ev = 60      time = 5.04 s
+[169/688] MC_2000_20_os12                  pgm          converged  f =  6.3558697699e+04  it = 120     f_ev = 135     g_ev = 121     time = 104.90 s
+[170/688] MC_1000_2_os12                   ggmm         converged  f =  4.3946868158e+03  it = 46      f_ev = 47      g_ev = 47      time = 4.28 s
+[171/688] MC_1000_2_os8                    p+           converged  f =  3.1892297564e+03  it = 58      f_ev = 128     g_ev = 123     time = 10.42 s
+[172/688] MC_1000_2_os8                    p+m          converged  f =  3.1892296806e+03  it = 72      f_ev = 180     g_ev = 163     time = 13.07 s
+[173/688] MC_1000_2_os12                   pgm          converged  f =  4.3946868460e+03  it = 58      f_ev = 62      g_ev = 59      time = 6.85 s
+[174/688] MC_1000_2_os12                   p+           converged  f =  4.3946869091e+03  it = 63      f_ev = 130     g_ev = 129     time = 12.01 s
+[175/688] MC_1000_3_os2                    ggmm         converged  f =  1.3758182975e+03  it = 62      f_ev = 64      g_ev = 63      time = 6.32 s
+[176/688] MC_1000_2_os12                   p+m          converged  f =  4.3946868321e+03  it = 75      f_ev = 214     g_ev = 183     time = 12.31 s
+[177/688] MC_1000_3_os3                    ggmm         converged  f =  2.0485672009e+03  it = 40      f_ev = 41      g_ev = 41      time = 3.89 s
+[178/688] MC_1000_3_os3                    pgm          converged  f =  2.0485672815e+03  it = 63      f_ev = 67      g_ev = 64      time = 6.11 s
+[179/688] MC_2000_20_os2                   pgm          converged  f =  1.0270523032e+04  it = 469     f_ev = 598     g_ev = 470     time = 380.16 s
+[180/688] MC_1000_3_os2                    pgm          converged  f =  1.3758206413e+03  it = 164     f_ev = 206     g_ev = 165     time = 25.52 s
+[181/688] MC_1000_3_os5                    ggmm         converged  f =  3.2330091784e+03  it = 39      f_ev = 40      g_ev = 40      time = 4.36 s
+[182/688] MC_1000_3_os3                    p+           converged  f =  2.0485673384e+03  it = 85      f_ev = 188     g_ev = 180     time = 16.00 s
+[183/688] MC_1000_3_os2                    p+           converged  f =  1.3758187666e+03  it = 183     f_ev = 384     g_ev = 376     time = 32.88 s
+[184/688] MC_1000_3_os3                    p+m          converged  f =  2.0485672808e+03  it = 107     f_ev = 260     g_ev = 238     time = 15.16 s
+[185/688] MC_1000_3_os5                    pgm          converged  f =  3.2330091778e+03  it = 80      f_ev = 84      g_ev = 81      time = 9.33 s
+[186/688] MC_2000_20_os12                  p+m          converged  f =  6.3558697271e+04  it = 112     f_ev = 284     g_ev = 255     time = 124.86 s
+[187/688] MC_1000_3_os2                    p+m          converged  f =  1.3758182797e+03  it = 216     f_ev = 540     g_ev = 487     time = 36.07 s
+[188/688] MC_1000_3_os8                    ggmm         converged  f =  4.7651247644e+03  it = 40      f_ev = 41      g_ev = 41      time = 3.84 s
+[189/688] MC_2000_20_os12                  p+           converged  f =  6.3558696932e+04  it = 120     f_ev = 256     g_ev = 249     time = 153.36 s
+[190/688] MC_1000_3_os12                   ggmm         converged  f =  6.6190145891e+03  it = 40      f_ev = 41      g_ev = 41      time = 3.91 s
+[191/688] MC_1000_3_os8                    pgm          converged  f =  4.7651247831e+03  it = 70      f_ev = 73      g_ev = 71      time = 7.62 s
+[192/688] MC_1000_3_os5                    p+           converged  f =  3.2330092009e+03  it = 77      f_ev = 170     g_ev = 163     time = 14.41 s
+[193/688] MC_1000_3_os12                   pgm          converged  f =  6.6190149231e+03  it = 64      f_ev = 69      g_ev = 65      time = 6.82 s
+[194/688] MC_1000_3_os5                    p+m          converged  f =  3.2330092042e+03  it = 85      f_ev = 228     g_ev = 200     time = 12.37 s
+[195/688] MC_1000_4_os2                    ggmm         converged  f =  1.6350893802e+03  it = 98      f_ev = 102     g_ev = 99      time = 9.26 s
+[196/688] MC_1000_3_os8                    p+           converged  f =  4.7651247975e+03  it = 73      f_ev = 160     g_ev = 154     time = 18.30 s
+[197/688] MC_1000_3_os8                    p+m          converged  f =  4.7651247780e+03  it = 87      f_ev = 232     g_ev = 204     time = 17.33 s
+[198/688] MC_1000_3_os12                   p+           converged  f =  6.6190144652e+03  it = 84      f_ev = 190     g_ev = 180     time = 16.77 s
+[199/688] MC_1000_4_os3                    ggmm         converged  f =  2.5527379960e+03  it = 51      f_ev = 52      g_ev = 52      time = 5.56 s
+[200/688] MC_1000_3_os12                   p+m          converged  f =  6.6190145204e+03  it = 90      f_ev = 230     g_ev = 206     time = 16.76 s
+[201/688] MC_1000_4_os5                    ggmm         converged  f =  4.1097572762e+03  it = 46      f_ev = 47      g_ev = 47      time = 5.51 s
+[202/688] MC_1000_4_os3                    pgm          converged  f =  2.5527379795e+03  it = 93      f_ev = 110     g_ev = 94      time = 14.42 s
+[203/688] MC_1000_4_os5                    pgm          converged  f =  4.1097572780e+03  it = 95      f_ev = 106     g_ev = 96      time = 13.30 s
+[204/688] MC_2000_20_os2                   p+           converged  f =  1.0270483017e+04  it = 463     f_ev = 970     g_ev = 949     time = 412.51 s
+[205/688] MC_1000_4_os3                    p+m          converged  f =  2.5527379758e+03  it = 126     f_ev = 310     g_ev = 282     time = 20.32 s
+[206/688] MC_1000_4_os3                    p+           converged  f =  2.5527380268e+03  it = 106     f_ev = 230     g_ev = 222     time = 20.75 s
+[207/688] MC_1000_4_os8                    ggmm         converged  f =  6.0971155370e+03  it = 50      f_ev = 51      g_ev = 51      time = 5.09 s
+[208/688] MC_1000_4_os2                    pgm          converged  f =  1.6349281146e+03  it = 253     f_ev = 309     g_ev = 254     time = 39.37 s
+[209/688] MC_1000_4_os2                    p+           converged  f =  1.6351605051e+03  it = 211     f_ev = 432     g_ev = 428     time = 39.34 s
+[210/688] MC_1000_4_os5                    p+           converged  f =  4.1097573185e+03  it = 72      f_ev = 164     g_ev = 155     time = 17.15 s
+[211/688] MC_1000_4_os8                    pgm          converged  f =  6.0971156431e+03  it = 76      f_ev = 82      g_ev = 77      time = 9.06 s
+[212/688] MC_1000_4_os12                   ggmm         converged  f =  8.3347502040e+03  it = 50      f_ev = 51      g_ev = 51      time = 5.34 s
+[213/688] MC_1000_4_os12                   pgm          converged  f =  8.3347504723e+03  it = 79      f_ev = 85      g_ev = 80      time = 8.18 s
+[214/688] MC_1000_4_os5                    p+m          converged  f =  4.1097573090e+03  it = 87      f_ev = 210     g_ev = 193     time = 16.62 s
+[215/688] MC_1000_4_os2                    p+m          converged  f =  1.6351604422e+03  it = 306     f_ev = 770     g_ev = 692     time = 43.25 s
+[216/688] MC_1000_4_os8                    p+           converged  f =  6.0971156030e+03  it = 80      f_ev = 176     g_ev = 169     time = 16.01 s
+[217/688] MC_1000_4_os8                    p+m          converged  f =  6.0971156870e+03  it = 87      f_ev = 220     g_ev = 198     time = 13.16 s
+[218/688] MC_1000_5_os3                    ggmm         converged  f =  2.8156939569e+03  it = 59      f_ev = 60      g_ev = 60      time = 5.75 s
+[219/688] MC_1000_5_os2                    ggmm         converged  f =  1.8753470302e+03  it = 106     f_ev = 110     g_ev = 107     time = 12.36 s
+[220/688] MC_1000_5_os3                    pgm          converged  f =  2.8156946759e+03  it = 83      f_ev = 90      g_ev = 84      time = 8.78 s
+[221/688] MC_1000_4_os12                   p+           converged  f =  8.3347502090e+03  it = 95      f_ev = 206     g_ev = 199     time = 21.49 s
+[222/688] MC_1000_5_os5                    ggmm         converged  f =  4.6962285746e+03  it = 46      f_ev = 47      g_ev = 47      time = 4.51 s
+[223/688] MC_1000_4_os12                   p+m          converged  f =  8.3347502142e+03  it = 111     f_ev = 292     g_ev = 258     time = 23.31 s
+[224/688] MC_1000_5_os5                    pgm          converged  f =  4.6962285660e+03  it = 93      f_ev = 99      g_ev = 94      time = 11.46 s
+[225/688] MC_1000_5_os3                    p+           converged  f =  2.8156940073e+03  it = 113     f_ev = 236     g_ev = 232     time = 21.00 s
+[226/688] MC_1000_5_os5                    p+           converged  f =  4.6962286089e+03  it = 83      f_ev = 178     g_ev = 173     time = 15.57 s
+[227/688] MC_1000_5_os2                    pgm          converged  f =  1.8758566629e+03  it = 218     f_ev = 280     g_ev = 219     time = 32.16 s
+[228/688] MC_1000_5_os8                    ggmm         converged  f =  7.1073304164e+03  it = 52      f_ev = 53      g_ev = 53      time = 6.62 s
+[229/688] MC_1000_5_os3                    p+m          converged  f =  2.8156941839e+03  it = 138     f_ev = 356     g_ev = 317     time = 22.86 s
+[230/688] MC_1000_5_os5                    p+m          converged  f =  4.6962286061e+03  it = 96      f_ev = 236     g_ev = 215     time = 17.77 s
+[231/688] MC_1000_5_os8                    pgm          converged  f =  7.1073308088e+03  it = 75      f_ev = 84      g_ev = 76      time = 8.01 s
+[232/688] MC_1000_5_os12                   ggmm         converged  f =  9.9132948433e+03  it = 53      f_ev = 54      g_ev = 54      time = 6.63 s
+[233/688] MC_1000_5_os2                    p+m          converged  f =  1.8753480820e+03  it = 307     f_ev = 792     g_ev = 704     time = 43.08 s
+[234/688] MC_1000_5_os8                    p+           converged  f =  7.1073305232e+03  it = 76      f_ev = 164     g_ev = 159     time = 15.04 s
+[235/688] MC_1000_5_os12                   pgm          converged  f =  9.9132949267e+03  it = 100     f_ev = 115     g_ev = 101     time = 14.65 s
+[236/688] MC_1000_5_os8                    p+m          converged  f =  7.1073304744e+03  it = 95      f_ev = 240     g_ev = 216     time = 15.12 s
+[237/688] MC_1000_5_os12                   p+m          converged  f =  9.9132948733e+03  it = 102     f_ev = 254     g_ev = 230     time = 17.11 s
+[238/688] MC_1000_7_os3                    ggmm         converged  f =  3.4146450639e+03  it = 61      f_ev = 62      g_ev = 62      time = 6.83 s
+[239/688] MC_1000_5_os12                   p+           converged  f =  9.9132948432e+03  it = 89      f_ev = 186     g_ev = 183     time = 21.73 s
+[240/688] MC_1000_5_os2                    p+           converged  f =  1.8753476218e+03  it = 272     f_ev = 574     g_ev = 560     time = 62.72 s
+[241/688] MC_1000_7_os3                    pgm          converged  f =  3.4146450744e+03  it = 118     f_ev = 132     g_ev = 119     time = 14.51 s
+[242/688] MC_1000_7_os2                    ggmm         converged  f =  2.1981567974e+03  it = 237     f_ev = 250     g_ev = 238     time = 29.39 s
+[243/688] MC_1000_7_os5                    ggmm         converged  f =  5.7763275153e+03  it = 45      f_ev = 46      g_ev = 46      time = 5.43 s
+[244/688] MC_1000_7_os5                    pgm          converged  f =  5.7763274557e+03  it = 92      f_ev = 102     g_ev = 93      time = 10.89 s
+[245/688] MC_1000_7_os3                    p+           converged  f =  3.4146450123e+03  it = 146     f_ev = 302     g_ev = 298     time = 27.90 s
+[246/688] MC_1000_7_os8                    ggmm         converged  f =  8.9229069399e+03  it = 59      f_ev = 60      g_ev = 60      time = 6.25 s
+[247/688] MC_1000_7_os5                    p+m          converged  f =  5.7763275161e+03  it = 97      f_ev = 240     g_ev = 218     time = 18.78 s
+[248/688] MC_1000_7_os3                    p+m          converged  f =  3.4146450495e+03  it = 174     f_ev = 444     g_ev = 397     time = 30.71 s
+[249/688] MC_1000_7_os5                    p+           converged  f =  5.7763274795e+03  it = 86      f_ev = 184     g_ev = 179     time = 20.36 s
+[250/688] MC_1000_7_os12                   ggmm         converged  f =  1.2467911750e+04  it = 49      f_ev = 50      g_ev = 50      time = 6.32 s
+[251/688] MC_1000_7_os8                    pgm          converged  f =  8.9229069454e+03  it = 118     f_ev = 131     g_ev = 119     time = 13.80 s
+[252/688] MC_1000_7_os12                   pgm          converged  f =  1.2467912016e+04  it = 100     f_ev = 107     g_ev = 101     time = 13.82 s
+[253/688] MC_1000_7_os8                    p+           converged  f =  8.9229069420e+03  it = 96      f_ev = 206     g_ev = 200     time = 20.52 s
+[254/688] MC_1000_7_os8                    p+m          converged  f =  8.9229070990e+03  it = 101     f_ev = 256     g_ev = 230     time = 21.53 s
+[255/688] MC_1000_7_os12                   p+m          converged  f =  1.2467911673e+04  it = 107     f_ev = 276     g_ev = 246     time = 19.96 s
+[256/688] MC_1000_7_os12                   p+           converged  f =  1.2467911652e+04  it = 109     f_ev = 234     g_ev = 227     time = 28.93 s
+[257/688] MC_1000_10_os2                   ggmm         converged  f =  2.5585771975e+03  it = 153     f_ev = 160     g_ev = 154     time = 21.62 s
+[258/688] MC_1000_10_os3                   ggmm         converged  f =  4.1523707986e+03  it = 83      f_ev = 84      g_ev = 84      time = 11.34 s
+[259/688] MC_1000_7_os2                    pgm          converged  f =  2.1981608449e+03  it = 644     f_ev = 866     g_ev = 645     time = 98.84 s
+[260/688] MC_1000_10_os3                   pgm          converged  f =  4.1523717804e+03  it = 123     f_ev = 138     g_ev = 124     time = 18.99 s
+[261/688] MC_1000_7_os2                    p+           converged  f =  2.1981567749e+03  it = 517     f_ev = 1078    g_ev = 1057    time = 98.29 s
+[262/688] MC_1000_7_os2                    p+m          converged  f =  2.1981592496e+03  it = 594     f_ev = 1460    g_ev = 1325    time = 99.46 s
+[263/688] MC_2000_20_os2                   p+m          converged  f =  1.0270501828e+04  it = 577     f_ev = 1552    g_ev = 1354    time = 572.09 s
+[264/688] MC_1000_10_os5                   ggmm         converged  f =  7.0422349143e+03  it = 51      f_ev = 52      g_ev = 52      time = 6.47 s
+[265/688] MC_1000_10_os5                   pgm          converged  f =  7.0422350775e+03  it = 87      f_ev = 96      g_ev = 88      time = 10.41 s
+[266/688] MC_1000_10_os8                   ggmm         converged  f =  1.1024837932e+04  it = 62      f_ev = 63      g_ev = 63      time = 8.60 s
+[267/688] MC_1000_10_os2                   pgm          converged  f =  2.5585890655e+03  it = 345     f_ev = 457     g_ev = 346     time = 55.47 s
+[268/688] MC_1000_10_os3                   p+m          converged  f =  4.1523713424e+03  it = 173     f_ev = 446     g_ev = 397     time = 26.77 s
+[269/688] MC_1000_10_os8                   pgm          converged  f =  1.1024838014e+04  it = 113     f_ev = 122     g_ev = 114     time = 14.96 s
+[270/688] MC_1000_10_os5                   p+m          converged  f =  7.0422350711e+03  it = 106     f_ev = 272     g_ev = 243     time = 21.92 s
+[271/688] MC_1000_10_os5                   p+           converged  f =  7.0422349370e+03  it = 93      f_ev = 208     g_ev = 198     time = 24.70 s
+[272/688] MC_1000_10_os3                   p+           converged  f =  4.1523709561e+03  it = 151     f_ev = 318     g_ev = 311     time = 37.30 s
+[273/688] MC_1000_10_os12                  ggmm         converged  f =  1.5601507996e+04  it = 58      f_ev = 59      g_ev = 59      time = 6.74 s
+[274/688] MC_1000_10_os8                   p+m          converged  f =  1.1024838079e+04  it = 109     f_ev = 272     g_ev = 246     time = 19.15 s
+[275/688] MC_1000_10_os2                   p+m          converged  f =  2.5585792898e+03  it = 442     f_ev = 1164    g_ev = 1025    time = 68.45 s
+[276/688] MC_1000_10_os8                   p+           converged  f =  1.1024837940e+04  it = 107     f_ev = 232     g_ev = 224     time = 27.54 s
+[277/688] MC_1000_10_os12                  pgm          converged  f =  1.5601508209e+04  it = 126     f_ev = 141     g_ev = 127     time = 17.55 s
+[278/688] MC_1000_10_os12                  p+m          converged  f =  1.5601507981e+04  it = 110     f_ev = 278     g_ev = 250     time = 26.38 s
+[279/688] MC_1000_10_os2                   p+           converged  f =  2.5585773181e+03  it = 370     f_ev = 790     g_ev = 766     time = 89.06 s
+[280/688] MC_1000_15_os2                   ggmm         converged  f =  3.0052190391e+03  it = 180     f_ev = 188     g_ev = 181     time = 29.34 s
+[281/688] MC_1000_10_os12                  p+           converged  f =  1.5601508137e+04  it = 118     f_ev = 256     g_ev = 247     time = 31.67 s
+[282/688] MC_1000_15_os3                   ggmm         converged  f =  4.9510561487e+03  it = 100     f_ev = 101     g_ev = 101     time = 16.59 s
+[283/688] MC_1000_15_os5                   ggmm         converged  f =  8.7072693444e+03  it = 56      f_ev = 57      g_ev = 57      time = 10.54 s
+[284/688] MC_1000_15_os3                   pgm          converged  f =  4.9510577396e+03  it = 156     f_ev = 191     g_ev = 157     time = 26.65 s
+[285/688] MC_1000_15_os5                   pgm          converged  f =  8.7072694405e+03  it = 102     f_ev = 113     g_ev = 103     time = 19.13 s
+[286/688] MC_1000_15_os8                   ggmm         converged  f =  1.3845087954e+04  it = 71      f_ev = 72      g_ev = 72      time = 10.07 s
+[287/688] MC_1000_15_os5                   p+           converged  f =  8.7072692968e+03  it = 115     f_ev = 244     g_ev = 238     time = 32.00 s
+[288/688] MC_1000_15_os5                   p+m          converged  f =  8.7072694428e+03  it = 110     f_ev = 288     g_ev = 255     time = 27.49 s
+[289/688] MC_1000_15_os8                   p+           converged  f =  1.3845088032e+04  it = 97      f_ev = 206     g_ev = 201     time = 24.86 s
+[290/688] MC_1000_15_os3                   p+m          converged  f =  4.9510564379e+03  it = 238     f_ev = 600     g_ev = 539     time = 53.79 s
+[291/688] MC_1000_15_os8                   pgm          converged  f =  1.3845088141e+04  it = 128     f_ev = 162     g_ev = 129     time = 30.95 s
+[292/688] MC_1000_15_os3                   p+           converged  f =  4.9510561630e+03  it = 206     f_ev = 436     g_ev = 425     time = 58.02 s
+[293/688] MC_1000_15_os8                   p+m          converged  f =  1.3845087958e+04  it = 128     f_ev = 312     g_ev = 285     time = 32.15 s
+[294/688] MC_1000_20_os3                   ggmm         converged  f =  5.5402127069e+03  it = 105     f_ev = 106     g_ev = 106     time = 19.36 s
+[295/688] MC_1000_15_os2                   p+m          converged  f =  3.0052339367e+03  it = 520     f_ev = 1394    g_ev = 1218    time = 103.54 s
+[296/688] MC_1000_15_os2                   pgm          converged  f =  3.0052320960e+03  it = 543     f_ev = 733     g_ev = 544     time = 113.20 s
+[297/688] MC_1000_20_os2                   ggmm         converged  f =  3.3602682940e+03  it = 304     f_ev = 321     g_ev = 305     time = 57.59 s
+[298/688] MC_1000_20_os5                   ggmm         converged  f =  1.0056713165e+04  it = 70      f_ev = 71      g_ev = 71      time = 11.88 s
+[299/688] MC_1000_20_os3                   pgm          converged  f =  5.5402153149e+03  it = 173     f_ev = 210     g_ev = 174     time = 39.54 s
+[300/688] MC_1000_15_os2                   p+           converged  f =  3.0052136446e+03  it = 580     f_ev = 1222    g_ev = 1192    time = 130.81 s
+[301/688] MC_1000_20_os5                   pgm          converged  f =  1.0056713429e+04  it = 109     f_ev = 118     g_ev = 110     time = 21.65 s
+[302/688] MC_1000_20_os8                   ggmm         converged  f =  1.6361055534e+04  it = 75      f_ev = 76      g_ev = 76      time = 13.09 s
+[303/688] MC_1000_20_os5                   p+           converged  f =  1.0056713190e+04  it = 117     f_ev = 246     g_ev = 241     time = 31.44 s
+[304/688] MC_1000_20_os3                   p+           converged  f =  5.5402127130e+03  it = 219     f_ev = 458     g_ev = 449     time = 67.07 s
+[305/688] MC_1000_20_os3                   p+m          converged  f =  5.5402128046e+03  it = 236     f_ev = 616     g_ev = 545     time = 54.70 s
+[306/688] MC_1000_20_os5                   p+m          converged  f =  1.0056713192e+04  it = 135     f_ev = 322     g_ev = 297     time = 36.32 s
+[307/688] MC_500_2_os2                     ggmm         converged  f =  3.6009197825e+02  it = 40      f_ev = 41      g_ev = 41      time = 1.27 s
+[308/688] MC_500_2_os2                     pgm          converged  f =  3.6009201834e+02  it = 121     f_ev = 151     g_ev = 122     time = 2.49 s
+[309/688] MC_500_2_os3                     ggmm         converged  f =  5.3368826033e+02  it = 41      f_ev = 42      g_ev = 42      time = 0.78 s
+[310/688] MC_500_2_os2                     p+m          converged  f =  3.6009198890e+02  it = 82      f_ev = 208     g_ev = 187     time = 3.50 s
+[311/688] MC_500_2_os2                     p+           converged  f =  3.6009202190e+02  it = 76      f_ev = 166     g_ev = 160     time = 3.89 s
+[312/688] MC_500_2_os3                     pgm          converged  f =  5.3368825846e+02  it = 107     f_ev = 115     g_ev = 108     time = 2.07 s
+[313/688] MC_500_2_os5                     ggmm         converged  f =  8.4927130763e+02  it = 41      f_ev = 42      g_ev = 42      time = 0.79 s
+[314/688] MC_500_2_os5                     pgm          converged  f =  8.4927130741e+02  it = 94      f_ev = 105     g_ev = 95      time = 1.86 s
+[315/688] MC_500_2_os3                     p+m          converged  f =  5.3368828145e+02  it = 80      f_ev = 190     g_ev = 176     time = 3.39 s
+[316/688] MC_500_2_os3                     p+           converged  f =  5.3368828582e+02  it = 71      f_ev = 156     g_ev = 150     time = 3.93 s
+[317/688] MC_500_2_os8                     ggmm         converged  f =  1.2101030902e+03  it = 48      f_ev = 49      g_ev = 49      time = 1.41 s
+[318/688] MC_500_2_os5                     p+           converged  f =  8.4927131316e+02  it = 76      f_ev = 166     g_ev = 160     time = 3.09 s
+[319/688] MC_500_2_os8                     pgm          converged  f =  1.2101030954e+03  it = 97      f_ev = 102     g_ev = 98      time = 2.04 s
+[320/688] MC_500_2_os5                     p+m          converged  f =  8.4927131802e+02  it = 98      f_ev = 254     g_ev = 226     time = 4.45 s
+[321/688] MC_1000_20_os8                   pgm          converged  f =  1.6361055882e+04  it = 146     f_ev = 175     g_ev = 147     time = 36.78 s
+[322/688] MC_500_2_os8                     p+           converged  f =  1.2101031411e+03  it = 73      f_ev = 158     g_ev = 153     time = 2.96 s
+[323/688] MC_500_2_os12                    ggmm         converged  f =  1.6532790126e+03  it = 48      f_ev = 49      g_ev = 49      time = 1.65 s
+[324/688] MC_500_2_os8                     p+m          converged  f =  1.2101031265e+03  it = 77      f_ev = 188     g_ev = 172     time = 3.26 s
+[325/688] MC_500_2_os12                    pgm          converged  f =  1.6532790487e+03  it = 81      f_ev = 91      g_ev = 82      time = 2.54 s
+[326/688] MC_1000_20_os8                   p+           converged  f =  1.6361055803e+04  it = 124     f_ev = 264     g_ev = 257     time = 35.43 s
+[327/688] MC_500_2_os12                    p+           converged  f =  1.6532789992e+03  it = 84      f_ev = 172     g_ev = 171     time = 3.60 s
+[328/688] MC_500_2_os12                    p+m          converged  f =  1.6532791630e+03  it = 81      f_ev = 208     g_ev = 186     time = 3.59 s
+[329/688] MC_500_3_os3                     ggmm         converged  f =  7.2570928711e+02  it = 50      f_ev = 51      g_ev = 51      time = 1.25 s
+[330/688] MC_500_3_os2                     ggmm         converged  f =  4.6408440165e+02  it = 161     f_ev = 170     g_ev = 162     time = 6.10 s
+[331/688] MC_500_3_os3                     pgm          converged  f =  7.2570934314e+02  it = 106     f_ev = 123     g_ev = 107     time = 2.81 s
+[332/688] MC_1000_20_os8                   p+m          converged  f =  1.6361055546e+04  it = 128     f_ev = 322     g_ev = 290     time = 32.41 s
+[333/688] MC_500_3_os5                     ggmm         converged  f =  1.1814570986e+03  it = 44      f_ev = 45      g_ev = 45      time = 0.98 s
+[334/688] MC_500_3_os3                     p+           converged  f =  7.2570927900e+02  it = 112     f_ev = 232     g_ev = 229     time = 5.49 s
+[335/688] MC_500_3_os3                     p+m          converged  f =  7.2570927495e+02  it = 132     f_ev = 336     g_ev = 301     time = 5.22 s
+[336/688] MC_500_3_os5                     pgm          converged  f =  1.1814570819e+03  it = 92      f_ev = 106     g_ev = 93      time = 2.38 s
+[337/688] MC_500_3_os8                     ggmm         converged  f =  1.7821929720e+03  it = 47      f_ev = 48      g_ev = 48      time = 1.04 s
+[338/688] MC_500_3_os2                     p+m          converged  f =  4.6411717744e+02  it = 353     f_ev = 870     g_ev = 789     time = 10.78 s
+[339/688] MC_500_3_os8                     pgm          converged  f =  1.7821929654e+03  it = 103     f_ev = 108     g_ev = 104     time = 2.28 s
+[340/688] MC_500_3_os5                     p+           converged  f =  1.1814571029e+03  it = 80      f_ev = 174     g_ev = 168     time = 4.16 s
+[341/688] MC_500_3_os5                     p+m          converged  f =  1.1814570855e+03  it = 98      f_ev = 240     g_ev = 219     time = 3.86 s
+[342/688] MC_500_3_os2                     p+           converged  f =  4.6408450363e+02  it = 339     f_ev = 704     g_ev = 692     time = 14.08 s
+[343/688] MC_500_3_os8                     p+           converged  f =  1.7821929594e+03  it = 91      f_ev = 194     g_ev = 189     time = 4.04 s
+[344/688] MC_500_3_os12                    ggmm         converged  f =  2.5423633042e+03  it = 56      f_ev = 57      g_ev = 57      time = 1.60 s
+[345/688] MC_500_3_os2                     pgm          converged  f =  4.6429810055e+02  it = 439     f_ev = 584     g_ev = 440     time = 17.82 s
+[346/688] MC_500_3_os12                    pgm          converged  f =  2.5423633779e+03  it = 106     f_ev = 120     g_ev = 107     time = 3.18 s
+[347/688] MC_500_3_os8                     p+m          converged  f =  1.7821929442e+03  it = 118     f_ev = 312     g_ev = 275     time = 4.30 s
+[348/688] MC_500_3_os12                    p+           converged  f =  2.5423633525e+03  it = 87      f_ev = 186     g_ev = 181     time = 4.07 s
+[349/688] MC_500_3_os12                    p+m          converged  f =  2.5423633256e+03  it = 94      f_ev = 234     g_ev = 212     time = 3.40 s
+[350/688] MC_500_4_os2                     ggmm         converged  f =  5.4690525591e+02  it = 193     f_ev = 203     g_ev = 194     time = 4.78 s
+[351/688] MC_500_4_os3                     ggmm         converged  f =  8.8466154438e+02  it = 125     f_ev = 129     g_ev = 126     time = 2.86 s
+[352/688] MC_500_4_os3                     pgm          converged  f =  8.8466159851e+02  it = 229     f_ev = 296     g_ev = 230     time = 5.87 s
+[353/688] MC_500_4_os5                     ggmm         converged  f =  1.4872660352e+03  it = 54      f_ev = 55      g_ev = 55      time = 1.14 s
+[354/688] MC_500_4_os5                     pgm          converged  f =  1.4872660594e+03  it = 103     f_ev = 117     g_ev = 104     time = 2.32 s
+[355/688] MC_500_4_os2                     p+m          converged  f =  5.4690575925e+02  it = 365     f_ev = 892     g_ev = 812     time = 11.19 s
+[356/688] MC_500_4_os5                     p+           converged  f =  1.4872660675e+03  it = 88      f_ev = 190     g_ev = 184     time = 3.75 s
+[357/688] MC_500_4_os5                     p+m          converged  f =  1.4872660468e+03  it = 102     f_ev = 240     g_ev = 223     time = 3.27 s
+[358/688] MC_500_4_os8                     ggmm         converged  f =  2.2468290580e+03  it = 66      f_ev = 67      g_ev = 67      time = 1.62 s
+[359/688] MC_500_4_os2                     p+           converged  f =  5.4690531618e+02  it = 322     f_ev = 674     g_ev = 660     time = 17.06 s
+[360/688] MC_500_4_os2                     pgm          converged  f =  5.4689660056e+02  it = 469     f_ev = 637     g_ev = 470     time = 17.42 s
+[361/688] MC_500_4_os8                     pgm          converged  f =  2.2468291662e+03  it = 105     f_ev = 128     g_ev = 106     time = 2.92 s
+[362/688] MC_500_4_os12                    ggmm         converged  f =  3.1703196703e+03  it = 66      f_ev = 67      g_ev = 67      time = 2.20 s
+[363/688] MC_500_4_os8                     p+           converged  f =  2.2468290810e+03  it = 90      f_ev = 190     g_ev = 186     time = 3.93 s
+[364/688] MC_500_4_os12                    pgm          converged  f =  3.1703196843e+03  it = 149     f_ev = 162     g_ev = 150     time = 3.55 s
+[365/688] MC_500_4_os8                     p+m          converged  f =  2.2468290873e+03  it = 103     f_ev = 252     g_ev = 230     time = 5.38 s
+[366/688] MC_500_4_os3                     p+m          converged  f =  8.8466156180e+02  it = 528     f_ev = 1462    g_ev = 1260    time = 18.54 s
+[367/688] MC_500_4_os3                     p+           converged  f =  8.8466155600e+02  it = 387     f_ev = 816     g_ev = 796     time = 19.94 s
+[368/688] MC_500_4_os12                    p+m          converged  f =  3.1703196913e+03  it = 114     f_ev = 288     g_ev = 259     time = 4.55 s
+[369/688] MC_500_4_os12                    p+           converged  f =  3.1703197098e+03  it = 113     f_ev = 234     g_ev = 231     time = 5.92 s
+[370/688] MC_500_5_os2                     ggmm         converged  f =  6.4068211157e+02  it = 193     f_ev = 201     g_ev = 194     time = 4.43 s
+[371/688] MC_500_5_os3                     ggmm         converged  f =  1.0047001680e+03  it = 90      f_ev = 92      g_ev = 91      time = 1.93 s
+[372/688] MC_500_5_os3                     pgm          converged  f =  1.0047001808e+03  it = 196     f_ev = 242     g_ev = 197     time = 7.29 s
+[373/688] MC_500_5_os3                     p+m          converged  f =  1.0047002283e+03  it = 190     f_ev = 460     g_ev = 421     time = 6.64 s
+[374/688] MC_500_5_os3                     p+           converged  f =  1.0047001418e+03  it = 174     f_ev = 368     g_ev = 359     time = 7.94 s
+[375/688] MC_500_5_os5                     ggmm         converged  f =  1.7172777779e+03  it = 57      f_ev = 58      g_ev = 58      time = 1.39 s
+[376/688] MC_500_5_os5                     pgm          converged  f =  1.7172777846e+03  it = 126     f_ev = 138     g_ev = 127     time = 3.02 s
+[377/688] MC_500_5_os5                     p+           converged  f =  1.7172778646e+03  it = 84      f_ev = 174     g_ev = 172     time = 3.87 s
+[378/688] MC_500_5_os8                     ggmm         converged  f =  2.6383863000e+03  it = 61      f_ev = 62      g_ev = 62      time = 1.64 s
+[379/688] MC_500_5_os5                     p+m          converged  f =  1.7172778004e+03  it = 96      f_ev = 234     g_ev = 214     time = 4.41 s
+[380/688] MC_500_5_os8                     pgm          converged  f =  2.6383862782e+03  it = 131     f_ev = 145     g_ev = 132     time = 3.12 s
+[381/688] MC_500_5_os12                    ggmm         converged  f =  3.6843846011e+03  it = 64      f_ev = 65      g_ev = 65      time = 1.64 s
+[382/688] MC_500_5_os8                     p+m          converged  f =  2.6383862665e+03  it = 114     f_ev = 272     g_ev = 251     time = 4.20 s
+[383/688] MC_500_5_os8                     p+           converged  f =  2.6383863211e+03  it = 102     f_ev = 216     g_ev = 211     time = 4.72 s
+[384/688] MC_500_5_os2                     p+           converged  f =  6.4030584811e+02  it = 461     f_ev = 952     g_ev = 938     time = 20.21 s
+[385/688] MC_500_5_os2                     p+m          converged  f =  6.4030604395e+02  it = 583     f_ev = 1458    g_ev = 1313    time = 22.19 s
+[386/688] MC_500_5_os2                     pgm          converged  f =  6.4068254782e+02  it = 527     f_ev = 719     g_ev = 528     time = 23.31 s
+[387/688] MC_500_5_os12                    pgm          converged  f =  3.6843847017e+03  it = 135     f_ev = 173     g_ev = 136     time = 4.11 s
+[388/688] MC_500_5_os12                    p+m          converged  f =  3.6843846024e+03  it = 118     f_ev = 292     g_ev = 265     time = 4.58 s
+[389/688] MC_500_7_os2                     ggmm         converged  f =  7.2470929085e+02  it = 193     f_ev = 203     g_ev = 194     time = 4.53 s
+[390/688] MC_500_5_os12                    p+           converged  f =  3.6843846275e+03  it = 98      f_ev = 216     g_ev = 207     time = 6.41 s
+[391/688] MC_500_7_os3                     ggmm         converged  f =  1.1856895580e+03  it = 93      f_ev = 96      g_ev = 94      time = 2.32 s
+[392/688] MC_500_7_os3                     pgm          converged  f =  1.1856897011e+03  it = 166     f_ev = 206     g_ev = 167     time = 4.98 s
+[393/688] MC_500_7_os5                     ggmm         converged  f =  2.0491566580e+03  it = 61      f_ev = 62      g_ev = 62      time = 1.46 s
+[394/688] MC_500_7_os5                     pgm          converged  f =  2.0491566829e+03  it = 115     f_ev = 129     g_ev = 116     time = 2.90 s
+[395/688] MC_500_7_os3                     p+m          converged  f =  1.1856895693e+03  it = 207     f_ev = 524     g_ev = 470     time = 7.26 s
+[396/688] MC_500_7_os3                     p+           converged  f =  1.1856895820e+03  it = 181     f_ev = 382     g_ev = 373     time = 11.15 s
+[397/688] MC_500_7_os5                     p+m          converged  f =  2.0491567217e+03  it = 109     f_ev = 274     g_ev = 247     time = 4.24 s
+[398/688] MC_500_7_os5                     p+           converged  f =  2.0491566660e+03  it = 107     f_ev = 222     g_ev = 219     time = 5.13 s
+[399/688] MC_500_7_os8                     ggmm         converged  f =  3.3111054667e+03  it = 68      f_ev = 69      g_ev = 69      time = 1.93 s
+[400/688] MC_500_7_os8                     pgm          converged  f =  3.3111055154e+03  it = 141     f_ev = 165     g_ev = 142     time = 3.85 s
+[401/688] MC_500_7_os8                     p+           converged  f =  3.3111055072e+03  it = 117     f_ev = 244     g_ev = 240     time = 5.66 s
+[402/688] MC_500_7_os8                     p+m          converged  f =  3.3111054817e+03  it = 130     f_ev = 316     g_ev = 289     time = 6.19 s
+[403/688] MC_500_7_os2                     p+           converged  f =  7.2470889960e+02  it = 530     f_ev = 1096    g_ev = 1079    time = 28.98 s
+[404/688] MC_500_7_os2                     p+m          converged  f =  7.2470930305e+02  it = 843     f_ev = 2216    g_ev = 1952    time = 29.34 s
+[405/688] MC_500_10_os2                    ggmm         converged  f =  8.2573320152e+02  it = 426     f_ev = 461     g_ev = 427     time = 11.18 s
+[406/688] MC_500_7_os2                     pgm          converged  f =  7.2471176671e+02  it = 721     f_ev = 977     g_ev = 722     time = 31.69 s
+[407/688] MC_500_10_os3                    ggmm         converged  f =  1.3805864774e+03  it = 121     f_ev = 122     g_ev = 122     time = 2.97 s
+[408/688] MC_500_10_os3                    pgm          converged  f =  1.3805866060e+03  it = 295     f_ev = 376     g_ev = 296     time = 8.62 s
+[409/688] MC_500_10_os5                    ggmm         converged  f =  2.4360680433e+03  it = 60      f_ev = 61      g_ev = 61      time = 1.53 s
+[410/688] MC_1000_20_os2                   pgm          converged  f =  3.3603187546e+03  it = 991     f_ev = 1345    g_ev = 992     time = 217.15 s
+[411/688] MC_500_10_os5                    pgm          converged  f =  2.4360680311e+03  it = 133     f_ev = 144     g_ev = 134     time = 3.50 s
+[412/688] MC_500_10_os3                    p+m          converged  f =  1.3805864816e+03  it = 314     f_ev = 762     g_ev = 696     time = 11.06 s
+[413/688] MC_500_10_os3                    p+           converged  f =  1.3805864820e+03  it = 240     f_ev = 508     g_ev = 495     time = 13.94 s
+[414/688] MC_500_10_os8                    ggmm         converged  f =  4.0232795390e+03  it = 79      f_ev = 80      g_ev = 80      time = 2.21 s
+[415/688] MC_500_10_os5                    p+           converged  f =  2.4360680475e+03  it = 109     f_ev = 232     g_ev = 226     time = 5.07 s
+[416/688] MC_500_10_os5                    p+m          converged  f =  2.4360680300e+03  it = 143     f_ev = 360     g_ev = 324     time = 6.10 s
+[417/688] MC_500_10_os8                    pgm          converged  f =  4.0232796090e+03  it = 160     f_ev = 190     g_ev = 161     time = 7.42 s
+[418/688] MC_500_10_os8                    p+           converged  f =  4.0232795527e+03  it = 119     f_ev = 252     g_ev = 246     time = 6.67 s
+[419/688] MC_500_10_os8                    p+m          converged  f =  4.0232795456e+03  it = 134     f_ev = 342     g_ev = 306     time = 6.16 s
+[420/688] MC_500_15_os2                    ggmm         converged  f =  9.7027398899e+02  it = 333     f_ev = 349     g_ev = 334     time = 10.22 s
+[421/688] MC_500_15_os3                    ggmm         converged  f =  1.6500928345e+03  it = 125     f_ev = 127     g_ev = 126     time = 4.19 s
+[422/688] MC_500_15_os3                    pgm          converged  f =  1.6500931201e+03  it = 277     f_ev = 364     g_ev = 278     time = 11.19 s
+[423/688] MC_500_10_os2                    p+           converged  f =  8.2573296218e+02  it = 998     f_ev = 2094    g_ev = 2046    time = 58.13 s
+[424/688] MC_500_15_os3                    p+           converged  f =  1.6500928698e+03  it = 241     f_ev = 506     g_ev = 495     time = 13.09 s
+[425/688] MC_500_15_os5                    ggmm         converged  f =  2.9645209480e+03  it = 73      f_ev = 74      g_ev = 74      time = 2.31 s
+[426/688] MC_500_15_os2                    p+           converged  f =  9.7027342208e+02  it = 753     f_ev = 1584    g_ev = 1546    time = 39.10 s
+[427/688] MC_500_10_os2                    pgm          converged  f =  8.2573558850e+02  it = 1995    f_ev = 2762    g_ev = 1996    time = 70.65 s
+[428/688] MC_500_15_os5                    pgm          converged  f =  2.9645209964e+03  it = 124     f_ev = 140     g_ev = 125     time = 4.32 s
+[429/688] MC_1000_20_os2                   p+           converged  f =  3.3602615314e+03  it = 962     f_ev = 2006    g_ev = 1966    time = 267.20 s
+[430/688] MC_500_15_os3                    p+m          converged  f =  1.6500931049e+03  it = 306     f_ev = 828     g_ev = 721     time = 17.33 s
+[431/688] MC_500_15_os5                    p+           converged  f =  2.9645209567e+03  it = 125     f_ev = 262     g_ev = 257     time = 7.06 s
+[432/688] MC_500_15_os5                    p+m          converged  f =  2.9645209624e+03  it = 136     f_ev = 342     g_ev = 308     time = 6.85 s
+[433/688] MC_500_20_os3                    ggmm         converged  f =  1.8207179667e+03  it = 124     f_ev = 127     g_ev = 125     time = 4.64 s
+[434/688] MC_500_10_os2                    p+m          converged  f =  8.2573687493e+02  it = 1498    f_ev = 4046    g_ev = 3522    time = 75.58 s
+[435/688] MC_500_20_os2                    ggmm         converged  f =  1.0605143657e+03  it = 243     f_ev = 251     g_ev = 244     time = 9.12 s
+[436/688] MC_500_15_os2                    p+m          converged  f =  9.7027333292e+02  it = 1258    f_ev = 3490    g_ev = 3004    time = 56.74 s
+[437/688] MC_300_2_os2                     ggmm         converged  f =  1.7802810504e+02  it = 87      f_ev = 91      g_ev = 88      time = 0.64 s
+[438/688] MC_1000_20_os2                   p+m          converged  f =  3.3602858316e+03  it = 1122    f_ev = 3036    g_ev = 2641    time = 282.56 s
+[439/688] MC_500_20_os3                    pgm          converged  f =  1.8207193266e+03  it = 225     f_ev = 282     g_ev = 226     time = 9.75 s
+[440/688] MC_300_2_os2                     p+           converged  f =  1.7814218336e+02  it = 166     f_ev = 352     g_ev = 343     time = 2.34 s
+[441/688] MC_300_2_os3                     ggmm         converged  f =  2.4149380762e+02  it = 47      f_ev = 48      g_ev = 48      time = 0.44 s
+[442/688] MC_300_2_os2                     p+m          converged  f =  1.7814218624e+02  it = 174     f_ev = 422     g_ev = 386     time = 1.78 s
+[443/688] MC_300_2_os2                     pgm          converged  f =  1.7802812773e+02  it = 388     f_ev = 521     g_ev = 389     time = 3.23 s
+[444/688] MC_300_2_os3                     p+m          converged  f =  2.4149381182e+02  it = 91      f_ev = 210     g_ev = 197     time = 0.89 s
+[445/688] MC_300_2_os3                     p+           converged  f =  2.4149381609e+02  it = 79      f_ev = 172     g_ev = 166     time = 1.02 s
+[446/688] MC_300_2_os3                     pgm          converged  f =  2.4149381217e+02  it = 118     f_ev = 125     g_ev = 119     time = 1.12 s
+[447/688] MC_300_2_os5                     ggmm         converged  f =  4.0254917744e+02  it = 47      f_ev = 48      g_ev = 48      time = 0.34 s
+[448/688] MC_300_2_os5                     pgm          converged  f =  4.0254918225e+02  it = 126     f_ev = 149     g_ev = 127     time = 1.03 s
+[449/688] MC_300_2_os5                     p+m          converged  f =  4.0254918781e+02  it = 95      f_ev = 228     g_ev = 210     time = 0.97 s
+[450/688] MC_300_2_os5                     p+           converged  f =  4.0254918064e+02  it = 87      f_ev = 186     g_ev = 181     time = 1.32 s
+[451/688] MC_300_2_os8                     ggmm         converged  f =  6.1317158947e+02  it = 59      f_ev = 60      g_ev = 60      time = 0.46 s
+[452/688] MC_300_2_os8                     pgm          converged  f =  6.1317159143e+02  it = 131     f_ev = 151     g_ev = 132     time = 1.06 s
+[453/688] MC_300_2_os8                     p+           converged  f =  6.1317159754e+02  it = 87      f_ev = 194     g_ev = 185     time = 1.27 s
+[454/688] MC_300_2_os8                     p+m          converged  f =  6.1317160476e+02  it = 100     f_ev = 250     g_ev = 226     time = 1.15 s
+[455/688] MC_300_2_os12                    ggmm         converged  f =  8.1880094460e+02  it = 58      f_ev = 59      g_ev = 59      time = 0.46 s
+[456/688] MC_300_2_os12                    pgm          converged  f =  8.1880096656e+02  it = 110     f_ev = 128     g_ev = 111     time = 1.15 s
+[457/688] MC_300_2_os12                    p+           converged  f =  8.1880093484e+02  it = 94      f_ev = 206     g_ev = 198     time = 1.37 s
+[458/688] MC_300_2_os12                    p+m          converged  f =  8.1880093899e+02  it = 119     f_ev = 298     g_ev = 269     time = 1.40 s
+[459/688] MC_300_3_os2                     ggmm         converged  f =  2.2457180575e+02  it = 138     f_ev = 142     g_ev = 139     time = 1.47 s
+[460/688] MC_300_3_os2                     pgm          converged  f =  2.2454591737e+02  it = 165     f_ev = 188     g_ev = 166     time = 1.33 s
+[461/688] MC_500_20_os3                    p+m          converged  f =  1.8207183781e+03  it = 322     f_ev = 860     g_ev = 753     time = 17.49 s
+[462/688] MC_300_3_os3                     ggmm         converged  f =  3.4343216478e+02  it = 62      f_ev = 63      g_ev = 63      time = 0.48 s
+[463/688] MC_300_3_os2                     p+           converged  f =  2.2498134157e+02  it = 212     f_ev = 444     g_ev = 435     time = 2.58 s
+[464/688] MC_300_3_os3                     pgm          converged  f =  3.4343220459e+02  it = 144     f_ev = 169     g_ev = 145     time = 1.19 s
+[465/688] MC_300_3_os5                     ggmm         converged  f =  5.9259776988e+02  it = 60      f_ev = 61      g_ev = 61      time = 0.48 s
+[466/688] MC_300_3_os3                     p+           converged  f =  3.4343216377e+02  it = 149     f_ev = 316     g_ev = 308     time = 1.93 s
+[467/688] MC_300_3_os5                     pgm          converged  f =  5.9259777837e+02  it = 122     f_ev = 134     g_ev = 123     time = 0.98 s
+[468/688] MC_300_3_os3                     p+m          converged  f =  3.4343217013e+02  it = 183     f_ev = 466     g_ev = 417     time = 2.04 s
+[469/688] MC_300_3_os2                     p+m          converged  f =  2.2498141925e+02  it = 265     f_ev = 658     g_ev = 595     time = 3.66 s
+[470/688] MC_300_3_os5                     p+           converged  f =  5.9259776621e+02  it = 109     f_ev = 238     g_ev = 229     time = 1.58 s
+[471/688] MC_300_3_os8                     ggmm         converged  f =  8.8836168586e+02  it = 71      f_ev = 72      g_ev = 72      time = 0.56 s
+[472/688] MC_300_3_os5                     p+m          converged  f =  5.9259776803e+02  it = 114     f_ev = 272     g_ev = 251     time = 1.37 s
+[473/688] MC_500_20_os3                    p+           converged  f =  1.8207179339e+03  it = 291     f_ev = 612     g_ev = 598     time = 22.29 s
+[474/688] MC_300_3_os12                    ggmm         converged  f =  1.2327008406e+03  it = 61      f_ev = 62      g_ev = 62      time = 0.54 s
+[475/688] MC_300_3_os8                     pgm          converged  f =  8.8836171236e+02  it = 135     f_ev = 159     g_ev = 136     time = 1.71 s
+[476/688] MC_300_3_os8                     p+m          converged  f =  8.8836171373e+02  it = 110     f_ev = 274     g_ev = 248     time = 1.27 s
+[477/688] MC_300_3_os8                     p+           converged  f =  8.8836169261e+02  it = 100     f_ev = 210     g_ev = 206     time = 1.39 s
+[478/688] MC_300_3_os12                    pgm          converged  f =  1.2327008566e+03  it = 147     f_ev = 183     g_ev = 148     time = 1.59 s
+[479/688] MC_300_4_os2                     ggmm         converged  f =  2.4695575771e+02  it = 168     f_ev = 176     g_ev = 169     time = 1.22 s
+[480/688] MC_300_3_os12                    p+           converged  f =  1.2327008437e+03  it = 110     f_ev = 230     g_ev = 226     time = 1.62 s
+[481/688] MC_300_4_os3                     ggmm         converged  f =  3.9164488658e+02  it = 77      f_ev = 78      g_ev = 78      time = 0.59 s
+[482/688] MC_300_3_os12                    p+m          converged  f =  1.2327008497e+03  it = 119     f_ev = 292     g_ev = 266     time = 1.98 s
+[483/688] MC_500_15_os2                    pgm          converged  f =  9.7028023951e+02  it = 1315    f_ev = 1877    g_ev = 1316    time = 77.91 s
+[484/688] MC_300_4_os3                     pgm          converged  f =  3.9164491881e+02  it = 153     f_ev = 183     g_ev = 154     time = 1.29 s
+[485/688] MC_300_4_os5                     ggmm         converged  f =  7.0941149612e+02  it = 59      f_ev = 60      g_ev = 60      time = 0.47 s
+[486/688] MC_300_4_os3                     p+           converged  f =  3.9164489763e+02  it = 133     f_ev = 278     g_ev = 273     time = 2.61 s
+[487/688] MC_300_4_os3                     p+m          converged  f =  3.9164489763e+02  it = 156     f_ev = 360     g_ev = 337     time = 1.70 s
+[488/688] MC_300_4_os5                     pgm          converged  f =  7.0941150437e+02  it = 120     f_ev = 142     g_ev = 121     time = 1.07 s
+[489/688] MC_300_4_os8                     ggmm         converged  f =  1.0770585657e+03  it = 73      f_ev = 74      g_ev = 74      time = 0.61 s
+[490/688] MC_300_4_os2                     p+           converged  f =  2.4695569320e+02  it = 352     f_ev = 726     g_ev = 716     time = 4.73 s
+[491/688] MC_300_4_os2                     pgm          converged  f =  2.4695667953e+02  it = 614     f_ev = 822     g_ev = 615     time = 5.96 s
+[492/688] MC_300_4_os5                     p+m          converged  f =  7.0941149983e+02  it = 114     f_ev = 274     g_ev = 252     time = 1.41 s
+[493/688] MC_300_4_os5                     p+           converged  f =  7.0941150391e+02  it = 96      f_ev = 202     g_ev = 198     time = 1.84 s
+[494/688] MC_300_4_os12                    ggmm         converged  f =  1.5313133270e+03  it = 64      f_ev = 65      g_ev = 65      time = 0.58 s
+[495/688] MC_300_4_os8                     pgm          converged  f =  1.0770585786e+03  it = 160     f_ev = 190     g_ev = 161     time = 1.50 s
+[496/688] MC_300_4_os8                     p+           converged  f =  1.0770585820e+03  it = 111     f_ev = 236     g_ev = 230     time = 2.04 s
+[497/688] MC_300_4_os8                     p+m          converged  f =  1.0770585645e+03  it = 137     f_ev = 324     g_ev = 300     time = 1.71 s
+[498/688] MC_300_4_os2                     p+m          converged  f =  2.4695619741e+02  it = 630     f_ev = 1624    g_ev = 1443    time = 6.55 s
+[499/688] MC_300_4_os12                    pgm          converged  f =  1.5313133880e+03  it = 154     f_ev = 184     g_ev = 155     time = 2.00 s
+[500/688] MC_300_4_os12                    p+           converged  f =  1.5313133364e+03  it = 120     f_ev = 254     g_ev = 248     time = 1.93 s
+[501/688] MC_300_4_os12                    p+m          converged  f =  1.5313133227e+03  it = 141     f_ev = 352     g_ev = 318     time = 1.99 s
+[502/688] MC_300_5_os2                     ggmm         converged  f =  2.7537858288e+02  it = 169     f_ev = 179     g_ev = 170     time = 1.45 s
+[503/688] MC_300_5_os3                     ggmm         converged  f =  4.4791874643e+02  it = 77      f_ev = 79      g_ev = 78      time = 0.65 s
+[504/688] MC_300_5_os3                     pgm          converged  f =  4.4791874569e+02  it = 168     f_ev = 196     g_ev = 169     time = 1.46 s
+[505/688] MC_300_5_os5                     ggmm         converged  f =  7.7992424317e+02  it = 68      f_ev = 69      g_ev = 69      time = 0.56 s
+[506/688] MC_300_5_os3                     p+           converged  f =  4.4791875189e+02  it = 160     f_ev = 338     g_ev = 330     time = 2.51 s
+[507/688] MC_300_5_os5                     pgm          converged  f =  7.7992424722e+02  it = 143     f_ev = 162     g_ev = 144     time = 1.26 s
+[508/688] MC_300_5_os2                     pgm          converged  f =  2.7537868344e+02  it = 419     f_ev = 560     g_ev = 420     time = 4.37 s
+[509/688] MC_300_5_os3                     p+m          converged  f =  4.4791874473e+02  it = 214     f_ev = 528     g_ev = 479     time = 2.99 s
+[510/688] MC_300_5_os8                     ggmm         converged  f =  1.2571782603e+03  it = 81      f_ev = 82      g_ev = 82      time = 0.73 s
+[511/688] MC_500_20_os2                    pgm          converged  f =  1.0605217953e+03  it = 783     f_ev = 1041    g_ev = 784     time = 44.39 s
+[512/688] MC_300_5_os5                     p+           converged  f =  7.7992424745e+02  it = 114     f_ev = 238     g_ev = 234     time = 1.84 s
+[513/688] MC_300_5_os2                     p+           converged  f =  2.7587196828e+02  it = 490     f_ev = 1014    g_ev = 998     time = 6.05 s
+[514/688] MC_300_5_os8                     pgm          converged  f =  1.2571782939e+03  it = 171     f_ev = 185     g_ev = 172     time = 1.60 s
+[515/688] MC_300_5_os5                     p+m          converged  f =  7.7992424489e+02  it = 143     f_ev = 346     g_ev = 317     time = 1.77 s
+[516/688] MC_300_5_os8                     p+           converged  f =  1.2571782739e+03  it = 114     f_ev = 252     g_ev = 241     time = 1.80 s
+[517/688] MC_300_5_os8                     p+m          converged  f =  1.2571782630e+03  it = 138     f_ev = 328     g_ev = 303     time = 1.85 s
+[518/688] MC_300_7_os3                     ggmm         converged  f =  5.1756404028e+02  it = 95      f_ev = 96      g_ev = 96      time = 0.80 s
+[519/688] MC_300_7_os2                     ggmm         converged  f =  3.1857844598e+02  it = 220     f_ev = 233     g_ev = 221     time = 2.18 s
+[520/688] MC_300_7_os3                     pgm          converged  f =  5.1756414496e+02  it = 183     f_ev = 219     g_ev = 184     time = 1.79 s
+[521/688] MC_300_7_os5                     ggmm         converged  f =  9.2687847515e+02  it = 83      f_ev = 84      g_ev = 84      time = 0.79 s
+[522/688] MC_300_7_os3                     p+           converged  f =  5.1756405133e+02  it = 188     f_ev = 400     g_ev = 389     time = 2.66 s
+[523/688] MC_300_5_os2                     p+m          converged  f =  2.7587238348e+02  it = 757     f_ev = 2094    g_ev = 1805    time = 9.72 s
+[524/688] MC_300_7_os3                     p+m          converged  f =  5.1756412673e+02  it = 214     f_ev = 526     g_ev = 478     time = 2.83 s
+[525/688] MC_300_7_os5                     pgm          converged  f =  9.2687848794e+02  it = 152     f_ev = 174     g_ev = 153     time = 1.47 s
+[526/688] MC_300_7_os2                     pgm          converged  f =  3.1857969035e+02  it = 562     f_ev = 745     g_ev = 563     time = 5.76 s
+[527/688] MC_300_7_os5                     p+           converged  f =  9.2687848343e+02  it = 112     f_ev = 240     g_ev = 233     time = 1.72 s
+[528/688] MC_300_7_os5                     p+m          converged  f =  9.2687848010e+02  it = 138     f_ev = 330     g_ev = 304     time = 1.83 s
+[529/688] MC_300_7_os2                     p+           converged  f =  3.1857848293e+02  it = 446     f_ev = 940     g_ev = 917     time = 6.55 s
+[530/688] MC_300_10_os3                    ggmm         converged  f =  6.2257490427e+02  it = 93      f_ev = 95      g_ev = 94      time = 1.07 s
+[531/688] MC_300_10_os2                    ggmm         converged  f =  3.6952169336e+02  it = 282     f_ev = 294     g_ev = 283     time = 3.28 s
+[532/688] MC_300_7_os2                     p+m          converged  f =  3.1857887953e+02  it = 658     f_ev = 1750    g_ev = 1534    time = 8.11 s
+[533/688] MC_300_10_os5                    ggmm         converged  f =  1.1305698274e+03  it = 76      f_ev = 77      g_ev = 77      time = 0.77 s
+[534/688] MC_300_10_os3                    pgm          converged  f =  6.2257504446e+02  it = 218     f_ev = 274     g_ev = 219     time = 2.70 s
+[535/688] MC_500_20_os2                    p+m          converged  f =  1.0605150483e+03  it = 1015    f_ev = 2870    g_ev = 2451    time = 52.04 s
+[536/688] MC_300_10_os5                    pgm          converged  f =  1.1305698462e+03  it = 144     f_ev = 171     g_ev = 145     time = 1.58 s
+[537/688] MC_300_10_os5                    p+           converged  f =  1.1305698340e+03  it = 127     f_ev = 264     g_ev = 260     time = 2.44 s
+[538/688] MC_300_10_os5                    p+m          converged  f =  1.1305698469e+03  it = 137     f_ev = 334     g_ev = 305     time = 1.92 s
+[539/688] MC_300_10_os3                    p+           converged  f =  6.2257474905e+02  it = 253     f_ev = 532     g_ev = 520     time = 4.94 s
+[540/688] MC_500_20_os2                    p+           converged  f =  1.0605122081e+03  it = 874     f_ev = 1848    g_ev = 1799    time = 55.92 s
+[541/688] MC_300_10_os3                    p+m          converged  f =  6.2257490364e+02  it = 310     f_ev = 806     g_ev = 714     time = 5.11 s
+[542/688] MC_300_15_os3                    ggmm         converged  f =  7.1369917032e+02  it = 114     f_ev = 115     g_ev = 115     time = 1.36 s
+[543/688] MC_300_15_os2                    ggmm         converged  f =  4.1496215552e+02  it = 346     f_ev = 365     g_ev = 347     time = 4.00 s
+[544/688] MC_300_15_os3                    pgm          converged  f =  7.1369950056e+02  it = 233     f_ev = 308     g_ev = 234     time = 3.36 s
+[545/688] MC_300_10_os2                    pgm          converged  f =  3.6952451620e+02  it = 844     f_ev = 1150    g_ev = 845     time = 11.37 s
+[546/688] MC_300_10_os2                    p+           converged  f =  3.6951978795e+02  it = 844     f_ev = 1764    g_ev = 1727    time = 11.11 s
+[547/688] MC_300_10_os2                    p+m          converged  f =  3.6952183371e+02  it = 943     f_ev = 2534    g_ev = 2211    time = 12.19 s
+[548/688] MC_300_15_os3                    p+           converged  f =  7.1369910635e+02  it = 284     f_ev = 604     g_ev = 587     time = 5.13 s
+[549/688] MC_200_2_os2                     ggmm         converged  f =  8.6703369848e+01  it = 72      f_ev = 74      g_ev = 73      time = 0.31 s
+[550/688] MC_300_15_os3                    p+m          converged  f =  7.1369939877e+02  it = 301     f_ev = 782     g_ev = 693     time = 5.11 s
+[551/688] MC_200_2_os2                     p+           converged  f =  8.6703373920e+01  it = 108     f_ev = 226     g_ev = 222     time = 0.67 s
+[552/688] MC_200_2_os2                     pgm          converged  f =  8.6703366946e+01  it = 222     f_ev = 286     g_ev = 223     time = 1.07 s
+[553/688] MC_200_2_os3                     ggmm         converged  f =  1.3664210575e+02  it = 65      f_ev = 66      g_ev = 66      time = 0.28 s
+[554/688] MC_200_2_os2                     p+m          converged  f =  8.6703372674e+01  it = 139     f_ev = 336     g_ev = 308     time = 0.77 s
+[555/688] MC_200_2_os3                     pgm          converged  f =  1.3664210892e+02  it = 129     f_ev = 150     g_ev = 130     time = 0.59 s
+[556/688] MC_200_2_os3                     p+           converged  f =  1.3664211139e+02  it = 111     f_ev = 226     g_ev = 225     time = 0.68 s
+[557/688] MC_300_15_os2                    pgm          converged  f =  4.1497337086e+02  it = 698     f_ev = 947     g_ev = 699     time = 10.21 s
+[558/688] MC_200_2_os5                     ggmm         converged  f =  2.1200740851e+02  it = 66      f_ev = 67      g_ev = 67      time = 0.29 s
+[559/688] MC_200_2_os3                     p+m          converged  f =  1.3664211090e+02  it = 125     f_ev = 310     g_ev = 281     time = 0.71 s
+[560/688] MC_200_2_os5                     pgm          converged  f =  2.1200742175e+02  it = 121     f_ev = 145     g_ev = 122     time = 0.56 s
+[561/688] MC_200_2_os5                     p+           converged  f =  2.1200741130e+02  it = 102     f_ev = 214     g_ev = 210     time = 0.66 s
+[562/688] MC_200_2_os8                     ggmm         converged  f =  3.2618104427e+02  it = 74      f_ev = 75      g_ev = 75      time = 0.33 s
+[563/688] MC_200_2_os5                     p+m          converged  f =  2.1200741807e+02  it = 118     f_ev = 286     g_ev = 262     time = 0.68 s
+[564/688] MC_200_2_os8                     pgm          converged  f =  3.2618105255e+02  it = 155     f_ev = 185     g_ev = 156     time = 0.76 s
+[565/688] MC_200_2_os8                     p+           converged  f =  3.2618106354e+02  it = 104     f_ev = 230     g_ev = 220     time = 0.72 s
+[566/688] MC_200_2_os8                     p+m          converged  f =  3.2618105279e+02  it = 131     f_ev = 320     g_ev = 292     time = 0.80 s
+[567/688] MC_200_2_os12                    ggmm         converged  f =  4.6347391898e+02  it = 78      f_ev = 80      g_ev = 79      time = 0.37 s
+[568/688] MC_200_2_os12                    pgm          converged  f =  4.6347393574e+02  it = 145     f_ev = 185     g_ev = 146     time = 0.79 s
+[569/688] MC_200_2_os12                    p+           converged  f =  4.6347392598e+02  it = 111     f_ev = 228     g_ev = 226     time = 0.76 s
+[570/688] MC_200_2_os12                    p+m          converged  f =  4.6347392836e+02  it = 124     f_ev = 288     g_ev = 269     time = 0.79 s
+[571/688] MC_300_20_os2                    ggmm         converged  f =  4.4541044891e+02  it = 601     f_ev = 641     g_ev = 602     time = 8.31 s
+[572/688] MC_200_3_os2                     ggmm         converged  f =  1.1723937803e+02  it = 196     f_ev = 205     g_ev = 197     time = 0.87 s
+[573/688] MC_200_3_os2                     pgm          converged  f =  1.1496624749e+02  it = 198     f_ev = 250     g_ev = 199     time = 1.00 s
+[574/688] MC_200_3_os3                     ggmm         converged  f =  1.7418336495e+02  it = 80      f_ev = 81      g_ev = 81      time = 0.35 s
+[575/688] MC_200_3_os3                     p+           converged  f =  1.7418336934e+02  it = 136     f_ev = 290     g_ev = 282     time = 0.87 s
+[576/688] MC_200_3_os3                     pgm          converged  f =  1.7418337364e+02  it = 224     f_ev = 289     g_ev = 225     time = 1.17 s
+[577/688] MC_200_3_os2                     p+           converged  f =  1.1723937042e+02  it = 372     f_ev = 752     g_ev = 749     time = 2.30 s
+[578/688] MC_200_3_os5                     ggmm         converged  f =  3.1739956130e+02  it = 64      f_ev = 65      g_ev = 65      time = 0.29 s
+[579/688] MC_200_3_os2                     p+m          converged  f =  1.1723943834e+02  it = 481     f_ev = 1126    g_ev = 1045    time = 2.59 s
+[580/688] MC_200_3_os3                     p+m          converged  f =  1.7418336495e+02  it = 160     f_ev = 388     g_ev = 355     time = 0.93 s
+[581/688] MC_200_3_os5                     pgm          converged  f =  3.1739956825e+02  it = 134     f_ev = 163     g_ev = 135     time = 0.70 s
+[582/688] MC_200_3_os5                     p+           converged  f =  3.1739956979e+02  it = 113     f_ev = 242     g_ev = 235     time = 0.77 s
+[583/688] MC_200_3_os8                     ggmm         converged  f =  4.8191874688e+02  it = 72      f_ev = 73      g_ev = 73      time = 0.34 s
+[584/688] MC_200_3_os5                     p+m          converged  f =  3.1739956432e+02  it = 120     f_ev = 294     g_ev = 268     time = 0.73 s
+[585/688] MC_200_3_os8                     p+           converged  f =  4.8191874987e+02  it = 113     f_ev = 234     g_ev = 231     time = 0.80 s
+[586/688] MC_200_3_os8                     pgm          converged  f =  4.8191875323e+02  it = 159     f_ev = 196     g_ev = 160     time = 0.89 s
+[587/688] MC_200_4_os2                     ggmm         converged  f =  1.3074509127e+02  it = 126     f_ev = 128     g_ev = 127     time = 0.54 s
+[588/688] MC_200_3_os8                     p+m          converged  f =  4.8191874472e+02  it = 167     f_ev = 416     g_ev = 376     time = 1.10 s
+[589/688] MC_300_15_os2                    p+m          converged  f =  4.1496663284e+02  it = 953     f_ev = 2704    g_ev = 2306    time = 16.96 s
+[590/688] MC_200_4_os3                     ggmm         converged  f =  2.1144541397e+02  it = 113     f_ev = 115     g_ev = 114     time = 0.49 s
+[591/688] MC_200_4_os3                     p+           converged  f =  2.1144543288e+02  it = 147     f_ev = 304     g_ev = 300     time = 0.93 s
+[592/688] MC_200_4_os2                     pgm          converged  f =  1.3076015458e+02  it = 357     f_ev = 477     g_ev = 358     time = 2.01 s
+[593/688] MC_200_4_os5                     ggmm         converged  f =  3.9694937141e+02  it = 68      f_ev = 69      g_ev = 69      time = 0.31 s
+[594/688] MC_200_4_os3                     pgm          converged  f =  2.1144543326e+02  it = 289     f_ev = 386     g_ev = 290     time = 1.73 s
+[595/688] MC_200_4_os2                     p+           converged  f =  1.3074508229e+02  it = 416     f_ev = 860     g_ev = 847     time = 2.72 s
+[596/688] MC_200_4_os3                     p+m          converged  f =  2.1144544903e+02  it = 180     f_ev = 416     g_ev = 389     time = 1.01 s
+[597/688] MC_200_4_os5                     pgm          converged  f =  3.9694937205e+02  it = 168     f_ev = 198     g_ev = 169     time = 0.81 s
+[598/688] MC_200_4_os8                     ggmm         converged  f =  6.0824776826e+02  it = 97      f_ev = 100     g_ev = 98      time = 0.50 s
+[599/688] MC_200_4_os5                     p+m          converged  f =  3.9694937704e+02  it = 111     f_ev = 258     g_ev = 241     time = 0.69 s
+[600/688] MC_200_4_os5                     p+           converged  f =  3.9694938210e+02  it = 117     f_ev = 244     g_ev = 240     time = 1.15 s
+[601/688] MC_200_5_os2                     ggmm         converged  f =  1.4167988280e+02  it = 141     f_ev = 144     g_ev = 142     time = 1.92 s
+[602/688] MC_200_4_os8                     p+m          converged  f =  6.0824776868e+02  it = 165     f_ev = 394     g_ev = 363     time = 2.08 s
+[603/688] MC_200_4_os8                     p+           converged  f =  6.0824777068e+02  it = 130     f_ev = 280     g_ev = 271     time = 2.31 s
+[604/688] MC_200_4_os2                     p+m          converged  f =  1.3074515403e+02  it = 651     f_ev = 1764    g_ev = 1534    time = 5.47 s
+[605/688] MC_200_4_os8                     pgm          converged  f =  6.0824778972e+02  it = 191     f_ev = 237     g_ev = 192     time = 2.69 s
+[606/688] MC_200_5_os3                     ggmm         converged  f =  2.4409000011e+02  it = 125     f_ev = 127     g_ev = 126     time = 0.75 s
+[607/688] MC_200_5_os2                     pgm          converged  f =  1.4168002095e+02  it = 372     f_ev = 502     g_ev = 373     time = 2.26 s
+[608/688] MC_200_5_os3                     pgm          converged  f =  2.4409005686e+02  it = 361     f_ev = 491     g_ev = 362     time = 2.04 s
+[609/688] MC_200_5_os2                     p+           converged  f =  1.4167981996e+02  it = 365     f_ev = 768     g_ev = 750     time = 2.39 s
+[610/688] MC_200_5_os5                     ggmm         converged  f =  4.0349475033e+02  it = 71      f_ev = 72      g_ev = 72      time = 0.34 s
+[611/688] MC_200_5_os3                     p+           converged  f =  2.4409000303e+02  it = 212     f_ev = 436     g_ev = 431     time = 1.90 s
+[612/688] MC_200_5_os5                     pgm          converged  f =  4.0349476145e+02  it = 135     f_ev = 156     g_ev = 136     time = 0.70 s
+[613/688] MC_300_15_os2                    p+           converged  f =  4.1462059217e+02  it = 1517    f_ev = 3214    g_ev = 3125    time = 25.32 s
+[614/688] MC_200_5_os5                     p+           converged  f =  4.0349475065e+02  it = 119     f_ev = 250     g_ev = 245     time = 0.83 s
+[615/688] MC_200_5_os5                     p+m          converged  f =  4.0349475928e+02  it = 131     f_ev = 320     g_ev = 292     time = 1.10 s
+[616/688] MC_200_7_os2                     ggmm         converged  f =  1.6371890682e+02  it = 171     f_ev = 177     g_ev = 172     time = 0.82 s
+[617/688] MC_200_5_os3                     p+m          converged  f =  2.4409002010e+02  it = 282     f_ev = 682     g_ev = 624     time = 1.89 s
+[618/688] MC_200_7_os3                     ggmm         converged  f =  2.6916545739e+02  it = 144     f_ev = 146     g_ev = 145     time = 0.69 s
+[619/688] MC_200_5_os2                     p+m          converged  f =  1.4167987355e+02  it = 599     f_ev = 1820    g_ev = 1510    time = 5.20 s
+[620/688] MC_200_7_os3                     pgm          converged  f =  2.6916555895e+02  it = 371     f_ev = 490     g_ev = 372     time = 2.58 s
+[621/688] MC_200_7_os3                     p+           converged  f =  2.6916545357e+02  it = 302     f_ev = 642     g_ev = 624     time = 2.12 s
+[622/688] MC_200_7_os2                     pgm          converged  f =  1.6371983433e+02  it = 534     f_ev = 734     g_ev = 535     time = 3.34 s
+[623/688] MC_200_7_os2                     p+m          converged  f =  1.6371968444e+02  it = 556     f_ev = 1502    g_ev = 1308    time = 4.01 s
+[624/688] MC_200_7_os2                     p+           converged  f =  1.6371852993e+02  it = 487     f_ev = 1028    g_ev = 1002    time = 4.54 s
+[625/688] MC_200_10_os2                    ggmm         converged  f =  1.8640087279e+02  it = 286     f_ev = 300     g_ev = 287     time = 1.93 s
+[626/688] MC_200_7_os3                     p+m          converged  f =  2.6916548602e+02  it = 376     f_ev = 900     g_ev = 827     time = 3.69 s
+[627/688] MC_200_10_os3                    ggmm         converged  f =  3.2099783834e+02  it = 114     f_ev = 117     g_ev = 115     time = 0.91 s
+[628/688] MC_200_10_os3                    pgm          converged  f =  3.2099788979e+02  it = 229     f_ev = 285     g_ev = 230     time = 1.90 s
+[629/688] MC_200_10_os2                    p+           converged  f =  1.8640119251e+02  it = 579     f_ev = 1212    g_ev = 1186    time = 3.95 s
+[630/688] MC_200_10_os3                    p+           converged  f =  3.2099782165e+02  it = 277     f_ev = 588     g_ev = 572     time = 2.03 s
+[631/688] MC_200_10_os3                    p+m          converged  f =  3.2099791236e+02  it = 304     f_ev = 818     g_ev = 714     time = 2.39 s
+[632/688] MC_200_10_os2                    pgm          converged  f =  1.8640304900e+02  it = 743     f_ev = 1003    g_ev = 744     time = 4.99 s
+[633/688] MC_100_2_os2                     ggmm         converged  f =  2.6195257971e+01  it = 73      f_ev = 74      g_ev = 74      time = 0.18 s
+[634/688] MC_200_15_os2                    ggmm         converged  f =  2.1464216073e+02  it = 261     f_ev = 273     g_ev = 262     time = 1.75 s
+[635/688] MC_300_20_os2                    p+           converged  f =  4.4540963588e+02  it = 1625    f_ev = 3458    g_ev = 3355    time = 29.53 s
+[636/688] MC_100_2_os2                     pgm          converged  f =  2.6195263164e+01  it = 198     f_ev = 245     g_ev = 199     time = 0.55 s
+[637/688] MC_100_2_os3                     ggmm         converged  f =  4.3234825264e+01  it = 60      f_ev = 61      g_ev = 61      time = 0.14 s
+[638/688] MC_100_2_os2                     p+           converged  f =  2.6195258606e+01  it = 140     f_ev = 298     g_ev = 290     time = 0.47 s
+[639/688] MC_100_2_os3                     pgm          converged  f =  4.3234827918e+01  it = 103     f_ev = 113     g_ev = 104     time = 0.25 s
+[640/688] MC_100_2_os2                     p+m          converged  f =  2.6195262732e+01  it = 167     f_ev = 406     g_ev = 371     time = 0.49 s
+[641/688] MC_100_2_os5                     ggmm         converged  f =  7.1975005541e+01  it = 66      f_ev = 67      g_ev = 67      time = 0.16 s
+[642/688] MC_100_2_os3                     p+           converged  f =  4.3234825543e+01  it = 97      f_ev = 198     g_ev = 197     time = 0.42 s
+[643/688] MC_100_2_os3                     p+m          converged  f =  4.3234825779e+01  it = 111     f_ev = 284     g_ev = 254     time = 0.35 s
+[644/688] MC_100_2_os5                     pgm          converged  f =  7.1975005977e+01  it = 171     f_ev = 199     g_ev = 172     time = 0.45 s
+[645/688] MC_100_2_os5                     p+m          converged  f =  7.1975005335e+01  it = 142     f_ev = 330     g_ev = 308     time = 0.42 s
+[646/688] MC_100_2_os8                     ggmm         converged  f =  1.2162970326e+02  it = 89      f_ev = 90      g_ev = 90      time = 0.22 s
+[647/688] MC_100_2_os5                     p+           converged  f =  7.1975007084e+01  it = 124     f_ev = 262     g_ev = 256     time = 0.54 s
+[648/688] MC_100_2_os8                     p+           converged  f =  1.2162970398e+02  it = 126     f_ev = 266     g_ev = 260     time = 0.45 s
+[649/688] MC_100_2_os8                     pgm          converged  f =  1.2162970417e+02  it = 207     f_ev = 277     g_ev = 208     time = 0.72 s
+[650/688] MC_100_3_os2                     ggmm         converged  f =  3.6854160308e+01  it = 99      f_ev = 102     g_ev = 100     time = 0.25 s
+[651/688] MC_100_2_os8                     p+m          converged  f =  1.2162970401e+02  it = 140     f_ev = 338     g_ev = 310     time = 0.86 s
+[652/688] MC_100_3_os2                     pgm          converged  f =  3.6854170030e+01  it = 224     f_ev = 287     g_ev = 225     time = 0.72 s
+[653/688] MC_100_3_os2                     p+           converged  f =  3.6854155004e+01  it = 245     f_ev = 514     g_ev = 503     time = 0.72 s
+[654/688] MC_100_3_os3                     ggmm         converged  f =  5.9185009809e+01  it = 81      f_ev = 82      g_ev = 82      time = 0.20 s
+[655/688] MC_100_3_os3                     pgm          converged  f =  5.9185013076e+01  it = 142     f_ev = 162     g_ev = 143     time = 0.39 s
+[656/688] MC_100_3_os3                     p+           converged  f =  5.9185012160e+01  it = 155     f_ev = 320     g_ev = 316     time = 0.47 s
+[657/688] MC_100_3_os2                     p+m          converged  f =  3.6854156983e+01  it = 364     f_ev = 956     g_ev = 843     time = 1.33 s
+[658/688] MC_100_3_os5                     ggmm         converged  f =  1.1153038589e+02  it = 73      f_ev = 74      g_ev = 74      time = 0.19 s
+[659/688] MC_200_10_os2                    p+m          converged  f =  1.8640239347e+02  it = 920     f_ev = 2588    g_ev = 2215    time = 8.21 s
+[660/688] MC_100_3_os3                     p+m          converged  f =  5.9185010019e+01  it = 182     f_ev = 450     g_ev = 408     time = 0.58 s
+[661/688] MC_100_3_os5                     p+           converged  f =  1.1153038630e+02  it = 121     f_ev = 260     g_ev = 252     time = 0.39 s
+[662/688] MC_200_15_os2                    pgm          converged  f =  2.1464307909e+02  it = 711     f_ev = 957     g_ev = 712     time = 5.66 s
+[663/688] MC_100_3_os5                     pgm          converged  f =  1.1153038951e+02  it = 173     f_ev = 206     g_ev = 174     time = 0.49 s
+[664/688] MC_100_3_os5                     p+m          converged  f =  1.1153038687e+02  it = 145     f_ev = 344     g_ev = 318     time = 0.47 s
+[665/688] MC_100_4_os2                     ggmm         converged  f =  4.2938901913e+01  it = 236     f_ev = 246     g_ev = 237     time = 0.59 s
+[666/688] MC_100_4_os3                     ggmm         converged  f =  7.0842147754e+01  it = 92      f_ev = 93      g_ev = 93      time = 0.23 s
+[667/688] MC_100_4_os3                     pgm          converged  f =  7.0842153343e+01  it = 190     f_ev = 237     g_ev = 191     time = 0.56 s
+[668/688] MC_100_4_os2                     p+           converged  f =  4.2951937306e+01  it = 373     f_ev = 778     g_ev = 763     time = 1.09 s
+[669/688] MC_100_4_os3                     p+           converged  f =  7.0842147387e+01  it = 176     f_ev = 378     g_ev = 366     time = 0.73 s
+[670/688] MC_100_4_os2                     pgm          converged  f =  4.2952040211e+01  it = 441     f_ev = 627     g_ev = 442     time = 1.46 s
+[671/688] MC_300_20_os2                    p+m          converged  f =  4.4554549811e+02  it = 1634    f_ev = 4874    g_ev = 4072    time = 33.71 s
+[672/688] MC_100_4_os3                     p+m          converged  f =  7.0842153086e+01  it = 226     f_ev = 586     g_ev = 520     time = 0.75 s
+[673/688] MC_100_5_os2                     ggmm         converged  f =  4.6604442976e+01  it = 261     f_ev = 277     g_ev = 262     time = 0.66 s
+[674/688] MC_100_5_os3                     ggmm         converged  f =  7.8291129156e+01  it = 150     f_ev = 154     g_ev = 151     time = 0.38 s
+[675/688] MC_100_4_os2                     p+m          converged  f =  4.2952015442e+01  it = 510     f_ev = 1296    g_ev = 1159    time = 2.16 s
+[676/688] MC_200_15_os2                    p+           converged  f =  2.1464200539e+02  it = 800     f_ev = 1720    g_ev = 1661    time = 8.09 s
+[677/688] MC_100_5_os2                     p+           converged  f =  4.6604421199e+01  it = 493     f_ev = 1046    g_ev = 1017    time = 1.47 s
+[678/688] MC_100_5_os3                     p+           converged  f =  7.8291129147e+01  it = 286     f_ev = 594     g_ev = 584     time = 0.86 s
+[679/688] MC_100_5_os3                     pgm          converged  f =  7.8291136022e+01  it = 407     f_ev = 526     g_ev = 408     time = 1.24 s
+[680/688] MC_100_7_os2                     ggmm         converged  f =  5.0245130107e+01  it = 166     f_ev = 172     g_ev = 167     time = 0.45 s
+[681/688] MC_100_5_os3                     p+m          converged  f =  7.8291133511e+01  it = 357     f_ev = 920     g_ev = 818     time = 1.65 s
+[682/688] MC_100_7_os2                     p+           converged  f =  5.0245148410e+01  it = 468     f_ev = 1008    g_ev = 973     time = 1.49 s
+[683/688] MC_100_7_os2                     pgm          converged  f =  5.0245283946e+01  it = 483     f_ev = 654     g_ev = 484     time = 1.67 s
+[684/688] MC_100_5_os2                     pgm          converged  f =  4.6604673659e+01  it = 943     f_ev = 1298    g_ev = 944     time = 3.44 s
+[685/688] MC_100_5_os2                     p+m          converged  f =  4.6604569935e+01  it = 941     f_ev = 2620    g_ev = 2252    time = 3.23 s
+[686/688] MC_100_7_os2                     p+m          converged  f =  5.0245167950e+01  it = 609     f_ev = 1774    g_ev = 1497    time = 2.24 s
+[687/688] MC_200_15_os2                    p+m          converged  f =  2.1464272341e+02  it = 961     f_ev = 2766    g_ev = 2345    time = 10.24 s
+[688/688] MC_300_20_os2                    pgm          converged  f =  4.4541488773e+02  it = 2505    f_ev = 3483    g_ev = 2506    time = 47.91 s

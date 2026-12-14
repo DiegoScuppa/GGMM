@@ -1,0 +1,640 @@
+[  1/640] SPR_5000_m15000_k100_2           ggmm         converged  f =  6.8000323820e-08  it = 32      f_ev = 90      g_ev = 33      time = 11.69 s
+[  2/640] SPR_5000_m15000_k100_1           ggmm         converged  f =  4.7976745992e-08  it = 90      f_ev = 130     g_ev = 91      time = 23.13 s
+[  3/640] SPR_5000_m15000_k100_0           ggmm         converged  f =  4.9510255039e-01  it = 92      f_ev = 146     g_ev = 93      time = 25.06 s
+[  4/640] SPR_5000_m15000_k100_2           pgm          converged  f =  1.5217563718e-08  it = 57      f_ev = 199     g_ev = 58      time = 23.29 s
+[  5/640] SPR_5000_m15000_k100_1           pgm          converged  f =  5.1125179288e-01  it = 151     f_ev = 332     g_ev = 152     time = 43.12 s
+[  6/640] SPR_5000_m15000_k100_0           pgm          converged  f =  4.9484784337e-01  it = 212     f_ev = 383     g_ev = 213     time = 52.55 s
+[  7/640] SPR_5000_m15000_k100_3           ggmm         converged  f =  1.8798211373e-08  it = 78      f_ev = 134     g_ev = 79      time = 22.57 s
+[  8/640] SPR_5000_m15000_k100_3           pgm          converged  f =  4.9287765698e-01  it = 202     f_ev = 396     g_ev = 203     time = 52.79 s
+[  9/640] SPR_5000_m15000_k100_4           ggmm         converged  f =  2.4680897605e-08  it = 43      f_ev = 135     g_ev = 44      time = 14.72 s
+[ 10/640] SPR_5000_m15000_k100_4           pgm          converged  f =  1.0793656833e-08  it = 118     f_ev = 400     g_ev = 119     time = 45.18 s
+[ 11/640] SPR_5000_m15000_k100_1           p+           max_time   f =  5.2995375725e-01  it = 1189    f_ev = 2774    g_ev = 2577    time = 600.24 s
+[ 12/640] SPR_5000_m15000_k100_0           p+           max_time   f =  5.2329152869e-01  it = 1187    f_ev = 2742    g_ev = 2559    time = 600.39 s
+[ 13/640] SPR_5000_m15000_k100_1           p+m          max_time   f =  5.5292906779e-01  it = 1357    f_ev = 3146    g_ev = 2931    time = 600.23 s
+[ 14/640] SPR_5000_m15000_k100_0           p+m          max_time   f =  5.4015348038e-01  it = 1336    f_ev = 3140    g_ev = 2907    time = 600.09 s
+[ 15/640] SPR_5000_m15000_k250_0           ggmm         converged  f =  6.0013275679e-07  it = 56      f_ev = 61      g_ev = 57      time = 13.42 s
+[ 16/640] SPR_5000_m15000_k250_0           pgm          converged  f =  4.4589504424e-07  it = 49      f_ev = 113     g_ev = 50      time = 14.12 s
+[ 17/640] SPR_5000_m15000_k100_2           p+           max_time   f =  4.1916827428e-01  it = 1180    f_ev = 2790    g_ev = 2576    time = 600.35 s
+[ 18/640] SPR_5000_m15000_k100_2           p+m          max_time   f =  5.1420080472e-01  it = 1182    f_ev = 2766    g_ev = 2566    time = 600.09 s
+[ 19/640] SPR_5000_m15000_k250_1           ggmm         converged  f =  3.9844985556e-01  it = 88      f_ev = 93      g_ev = 89      time = 17.88 s
+[ 20/640] SPR_5000_m15000_k100_3           p+           max_time   f =  5.1744873199e-01  it = 1353    f_ev = 3120    g_ev = 2914    time = 600.12 s
+[ 21/640] SPR_5000_m15000_k250_1           pgm          converged  f =  3.9555937392e-01  it = 121     f_ev = 156     g_ev = 122     time = 29.95 s
+[ 22/640] SPR_5000_m15000_k100_3           p+m          max_time   f =  5.4640897833e-01  it = 1167    f_ev = 2786    g_ev = 2561    time = 600.29 s
+[ 23/640] SPR_5000_m15000_k250_2           ggmm         converged  f =  1.5027179876e-07  it = 135     f_ev = 141     g_ev = 136     time = 28.28 s
+[ 24/640] SPR_5000_m15000_k250_2           pgm          converged  f =  3.9204783491e-01  it = 177     f_ev = 267     g_ev = 178     time = 46.67 s
+[ 25/640] SPR_5000_m15000_k250_3           ggmm         converged  f =  3.3149440742e-08  it = 37      f_ev = 41      g_ev = 38      time = 8.83 s
+[ 26/640] SPR_5000_m15000_k250_3           pgm          converged  f =  8.6813502349e-08  it = 44      f_ev = 53      g_ev = 45      time = 10.76 s
+[ 27/640] SPR_5000_m15000_k100_4           p+           max_time   f =  5.1545592893e-01  it = 1347    f_ev = 3108    g_ev = 2902    time = 600.02 s
+[ 28/640] SPR_5000_m15000_k100_4           p+m          max_time   f =  5.3759431911e-01  it = 1178    f_ev = 2802    g_ev = 2580    time = 600.05 s
+[ 29/640] SPR_5000_m15000_k250_0           p+           max_time   f =  4.4276533605e-01  it = 1334    f_ev = 3128    g_ev = 2899    time = 600.22 s
+[ 30/640] SPR_5000_m15000_k250_4           ggmm         converged  f =  2.4307408366e-07  it = 35      f_ev = 61      g_ev = 36      time = 9.91 s
+[ 31/640] SPR_5000_m15000_k250_4           pgm          converged  f =  1.5800987799e-07  it = 43      f_ev = 51      g_ev = 44      time = 9.19 s
+[ 32/640] SPR_5000_m15000_k250_0           p+m          max_time   f =  4.7798870986e-01  it = 1121    f_ev = 2832    g_ev = 2538    time = 600.13 s
+[ 33/640] SPR_5000_m15000_k250_1           p+           max_time   f =  4.2832168196e-01  it = 1193    f_ev = 2804    g_ev = 2596    time = 600.22 s
+[ 34/640] SPR_5000_m15000_k250_1           p+m          max_time   f =  4.5408110083e-01  it = 1271    f_ev = 3278    g_ev = 2911    time = 600.32 s
+[ 35/640] SPR_5000_m10000_k100_0           ggmm         converged  f =  4.6245061191e-01  it = 143     f_ev = 261     g_ev = 144     time = 27.03 s
+[ 36/640] SPR_5000_m10000_k100_0           pgm          converged  f =  1.3502779856e-07  it = 146     f_ev = 229     g_ev = 147     time = 25.92 s
+[ 37/640] SPR_5000_m15000_k250_2           p+           max_time   f =  4.3699447852e-01  it = 1165    f_ev = 2822    g_ev = 2577    time = 600.42 s
+[ 38/640] SPR_5000_m10000_k100_1           pgm          converged  f =  6.3686270938e-08  it = 50      f_ev = 124     g_ev = 51      time = 11.34 s
+[ 39/640] SPR_5000_m15000_k250_2           p+m          max_time   f =  4.4679016790e-01  it = 1251    f_ev = 3202    g_ev = 2853    time = 600.03 s
+[ 40/640] SPR_5000_m10000_k100_1           ggmm         converged  f =  4.3238335450e-01  it = 180     f_ev = 252     g_ev = 181     time = 30.28 s
+[ 41/640] SPR_5000_m10000_k100_2           ggmm         converged  f =  1.9048759043e-08  it = 84      f_ev = 189     g_ev = 85      time = 18.58 s
+[ 42/640] SPR_5000_m15000_k250_3           p+           max_time   f =  4.3735437501e-01  it = 1205    f_ev = 2794    g_ev = 2603    time = 600.54 s
+[ 43/640] SPR_5000_m10000_k100_2           pgm          converged  f =  4.5591557673e-01  it = 205     f_ev = 381     g_ev = 206     time = 41.16 s
+[ 44/640] SPR_5000_m15000_k250_3           p+m          max_time   f =  4.6048590173e-01  it = 1276    f_ev = 3224    g_ev = 2889    time = 600.08 s
+[ 45/640] SPR_5000_m10000_k100_3           ggmm         converged  f =  9.5187649907e-08  it = 38      f_ev = 75      g_ev = 39      time = 6.76 s
+[ 46/640] SPR_5000_m10000_k100_3           pgm          converged  f =  3.7629940174e-07  it = 65      f_ev = 295     g_ev = 66      time = 18.95 s
+[ 47/640] SPR_5000_m15000_k250_4           p+           max_time   f =  4.2831765490e-01  it = 1153    f_ev = 2728    g_ev = 2518    time = 600.60 s
+[ 48/640] SPR_5000_m15000_k250_4           p+m          max_time   f =  4.4279070177e-01  it = 1255    f_ev = 3218    g_ev = 2865    time = 600.30 s
+[ 49/640] SPR_5000_m10000_k100_4           ggmm         converged  f =  4.3091790180e-01  it = 134     f_ev = 205     g_ev = 135     time = 22.18 s
+[ 50/640] SPR_5000_m10000_k100_0           p+           max_time   f =  4.8577544969e-01  it = 2094    f_ev = 4564    g_ev = 4377    time = 600.05 s
+[ 51/640] SPR_5000_m10000_k100_0           p+m          max_time   f =  5.1099429093e-01  it = 1777    f_ev = 3982    g_ev = 3769    time = 600.00 s
+[ 52/640] SPR_5000_m10000_k100_1           p+           max_time   f =  4.6027003986e-01  it = 1776    f_ev = 3890    g_ev = 3722    time = 600.09 s
+[ 53/640] SPR_5000_m10000_k100_4           pgm          converged  f =  4.2823843480e-01  it = 256     f_ev = 470     g_ev = 257     time = 44.43 s
+[ 54/640] SPR_5000_m10000_k100_1           p+m          max_time   f =  4.7747609658e-01  it = 2134    f_ev = 4616    g_ev = 4443    time = 600.15 s
+[ 55/640] SPR_5000_m10000_k250_0           ggmm         converged  f =  3.6189152571e-01  it = 238     f_ev = 243     g_ev = 239     time = 38.38 s
+[ 56/640] SPR_5000_m10000_k250_0           pgm          converged  f =  3.6109008833e-01  it = 291     f_ev = 416     g_ev = 292     time = 44.48 s
+[ 57/640] SPR_5000_m10000_k100_2           p+           max_time   f =  4.7154458420e-01  it = 1789    f_ev = 3968    g_ev = 3774    time = 600.14 s
+[ 58/640] SPR_5000_m10000_k250_1           ggmm         converged  f =  3.4073508244e-07  it = 127     f_ev = 148     g_ev = 128     time = 17.60 s
+[ 59/640] SPR_5000_m10000_k100_2           p+m          max_time   f =  4.9576698617e-01  it = 1735    f_ev = 4012    g_ev = 3742    time = 600.16 s
+[ 60/640] SPR_5000_m10000_k250_1           pgm          converged  f =  3.4186199624e-01  it = 165     f_ev = 287     g_ev = 166     time = 31.95 s
+[ 61/640] SPR_5000_m10000_k250_2           ggmm         converged  f =  3.3648382187e-01  it = 68      f_ev = 88      g_ev = 69      time = 12.17 s
+[ 62/640] SPR_5000_m10000_k100_3           p+           max_time   f =  1.1516593504e-04  it = 1934    f_ev = 4720    g_ev = 4295    time = 600.16 s
+[ 63/640] SPR_5000_m10000_k250_2           pgm          converged  f =  3.4224786045e-01  it = 152     f_ev = 325     g_ev = 153     time = 32.79 s
+[ 64/640] SPR_5000_m10000_k100_3           p+m          max_time   f =  4.7992659855e-01  it = 1773    f_ev = 3956    g_ev = 3752    time = 600.24 s
+[ 65/640] SPR_5000_m10000_k100_4           p+           max_time   f =  4.4986013516e-01  it = 2098    f_ev = 4658    g_ev = 4428    time = 600.08 s
+[ 66/640] SPR_5000_m10000_k100_4           p+m          max_time   f =  4.7808148065e-01  it = 1738    f_ev = 3982    g_ev = 3730    time = 600.00 s
+[ 67/640] SPR_5000_m10000_k250_3           ggmm         converged  f =  3.2585573455e-01  it = 232     f_ev = 237     g_ev = 233     time = 37.03 s
+[ 68/640] SPR_5000_m10000_k250_3           pgm          converged  f =  3.2641114897e-01  it = 175     f_ev = 273     g_ev = 176     time = 26.88 s
+[ 69/640] SPR_5000_m10000_k250_0           p+           max_time   f =  3.9255674805e-01  it = 2095    f_ev = 4566    g_ev = 4379    time = 600.13 s
+[ 70/640] SPR_5000_m10000_k250_4           ggmm         converged  f =  3.3836451259e-01  it = 159     f_ev = 164     g_ev = 160     time = 21.52 s
+[ 71/640] SPR_5000_m10000_k250_4           pgm          converged  f =  3.3589273875e-01  it = 105     f_ev = 129     g_ev = 106     time = 15.12 s
+[ 72/640] SPR_5000_m10000_k250_0           p+m          max_time   f =  4.1596129436e-01  it = 1707    f_ev = 4004    g_ev = 3710    time = 600.26 s
+[ 73/640] SPR_5000_m7500_k100_0            ggmm         converged  f =  6.8419651705e-08  it = 59      f_ev = 149     g_ev = 60      time = 10.38 s
+[ 74/640] SPR_5000_m10000_k250_1           p+           max_time   f =  3.5363947194e-01  it = 2064    f_ev = 4580    g_ev = 4355    time = 600.21 s
+[ 75/640] SPR_5000_m10000_k250_1           p+m          max_time   f =  3.9135440147e-01  it = 1721    f_ev = 4076    g_ev = 3760    time = 600.25 s
+[ 76/640] SPR_5000_m7500_k100_0            pgm          converged  f =  3.9765413454e-01  it = 153     f_ev = 357     g_ev = 154     time = 25.52 s
+[ 77/640] SPR_5000_m7500_k100_1            ggmm         converged  f =  1.8634963456e-07  it = 75      f_ev = 79      g_ev = 76      time = 8.90 s
+[ 78/640] SPR_5000_m10000_k250_2           p+           max_time   f =  3.5922543508e-01  it = 2091    f_ev = 4592    g_ev = 4388    time = 600.07 s
+[ 79/640] SPR_5000_m7500_k100_1            pgm          converged  f =  3.8587274656e-01  it = 208     f_ev = 384     g_ev = 209     time = 31.34 s
+[ 80/640] SPR_5000_m10000_k250_2           p+m          max_time   f =  3.7382302775e-01  it = 1736    f_ev = 4074    g_ev = 3774    time = 600.14 s
+[ 81/640] SPR_5000_m7500_k100_2            ggmm         converged  f =  1.7738023902e-08  it = 54      f_ev = 58      g_ev = 55      time = 6.28 s
+[ 82/640] SPR_5000_m7500_k100_2            pgm          converged  f =  7.6404972751e-08  it = 65      f_ev = 179     g_ev = 66      time = 11.64 s
+[ 83/640] SPR_5000_m10000_k250_3           p+           max_time   f =  3.4850417660e-01  it = 1795    f_ev = 4086    g_ev = 3839    time = 600.27 s
+[ 84/640] SPR_5000_m10000_k250_3           p+m          max_time   f =  3.7098502815e-01  it = 1769    f_ev = 4140    g_ev = 3840    time = 600.04 s
+[ 85/640] SPR_5000_m7500_k100_3            ggmm         converged  f =  1.8627521414e-08  it = 53      f_ev = 126     g_ev = 54      time = 8.90 s
+[ 86/640] SPR_5000_m10000_k250_4           p+           max_time   f =  3.6200795722e-01  it = 2081    f_ev = 4616    g_ev = 4390    time = 600.17 s
+[ 87/640] SPR_5000_m7500_k100_3            pgm          converged  f =  4.0581800979e-01  it = 231     f_ev = 511     g_ev = 232     time = 37.02 s
+[ 88/640] SPR_5000_m10000_k250_4           p+m          max_time   f =  3.8739084278e-01  it = 2053    f_ev = 4720    g_ev = 4414    time = 600.27 s
+[ 89/640] SPR_5000_m7500_k100_4            ggmm         converged  f =  3.9297314845e-01  it = 164     f_ev = 168     g_ev = 165     time = 16.50 s
+[ 90/640] SPR_5000_m7500_k100_4            pgm          converged  f =  5.8655590973e-08  it = 90      f_ev = 259     g_ev = 91      time = 15.33 s
+[ 91/640] SPR_5000_m7500_k100_0            p+           max_time   f =  4.1406597596e-01  it = 2840    f_ev = 6166    g_ev = 5924    time = 600.05 s
+[ 92/640] SPR_5000_m7500_k100_0            p+m          max_time   f =  4.3932411424e-01  it = 2522    f_ev = 5492    g_ev = 5269    time = 600.09 s
+[ 93/640] SPR_5000_m7500_k250_0            ggmm         converged  f =  2.9736889701e-01  it = 160     f_ev = 165     g_ev = 161     time = 18.24 s
+[ 94/640] SPR_5000_m7500_k250_0            pgm          converged  f =  2.9539653212e-01  it = 99      f_ev = 124     g_ev = 100     time = 12.10 s
+[ 95/640] SPR_5000_m7500_k100_1            p+           max_time   f =  4.1022985050e-01  it = 2831    f_ev = 6150    g_ev = 5907    time = 600.01 s
+[ 96/640] SPR_5000_m7500_k100_1            p+m          max_time   f =  4.3354032097e-01  it = 2511    f_ev = 5442    g_ev = 5233    time = 600.15 s
+[ 97/640] SPR_5000_m7500_k250_1            ggmm         converged  f =  3.1998871250e-01  it = 88      f_ev = 182     g_ev = 89      time = 13.76 s
+[ 98/640] SPR_5000_m7500_k100_2            p+           max_time   f =  2.5553691271e-04  it = 2409    f_ev = 5618    g_ev = 5219    time = 600.14 s
+[ 99/640] SPR_5000_m7500_k250_1            pgm          converged  f =  3.1024759326e-01  it = 182     f_ev = 262     g_ev = 183     time = 23.20 s
+[100/640] SPR_5000_m7500_k100_2            p+m          max_time   f =  4.4820890146e-01  it = 2532    f_ev = 5476    g_ev = 5271    time = 600.21 s
+[101/640] SPR_5000_m7500_k250_2            ggmm         converged  f =  3.0468364132e-01  it = 138     f_ev = 143     g_ev = 139     time = 15.87 s
+[102/640] SPR_5000_m7500_k250_2            pgm          converged  f =  3.0524012444e-01  it = 165     f_ev = 204     g_ev = 166     time = 20.03 s
+[103/640] SPR_5000_m7500_k100_3            p+           max_time   f =  4.2307528574e-01  it = 2828    f_ev = 6138    g_ev = 5898    time = 600.01 s
+[104/640] SPR_5000_m7500_k100_3            p+m          max_time   f =  4.4536593465e-01  it = 2565    f_ev = 5484    g_ev = 5308    time = 600.13 s
+[105/640] SPR_5000_m7500_k100_4            p+           max_time   f =  4.1731482279e-01  it = 2842    f_ev = 6224    g_ev = 5955    time = 600.06 s
+[106/640] SPR_5000_m7500_k250_3            ggmm         converged  f =  2.6262461271e-01  it = 344     f_ev = 394     g_ev = 345     time = 41.24 s
+[107/640] SPR_5000_m7500_k100_4            p+m          max_time   f =  4.3837558592e-01  it = 2828    f_ev = 6088    g_ev = 5873    time = 600.10 s
+[108/640] SPR_5000_m7500_k250_3            pgm          converged  f =  2.7348929490e-01  it = 268     f_ev = 431     g_ev = 269     time = 31.90 s
+[109/640] SPR_5000_m7500_k250_0            p+           max_time   f =  3.1289807411e-01  it = 2527    f_ev = 5570    g_ev = 5313    time = 600.04 s
+[110/640] SPR_5000_m7500_k250_4            ggmm         converged  f =  3.0011687992e-01  it = 128     f_ev = 133     g_ev = 129     time = 12.95 s
+[111/640] SPR_5000_m7500_k250_0            p+m          max_time   f =  3.2140500451e-01  it = 2812    f_ev = 6234    g_ev = 5930    time = 600.02 s
+[112/640] SPR_5000_m7500_k250_4            pgm          converged  f =  3.0347558788e-01  it = 196     f_ev = 262     g_ev = 197     time = 24.44 s
+[113/640] SPR_5000_m5000_k100_0            ggmm         converged  f =  3.5645949427e-01  it = 167     f_ev = 494     g_ev = 168     time = 20.69 s
+[114/640] SPR_5000_m7500_k250_1            p+           max_time   f =  3.3212028137e-01  it = 2541    f_ev = 5566    g_ev = 5325    time = 600.09 s
+[115/640] SPR_5000_m7500_k250_1            p+m          max_time   f =  3.5323963713e-01  it = 2474    f_ev = 5566    g_ev = 5258    time = 600.04 s
+[116/640] SPR_5000_m5000_k100_0            pgm          converged  f =  3.5691457570e-01  it = 141     f_ev = 188     g_ev = 142     time = 11.47 s
+[117/640] SPR_5000_m5000_k100_1            ggmm         converged  f =  3.5424786870e-01  it = 108     f_ev = 112     g_ev = 109     time = 8.34 s
+[118/640] SPR_5000_m5000_k100_1            pgm          converged  f =  3.4742454121e-01  it = 221     f_ev = 553     g_ev = 222     time = 24.99 s
+[119/640] SPR_5000_m7500_k250_2            p+           max_time   f =  3.1950127081e-01  it = 2522    f_ev = 5470    g_ev = 5258    time = 600.14 s
+[120/640] SPR_5000_m7500_k250_2            p+m          max_time   f =  3.3110484541e-01  it = 2790    f_ev = 6168    g_ev = 5875    time = 600.09 s
+[121/640] SPR_5000_m5000_k100_2            ggmm         converged  f =  3.5951175261e-01  it = 143     f_ev = 273     g_ev = 144     time = 12.77 s
+[122/640] SPR_5000_m5000_k100_2            pgm          converged  f =  3.5349847339e-01  it = 143     f_ev = 314     g_ev = 144     time = 14.01 s
+[123/640] SPR_5000_m7500_k250_3            p+           max_time   f =  2.9745918943e-01  it = 2484    f_ev = 5468    g_ev = 5219    time = 600.04 s
+[124/640] SPR_5000_m7500_k250_3            p+m          max_time   f =  3.1275005188e-01  it = 2726    f_ev = 6238    g_ev = 5846    time = 600.06 s
+[125/640] SPR_5000_m5000_k100_3            ggmm         converged  f =  3.2928700522e-01  it = 94      f_ev = 171     g_ev = 95      time = 7.91 s
+[126/640] SPR_5000_m5000_k100_3            pgm          converged  f =  3.3609249753e-01  it = 174     f_ev = 331     g_ev = 175     time = 15.00 s
+[127/640] SPR_5000_m7500_k250_4            p+           max_time   f =  3.1305087977e-01  it = 2768    f_ev = 6104    g_ev = 5821    time = 600.17 s
+[128/640] SPR_5000_m7500_k250_4            p+m          max_time   f =  3.3891981511e-01  it = 2764    f_ev = 6176    g_ev = 5853    time = 600.02 s
+[129/640] SPR_5000_m5000_k100_4            ggmm         converged  f =  3.5704315994e-01  it = 141     f_ev = 280     g_ev = 142     time = 12.06 s
+[130/640] SPR_5000_m5000_k100_0            p+           max_time   f =  3.7306609675e-01  it = 3727    f_ev = 8134    g_ev = 7795    time = 600.06 s
+[131/640] SPR_5000_m5000_k100_0            p+m          max_time   f =  3.9528151576e-01  it = 3712    f_ev = 7832    g_ev = 7629    time = 600.06 s
+[132/640] SPR_5000_m5000_k100_4            pgm          converged  f =  3.5344692168e-01  it = 523     f_ev = 998     g_ev = 524     time = 46.30 s
+[133/640] SPR_5000_m5000_k250_0            ggmm         converged  f =  2.3537546037e-01  it = 110     f_ev = 132     g_ev = 111     time = 7.95 s
+[134/640] SPR_5000_m5000_k100_1            p+           max_time   f =  3.5797413213e-01  it = 3594    f_ev = 7990    g_ev = 7590    time = 600.07 s
+[135/640] SPR_5000_m5000_k250_0            pgm          converged  f =  2.3029067033e-01  it = 143     f_ev = 272     g_ev = 144     time = 12.60 s
+[136/640] SPR_5000_m5000_k100_1            p+m          max_time   f =  3.7108545530e-01  it = 3724    f_ev = 7962    g_ev = 7706    time = 600.09 s
+[137/640] SPR_5000_m5000_k250_1            ggmm         converged  f =  2.0345833597e-01  it = 121     f_ev = 155     g_ev = 122     time = 10.55 s
+[138/640] SPR_5000_m5000_k250_1            pgm          converged  f =  2.0573618039e-01  it = 191     f_ev = 329     g_ev = 192     time = 18.61 s
+[139/640] SPR_5000_m5000_k100_2            p+           max_time   f =  3.5991824993e-01  it = 4139    f_ev = 9064    g_ev = 8672    time = 600.07 s
+[140/640] SPR_5000_m5000_k100_2            p+m          max_time   f =  3.7894312970e-01  it = 3760    f_ev = 7970    g_ev = 7746    time = 600.03 s
+[141/640] SPR_5000_m5000_k250_2            ggmm         converged  f =  2.1556512147e-01  it = 151     f_ev = 156     g_ev = 152     time = 12.05 s
+[142/640] SPR_5000_m5000_k250_2            pgm          converged  f =  2.2826212960e-01  it = 110     f_ev = 148     g_ev = 111     time = 9.56 s
+[143/640] SPR_5000_m5000_k100_3            p+           max_time   f =  3.4919143528e-01  it = 4188    f_ev = 9052    g_ev = 8715    time = 600.09 s
+[144/640] SPR_5000_m5000_k100_3            p+m          max_time   f =  3.6988586401e-01  it = 4226    f_ev = 9074    g_ev = 8764    time = 600.11 s
+[145/640] SPR_5000_m5000_k250_3            ggmm         converged  f =  2.5188190603e-01  it = 147     f_ev = 182     g_ev = 148     time = 11.16 s
+[146/640] SPR_5000_m5000_k250_3            pgm          converged  f =  2.5820948939e-01  it = 231     f_ev = 371     g_ev = 232     time = 19.23 s
+[147/640] SPR_5000_m5000_k100_4            p+           max_time   f =  3.7020746060e-01  it = 3692    f_ev = 8076    g_ev = 7731    time = 600.09 s
+[148/640] SPR_5000_m5000_k100_4            p+m          max_time   f =  3.8701952046e-01  it = 3724    f_ev = 7914    g_ev = 7682    time = 600.03 s
+[149/640] SPR_5000_m5000_k250_4            ggmm         converged  f =  2.2383946585e-01  it = 157     f_ev = 209     g_ev = 158     time = 13.58 s
+[150/640] SPR_5000_m5000_k250_0            p+           max_time   f =  2.4688415881e-01  it = 3662    f_ev = 8084    g_ev = 7705    time = 600.13 s
+[151/640] SPR_5000_m5000_k250_4            pgm          converged  f =  2.1844588361e-01  it = 242     f_ev = 475     g_ev = 243     time = 24.56 s
+[152/640] SPR_5000_m5000_k250_0            p+m          max_time   f =  2.5530190058e-01  it = 4178    f_ev = 9042    g_ev = 8700    time = 600.09 s
+[153/640] SPR_2000_m6000_k40_0             ggmm         converged  f =  3.6289003111e-09  it = 24      f_ev = 63      g_ev = 25      time = 1.16 s
+[154/640] SPR_2000_m6000_k40_0             pgm          converged  f =  2.1301604945e-09  it = 36      f_ev = 113     g_ev = 37      time = 1.94 s
+[155/640] SPR_2000_m6000_k40_0             p+           converged  f =  1.4506736332e-08  it = 690     f_ev = 1904    g_ev = 1643    time = 53.15 s
+[156/640] SPR_2000_m6000_k40_0             p+m          converged  f =  1.2425749924e-08  it = 1165    f_ev = 3506    g_ev = 2919    time = 97.88 s
+[157/640] SPR_2000_m6000_k40_1             ggmm         converged  f =  4.8683612876e-01  it = 174     f_ev = 231     g_ev = 175     time = 6.08 s
+[158/640] SPR_2000_m6000_k40_1             pgm          converged  f =  4.8709718041e-01  it = 172     f_ev = 285     g_ev = 173     time = 6.95 s
+[159/640] SPR_2000_m6000_k40_1             p+           converged  f =  1.0869966359e-08  it = 1015    f_ev = 2710    g_ev = 2371    time = 78.27 s
+[160/640] SPR_2000_m6000_k40_1             p+m          converged  f =  1.3154204143e-08  it = 1724    f_ev = 4652    g_ev = 4051    time = 136.42 s
+[161/640] SPR_2000_m6000_k40_2             ggmm         converged  f =  1.2349345014e-08  it = 31      f_ev = 54      g_ev = 32      time = 1.20 s
+[162/640] SPR_2000_m6000_k40_2             pgm          converged  f =  1.7300449567e-08  it = 47      f_ev = 210     g_ev = 48      time = 3.08 s
+[163/640] SPR_5000_m5000_k250_1            p+           max_time   f =  2.0879601538e-01  it = 3679    f_ev = 7986    g_ev = 7673    time = 600.14 s
+[164/640] SPR_5000_m5000_k250_1            p+m          max_time   f =  2.2524282344e-01  it = 4125    f_ev = 9046    g_ev = 8649    time = 600.09 s
+[165/640] SPR_2000_m6000_k40_3             ggmm         converged  f =  7.9279004867e-10  it = 30      f_ev = 88      g_ev = 31      time = 1.52 s
+[166/640] SPR_2000_m6000_k40_3             pgm          converged  f =  1.5151928211e-09  it = 43      f_ev = 156     g_ev = 44      time = 2.60 s
+[167/640] SPR_5000_m5000_k250_2            p+           max_time   f =  2.3784335942e-01  it = 3711    f_ev = 8014    g_ev = 7719    time = 600.06 s
+[168/640] SPR_5000_m5000_k250_2            p+m          max_time   f =  2.4467682272e-01  it = 4180    f_ev = 9074    g_ev = 8718    time = 600.08 s
+[169/640] SPR_2000_m6000_k40_4             ggmm         converged  f =  2.6100285298e-09  it = 43      f_ev = 100     g_ev = 44      time = 1.94 s
+[170/640] SPR_2000_m6000_k40_4             pgm          converged  f =  5.7906665461e-09  it = 72      f_ev = 232     g_ev = 73      time = 4.19 s
+[171/640] SPR_5000_m5000_k250_3            p+           max_time   f =  2.6674250889e-01  it = 4300    f_ev = 9146    g_ev = 8874    time = 600.03 s
+[172/640] SPR_5000_m5000_k250_3            p+m          max_time   f =  2.9257410680e-01  it = 3702    f_ev = 8114    g_ev = 7760    time = 600.13 s
+[173/640] SPR_2000_m6000_k100_0            ggmm         converged  f =  5.3420422832e-08  it = 50      f_ev = 112     g_ev = 51      time = 2.53 s
+[174/640] SPR_2000_m6000_k100_0            pgm          converged  f =  1.8464637953e-07  it = 84      f_ev = 435     g_ev = 85      time = 7.09 s
+[175/640] SPR_5000_m5000_k250_4            p+           max_time   f =  2.3327577409e-01  it = 3711    f_ev = 8008    g_ev = 7716    time = 600.02 s
+[176/640] SPR_5000_m5000_k250_4            p+m          max_time   f =  2.4588477189e-01  it = 3707    f_ev = 8108    g_ev = 7762    time = 600.00 s
+[177/640] SPR_2000_m6000_k100_1            ggmm         converged  f =  2.6794203043e-08  it = 37      f_ev = 42      g_ev = 38      time = 1.39 s
+[178/640] SPR_2000_m6000_k100_1            pgm          converged  f =  1.2465485004e-08  it = 73      f_ev = 105     g_ev = 74      time = 2.93 s
+[179/640] SPR_2000_m6000_k40_2             p+           converged  f =  2.0653391949e-08  it = 4095    f_ev = 10250   g_ev = 9221    time = 295.97 s
+[180/640] SPR_2000_m6000_k40_4             p+           converged  f =  4.5221000045e-09  it = 5357    f_ev = 13032   g_ev = 11874   time = 389.56 s
+[181/640] SPR_2000_m6000_k100_2            ggmm         converged  f =  4.0541197492e-01  it = 64      f_ev = 69      g_ev = 65      time = 2.04 s
+[182/640] SPR_2000_m6000_k100_2            pgm          converged  f =  4.0868970317e-01  it = 99      f_ev = 179     g_ev = 100     time = 3.82 s
+[183/640] SPR_2000_m6000_k100_2            p+           converged  f =  9.8531079729e-07  it = 938     f_ev = 2504    g_ev = 2191    time = 71.88 s
+[184/640] SPR_2000_m6000_k40_2             p+m          max_time   f =  4.5328302686e-01  it = 7863    f_ev = 17978   g_ev = 16853   time = 600.03 s
+[185/640] SPR_2000_m6000_k100_3            ggmm         converged  f =  5.7707209153e-08  it = 153     f_ev = 257     g_ev = 154     time = 6.82 s
+[186/640] SPR_2000_m6000_k100_3            pgm          converged  f =  5.7871818739e-08  it = 46      f_ev = 66      g_ev = 47      time = 1.90 s
+[187/640] SPR_2000_m6000_k40_3             p+           max_time   f =  5.0390968094e-01  it = 7448    f_ev = 21590   g_ev = 18244   time = 600.09 s
+[188/640] SPR_2000_m6000_k40_3             p+m          converged  f =  2.2866981588e-09  it = 7626    f_ev = 17658   g_ev = 16456   time = 582.25 s
+[189/640] SPR_2000_m6000_k100_4            ggmm         converged  f =  2.1673750212e-08  it = 47      f_ev = 52      g_ev = 48      time = 1.81 s
+[190/640] SPR_2000_m6000_k100_4            pgm          converged  f =  4.0319145341e-08  it = 84      f_ev = 119     g_ev = 85      time = 3.42 s
+[191/640] SPR_2000_m6000_k100_2            p+m          converged  f =  8.0794290548e-07  it = 1583    f_ev = 4574    g_ev = 3871    time = 128.02 s
+[192/640] SPR_2000_m6000_k40_4             p+m          max_time   f =  4.9564980889e-01  it = 8795    f_ev = 20352   g_ev = 18972   time = 600.04 s
+[193/640] SPR_2000_m4000_k40_0             ggmm         converged  f =  5.3415619348e-01  it = 162     f_ev = 327     g_ev = 163     time = 4.63 s
+[194/640] SPR_2000_m4000_k40_0             pgm          converged  f =  2.2754303352e-08  it = 66      f_ev = 295     g_ev = 67      time = 3.10 s
+[195/640] SPR_2000_m6000_k100_3            p+           converged  f =  9.6102352202e-08  it = 1379    f_ev = 3412    g_ev = 3086    time = 111.95 s
+[196/640] SPR_2000_m6000_k100_0            p+           max_time   f =  4.1558296223e-01  it = 7205    f_ev = 18930   g_ev = 16671   time = 600.07 s
+[197/640] SPR_2000_m4000_k40_1             ggmm         converged  f =  3.9093487628e-09  it = 43      f_ev = 119     g_ev = 44      time = 1.64 s
+[198/640] SPR_2000_m4000_k40_1             pgm          converged  f =  4.3390691965e-09  it = 54      f_ev = 171     g_ev = 55      time = 2.23 s
+[199/640] SPR_2000_m6000_k100_0            p+m          max_time   f =  4.2164774562e-01  it = 8057    f_ev = 18024   g_ev = 17070   time = 600.00 s
+[200/640] SPR_2000_m6000_k100_1            p+           max_time   f =  3.9801856921e-01  it = 6964    f_ev = 18990   g_ev = 16460   time = 600.03 s
+[201/640] SPR_2000_m4000_k40_2             ggmm         converged  f =  4.4717795845e-09  it = 28      f_ev = 104     g_ev = 29      time = 1.28 s
+[202/640] SPR_2000_m4000_k40_2             pgm          converged  f =  2.6117761543e-09  it = 61      f_ev = 266     g_ev = 62      time = 3.07 s
+[203/640] SPR_2000_m6000_k100_1            p+m          converged  f =  7.8355749567e-08  it = 7759    f_ev = 17842   g_ev = 16681   time = 537.22 s
+[204/640] SPR_2000_m4000_k40_0             p+m          converged  f =  9.6823704886e-08  it = 1731    f_ev = 4760    g_ev = 4112    time = 101.27 s
+[205/640] SPR_2000_m4000_k40_3             ggmm         converged  f =  4.5505828133e-01  it = 85      f_ev = 142     g_ev = 86      time = 2.52 s
+[206/640] SPR_2000_m4000_k40_3             pgm          converged  f =  4.5505836029e-01  it = 102     f_ev = 144     g_ev = 103     time = 2.76 s
+[207/640] SPR_2000_m6000_k100_4            p+           converged  f =  8.3856215071e-08  it = 2843    f_ev = 6576    g_ev = 6132    time = 218.09 s
+[208/640] SPR_2000_m4000_k40_1             p+           converged  f =  7.0229699157e-09  it = 2997    f_ev = 7156    g_ev = 6576    time = 157.30 s
+[209/640] SPR_2000_m4000_k40_4             ggmm         converged  f =  1.5281986961e-09  it = 37      f_ev = 130     g_ev = 38      time = 1.57 s
+[210/640] SPR_2000_m4000_k40_4             pgm          converged  f =  1.0126678402e-09  it = 57      f_ev = 182     g_ev = 58      time = 2.30 s
+[211/640] SPR_2000_m6000_k100_4            p+m          converged  f =  8.9352917100e-08  it = 3509    f_ev = 8414    g_ev = 7717    time = 246.79 s
+[212/640] SPR_2000_m6000_k100_3            p+m          converged  f =  1.0250016956e-07  it = 4992    f_ev = 11648   g_ev = 10817   time = 342.20 s
+[213/640] SPR_2000_m4000_k100_0            ggmm         converged  f =  3.2453754453e-01  it = 87      f_ev = 138     g_ev = 88      time = 2.17 s
+[214/640] SPR_2000_m4000_k100_0            pgm          converged  f =  3.4102673341e-01  it = 87      f_ev = 125     g_ev = 88      time = 2.01 s
+[215/640] SPR_2000_m4000_k40_2             p+           converged  f =  5.8113942569e-09  it = 4303    f_ev = 10304   g_ev = 9456    time = 224.89 s
+[216/640] SPR_2000_m4000_k40_0             p+           converged  f =  5.3540469011e-01  it = 7241    f_ev = 21796   g_ev = 18140   time = 404.76 s
+[217/640] SPR_2000_m4000_k100_1            ggmm         converged  f =  3.2035543141e-01  it = 87      f_ev = 91      g_ev = 88      time = 2.04 s
+[218/640] SPR_2000_m4000_k100_1            pgm          converged  f =  3.2104540407e-01  it = 179     f_ev = 360     g_ev = 180     time = 4.91 s
+[219/640] SPR_2000_m4000_k100_0            p+           converged  f =  3.1321511366e-07  it = 4001    f_ev = 9300    g_ev = 8652    time = 180.02 s
+[220/640] SPR_2000_m4000_k40_3             p+           converged  f =  4.5505825205e-01  it = 5590    f_ev = 15416   g_ev = 13299   time = 325.91 s
+[221/640] SPR_2000_m4000_k100_2            ggmm         converged  f =  1.0318233078e-07  it = 55      f_ev = 92      g_ev = 56      time = 1.62 s
+[222/640] SPR_2000_m4000_k100_2            pgm          converged  f =  1.2373321739e-07  it = 72      f_ev = 267     g_ev = 73      time = 3.23 s
+[223/640] SPR_2000_m4000_k40_1             p+m          converged  f =  1.1191724456e-08  it = 8045    f_ev = 18902   g_ev = 17497   time = 414.93 s
+[224/640] SPR_2000_m4000_k100_1            p+           converged  f =  4.9490310620e-07  it = 1241    f_ev = 3236    g_ev = 2860    time = 60.63 s
+[225/640] SPR_2000_m4000_k100_3            ggmm         converged  f =  3.4891997052e-01  it = 187     f_ev = 208     g_ev = 188     time = 4.03 s
+[226/640] SPR_2000_m4000_k100_3            pgm          converged  f =  3.5940221932e-01  it = 171     f_ev = 296     g_ev = 172     time = 4.39 s
+[227/640] SPR_2000_m4000_k100_2            p+           converged  f =  2.5072329467e-07  it = 1838    f_ev = 4432    g_ev = 4055    time = 97.39 s
+[228/640] SPR_2000_m4000_k40_2             p+m          converged  f =  7.5662751592e-09  it = 10410   f_ev = 23948   g_ev = 22385   time = 476.47 s
+[229/640] SPR_2000_m4000_k100_4            ggmm         converged  f =  3.5969926524e-01  it = 178     f_ev = 282     g_ev = 179     time = 4.45 s
+[230/640] SPR_2000_m4000_k100_4            pgm          converged  f =  1.2353902935e-07  it = 51      f_ev = 130     g_ev = 52      time = 1.57 s
+[231/640] SPR_2000_m4000_k100_1            p+m          converged  f =  5.9494874239e-07  it = 2607    f_ev = 7116    g_ev = 6166    time = 141.07 s
+[232/640] SPR_2000_m4000_k100_2            p+m          converged  f =  1.9231841671e-07  it = 2703    f_ev = 6942    g_ev = 6175    time = 148.36 s
+[233/640] SPR_2000_m3000_k40_0             ggmm         converged  f =  4.4042000700e-09  it = 45      f_ev = 119     g_ev = 46      time = 1.27 s
+[234/640] SPR_2000_m3000_k40_0             pgm          converged  f =  1.4537437930e-09  it = 60      f_ev = 189     g_ev = 61      time = 1.86 s
+[235/640] SPR_2000_m4000_k100_4            p+           converged  f =  1.7567542071e-07  it = 1785    f_ev = 4360    g_ev = 3966    time = 84.14 s
+[236/640] SPR_2000_m4000_k40_4             p+           converged  f =  4.8838787459e-01  it = 7812    f_ev = 23522   g_ev = 19574   time = 482.99 s
+[237/640] SPR_2000_m3000_k40_1             ggmm         converged  f =  4.0162925430e-01  it = 79      f_ev = 188     g_ev = 80      time = 2.08 s
+[238/640] SPR_2000_m3000_k40_1             pgm          converged  f =  5.0321825719e-09  it = 67      f_ev = 242     g_ev = 68      time = 2.23 s
+[239/640] SPR_2000_m4000_k100_4            p+m          converged  f =  1.4420354179e-07  it = 3128    f_ev = 7906    g_ev = 7082    time = 161.65 s
+[240/640] SPR_2000_m4000_k40_3             p+m          max_time   f =  4.6348147728e-01  it = 11148   f_ev = 27536   g_ev = 24917   time = 600.00 s
+[241/640] SPR_2000_m3000_k40_2             ggmm         converged  f =  3.9242737902e-01  it = 86      f_ev = 90      g_ev = 87      time = 1.58 s
+[242/640] SPR_2000_m3000_k40_2             pgm          converged  f =  3.8740660965e-01  it = 206     f_ev = 376     g_ev = 207     time = 4.66 s
+[243/640] SPR_2000_m4000_k40_4             p+m          converged  f =  5.0023427359e-01  it = 11685   f_ev = 31388   g_ev = 27380   time = 594.76 s
+[244/640] SPR_2000_m4000_k100_3            p+           converged  f =  3.6821929474e-01  it = 6317    f_ev = 17614   g_ev = 15125   time = 327.57 s
+[245/640] SPR_2000_m3000_k40_3             ggmm         converged  f =  4.1545350243e-01  it = 68      f_ev = 157     g_ev = 69      time = 1.64 s
+[246/640] SPR_2000_m3000_k40_3             pgm          converged  f =  3.3542485467e-09  it = 71      f_ev = 229     g_ev = 72      time = 2.00 s
+[247/640] SPR_2000_m3000_k40_1             p+m          converged  f =  5.5756685503e-09  it = 2460    f_ev = 6734    g_ev = 5828    time = 95.21 s
+[248/640] SPR_2000_m3000_k40_1             p+           converged  f =  3.9613635727e-01  it = 4309    f_ev = 11692   g_ev = 10156   time = 186.25 s
+[249/640] SPR_2000_m3000_k40_4             ggmm         converged  f =  4.0818208805e-01  it = 152     f_ev = 228     g_ev = 153     time = 3.19 s
+[250/640] SPR_2000_m3000_k40_4             pgm          converged  f =  4.1317700530e-01  it = 156     f_ev = 302     g_ev = 157     time = 3.65 s
+[251/640] SPR_2000_m3000_k40_2             p+           converged  f =  9.8615033659e-08  it = 3262    f_ev = 7646    g_ev = 7086    time = 128.06 s
+[252/640] SPR_2000_m3000_k40_0             p+           converged  f =  3.9189064327e-01  it = 6032    f_ev = 17246   g_ev = 14656   time = 268.74 s
+[253/640] SPR_2000_m4000_k100_0            p+m          max_time   f =  3.2646557533e-01  it = 11904   f_ev = 27192   g_ev = 25501   time = 600.00 s
+[254/640] SPR_2000_m3000_k100_0            ggmm         converged  f =  5.7617101837e-07  it = 95      f_ev = 103     g_ev = 96      time = 1.75 s
+[255/640] SPR_2000_m3000_k100_0            pgm          converged  f =  2.7193116957e-01  it = 165     f_ev = 234     g_ev = 166     time = 3.30 s
+[256/640] SPR_2000_m3000_k40_2             p+m          converged  f =  1.1703145510e-07  it = 8502    f_ev = 19444   g_ev = 18225   time = 290.49 s
+[257/640] SPR_2000_m3000_k100_1            ggmm         converged  f =  2.9561258763e-01  it = 211     f_ev = 215     g_ev = 212     time = 3.40 s
+[258/640] SPR_2000_m3000_k100_1            pgm          converged  f =  2.9472425834e-01  it = 192     f_ev = 339     g_ev = 193     time = 3.81 s
+[259/640] SPR_2000_m3000_k40_4             p+           converged  f =  4.0519466511e-01  it = 5024    f_ev = 14944   g_ev = 12497   time = 234.59 s
+[260/640] SPR_2000_m4000_k100_3            p+m          max_time   f =  3.5980647688e-01  it = 11922   f_ev = 26754   g_ev = 25300   time = 600.02 s
+[261/640] SPR_2000_m3000_k100_2            ggmm         converged  f =  2.8078280235e-01  it = 109     f_ev = 113     g_ev = 110     time = 2.01 s
+[262/640] SPR_2000_m3000_k100_2            pgm          converged  f =  2.7880585018e-01  it = 187     f_ev = 261     g_ev = 188     time = 3.77 s
+[263/640] SPR_2000_m3000_k100_0            p+           converged  f =  2.6685806785e-01  it = 7278    f_ev = 19398   g_ev = 16978   time = 310.78 s
+[264/640] SPR_2000_m3000_k40_3             p+m          converged  f =  4.2918882605e-01  it = 10836   f_ev = 27286   g_ev = 24480   time = 398.04 s
+[265/640] SPR_2000_m3000_k100_3            ggmm         converged  f =  2.8484801129e-01  it = 91      f_ev = 143     g_ev = 92      time = 1.73 s
+[266/640] SPR_2000_m3000_k100_3            pgm          converged  f =  2.9383867857e-01  it = 176     f_ev = 312     g_ev = 177     time = 3.35 s
+[267/640] SPR_2000_m3000_k40_0             p+m          max_time   f =  3.9250596070e-01  it = 16182   f_ev = 40724   g_ev = 36545   time = 600.02 s
+[268/640] SPR_2000_m3000_k40_3             p+           converged  f =  4.1180034490e-01  it = 10662   f_ev = 34556   g_ev = 27941   time = 474.74 s
+[269/640] SPR_2000_m3000_k100_4            ggmm         converged  f =  2.5982789663e-01  it = 112     f_ev = 143     g_ev = 113     time = 1.94 s
+[270/640] SPR_2000_m3000_k100_4            pgm          converged  f =  2.6230159106e-01  it = 163     f_ev = 259     g_ev = 164     time = 3.04 s
+[271/640] SPR_2000_m3000_k100_3            p+           converged  f =  2.8949130325e-01  it = 4141    f_ev = 11090   g_ev = 9687    time = 158.82 s
+[272/640] SPR_2000_m3000_k100_1            p+           converged  f =  2.9545836487e-01  it = 7408    f_ev = 20958   g_ev = 17888   time = 310.56 s
+[273/640] SPR_2000_m2000_k40_0             ggmm         converged  f =  3.7257945387e-01  it = 133     f_ev = 256     g_ev = 134     time = 2.24 s
+[274/640] SPR_2000_m2000_k40_0             pgm          converged  f =  3.5797672187e-01  it = 137     f_ev = 321     g_ev = 138     time = 2.45 s
+[275/640] SPR_2000_m3000_k100_4            p+           converged  f =  2.1456065895e-07  it = 4542    f_ev = 10460   g_ev = 9773    time = 152.96 s
+[276/640] SPR_2000_m3000_k40_4             p+m          max_time   f =  4.0523548255e-01  it = 13967   f_ev = 36972   g_ev = 32454   time = 600.00 s
+[277/640] SPR_2000_m2000_k40_1             ggmm         converged  f =  3.8103575273e-01  it = 82      f_ev = 140     g_ev = 83      time = 1.26 s
+[278/640] SPR_2000_m2000_k40_1             pgm          converged  f =  9.1682713449e-09  it = 68      f_ev = 141     g_ev = 69      time = 1.15 s
+[279/640] SPR_2000_m3000_k100_0            p+m          max_time   f =  2.8510449837e-01  it = 14990   f_ev = 36498   g_ev = 33240   time = 600.01 s
+[280/640] SPR_2000_m2000_k40_0             p+           converged  f =  3.8737362033e-01  it = 4051    f_ev = 11200   g_ev = 9652    time = 114.07 s
+[281/640] SPR_2000_m2000_k40_2             ggmm         converged  f =  4.9415298285e-09  it = 45      f_ev = 106     g_ev = 46      time = 0.86 s
+[282/640] SPR_2000_m2000_k40_2             pgm          converged  f =  1.1164293704e-08  it = 81      f_ev = 204     g_ev = 82      time = 1.40 s
+[283/640] SPR_2000_m3000_k100_2            p+           converged  f =  2.7973536539e-01  it = 8922    f_ev = 24752   g_ev = 21299   time = 396.02 s
+[284/640] SPR_2000_m2000_k40_1             p+           converged  f =  9.6487026946e-09  it = 3287    f_ev = 8148    g_ev = 7362    time = 90.53 s
+[285/640] SPR_2000_m2000_k40_3             ggmm         converged  f =  3.4143198510e-01  it = 107     f_ev = 216     g_ev = 108     time = 1.77 s
+[286/640] SPR_2000_m2000_k40_3             pgm          converged  f =  3.1472340024e-08  it = 86      f_ev = 276     g_ev = 87      time = 1.81 s
+[287/640] SPR_2000_m2000_k40_2             p+           converged  f =  3.8929296235e-01  it = 6023    f_ev = 17824   g_ev = 14936   time = 167.85 s
+[288/640] SPR_2000_m3000_k100_1            p+m          max_time   f =  3.0554201071e-01  it = 14793   f_ev = 36620   g_ev = 33104   time = 600.01 s
+[289/640] SPR_2000_m2000_k40_4             ggmm         converged  f =  3.8757178948e-01  it = 84      f_ev = 88      g_ev = 85      time = 1.04 s
+[290/640] SPR_2000_m2000_k40_4             pgm          converged  f =  3.8227162043e-01  it = 125     f_ev = 319     g_ev = 126     time = 2.28 s
+[291/640] SPR_2000_m3000_k100_2            p+m          converged  f =  2.8653614280e-01  it = 12777   f_ev = 32024   g_ev = 28790   time = 516.96 s
+[292/640] SPR_2000_m3000_k100_3            p+m          converged  f =  2.8793918866e-01  it = 14178   f_ev = 36238   g_ev = 32298   time = 520.79 s
+[293/640] SPR_2000_m2000_k100_0            ggmm         converged  f =  2.2111805989e-01  it = 118     f_ev = 121     g_ev = 119     time = 1.25 s
+[294/640] SPR_2000_m2000_k100_0            pgm          converged  f =  2.2600833250e-01  it = 236     f_ev = 441     g_ev = 237     time = 3.06 s
+[295/640] SPR_2000_m2000_k40_3             p+           converged  f =  3.4362883748e-01  it = 6948    f_ev = 20370   g_ev = 17134   time = 214.85 s
+[296/640] SPR_2000_m2000_k40_0             p+m          converged  f =  3.9033980654e-01  it = 15306   f_ev = 38834   g_ev = 34724   time = 370.60 s
+[297/640] SPR_2000_m2000_k100_1            ggmm         converged  f =  2.9604466210e-01  it = 149     f_ev = 230     g_ev = 150     time = 1.93 s
+[298/640] SPR_2000_m2000_k100_1            pgm          converged  f =  2.8525354375e-01  it = 214     f_ev = 451     g_ev = 215     time = 3.40 s
+[299/640] SPR_2000_m2000_k40_4             p+           converged  f =  3.8180802296e-01  it = 4618    f_ev = 12476   g_ev = 10857   time = 134.87 s
+[300/640] SPR_2000_m2000_k100_0            p+           converged  f =  2.3536489966e-01  it = 5818    f_ev = 15584   g_ev = 13611   time = 148.09 s
+[301/640] SPR_2000_m2000_k100_2            ggmm         converged  f =  2.1430776829e-01  it = 177     f_ev = 200     g_ev = 178     time = 2.10 s
+[302/640] SPR_2000_m2000_k100_2            pgm          converged  f =  2.1643630525e-01  it = 227     f_ev = 384     g_ev = 228     time = 2.91 s
+[303/640] SPR_2000_m2000_k40_3             p+m          converged  f =  3.5338680507e-01  it = 11125   f_ev = 27108   g_ev = 24680   time = 271.35 s
+[304/640] SPR_2000_m3000_k100_4            p+m          max_time   f =  2.4361350881e-01  it = 17194   f_ev = 41010   g_ev = 37700   time = 600.01 s
+[305/640] SPR_2000_m2000_k100_3            ggmm         converged  f =  2.7117703620e-01  it = 94      f_ev = 129     g_ev = 95      time = 1.32 s
+[306/640] SPR_2000_m2000_k100_3            pgm          converged  f =  2.5978686037e-01  it = 197     f_ev = 269     g_ev = 198     time = 2.37 s
+[307/640] SPR_2000_m2000_k100_1            p+           converged  f =  2.7916416956e-01  it = 9466    f_ev = 26556   g_ev = 22745   time = 253.45 s
+[308/640] SPR_2000_m2000_k40_1             p+m          max_time   f =  4.0064472257e-01  it = 20927   f_ev = 55960   g_ev = 48908   time = 600.02 s
+[309/640] SPR_2000_m2000_k100_4            ggmm         converged  f =  1.3452320016e-07  it = 80      f_ev = 113     g_ev = 81      time = 1.14 s
+[310/640] SPR_2000_m2000_k100_4            pgm          converged  f =  2.5518010642e-01  it = 137     f_ev = 192     g_ev = 138     time = 1.87 s
+[311/640] SPR_2000_m2000_k100_2            p+           converged  f =  2.2055578497e-01  it = 7096    f_ev = 19304   g_ev = 16749   time = 186.72 s
+[312/640] SPR_2000_m2000_k40_2             p+m          converged  f =  3.8754373608e-01  it = 20855   f_ev = 55002   g_ev = 48357   time = 588.76 s
+[313/640] SPR_1000_m3000_k20_0             ggmm         converged  f =  3.7541286509e-10  it = 52      f_ev = 111     g_ev = 53      time = 0.70 s
+[314/640] SPR_1000_m3000_k20_0             pgm          converged  f =  5.1163952607e-01  it = 94      f_ev = 197     g_ev = 95      time = 1.21 s
+[315/640] SPR_1000_m3000_k20_0             p+           converged  f =  2.4747667182e-09  it = 769     f_ev = 1978    g_ev = 1759    time = 16.90 s
+[316/640] SPR_1000_m3000_k20_0             p+m          converged  f =  2.9985646982e-09  it = 1178    f_ev = 3194    g_ev = 2776    time = 26.95 s
+[317/640] SPR_1000_m3000_k20_1             ggmm         converged  f =  1.0289666388e-09  it = 30      f_ev = 102     g_ev = 31      time = 0.53 s
+[318/640] SPR_1000_m3000_k20_1             pgm          converged  f =  3.0907151508e-09  it = 37      f_ev = 125     g_ev = 38      time = 0.64 s
+[319/640] SPR_1000_m3000_k20_1             p+           converged  f =  3.5302317056e-09  it = 2656    f_ev = 6856    g_ev = 6085    time = 60.41 s
+[320/640] SPR_2000_m2000_k100_4            p+           converged  f =  2.6073449140e-01  it = 7069    f_ev = 20886   g_ev = 17513   time = 219.08 s
+[321/640] SPR_1000_m3000_k20_2             ggmm         converged  f =  4.7056577471e-11  it = 29      f_ev = 68      g_ev = 30      time = 0.41 s
+[322/640] SPR_1000_m3000_k20_2             pgm          converged  f =  5.1294143864e-10  it = 33      f_ev = 90      g_ev = 34      time = 0.50 s
+[323/640] SPR_2000_m2000_k40_4             p+m          max_time   f =  3.8717482529e-01  it = 21072   f_ev = 55464   g_ev = 48805   time = 600.03 s
+[324/640] SPR_2000_m2000_k100_0            p+m          converged  f =  2.2902232989e-01  it = 19590   f_ev = 48628   g_ev = 43905   time = 532.18 s
+[325/640] SPR_1000_m3000_k20_3             ggmm         converged  f =  4.0151052547e-09  it = 97      f_ev = 141     g_ev = 98      time = 1.07 s
+[326/640] SPR_1000_m3000_k20_3             pgm          converged  f =  4.5293656918e-01  it = 121     f_ev = 237     g_ev = 122     time = 1.49 s
+[327/640] SPR_2000_m2000_k100_3            p+           converged  f =  2.4846348273e-01  it = 10966   f_ev = 29694   g_ev = 25814   time = 344.52 s
+[328/640] SPR_1000_m3000_k20_2             p+           converged  f =  4.6665158571e-01  it = 3024    f_ev = 8812    g_ev = 7431    time = 71.95 s
+[329/640] SPR_1000_m3000_k20_4             ggmm         converged  f =  3.4417537976e-09  it = 32      f_ev = 122     g_ev = 33      time = 0.59 s
+[330/640] SPR_1000_m3000_k20_4             pgm          converged  f =  7.5563100435e-09  it = 41      f_ev = 171     g_ev = 42      time = 0.79 s
+[331/640] SPR_1000_m3000_k20_1             p+m          converged  f =  5.5655250048e-09  it = 7383    f_ev = 17822   g_ev = 16295   time = 154.65 s
+[332/640] SPR_2000_m2000_k100_1            p+m          max_time   f =  2.8747240379e-01  it = 22024   f_ev = 54584   g_ev = 49317   time = 600.01 s
+[333/640] SPR_1000_m3000_k50_0             ggmm         converged  f =  3.9165174123e-01  it = 103     f_ev = 107     g_ev = 104     time = 0.99 s
+[334/640] SPR_1000_m3000_k50_0             pgm          converged  f =  4.0349152442e-01  it = 128     f_ev = 300     g_ev = 129     time = 1.71 s
+[335/640] SPR_1000_m3000_k50_0             p+           converged  f =  6.8397628941e-08  it = 811     f_ev = 2062    g_ev = 1843    time = 17.42 s
+[336/640] SPR_1000_m3000_k20_4             p+           converged  f =  5.1064668624e-01  it = 3332    f_ev = 9508    g_ev = 8087    time = 77.75 s
+[337/640] SPR_1000_m3000_k50_1             ggmm         converged  f =  4.4789868029e-01  it = 132     f_ev = 225     g_ev = 133     time = 1.52 s
+[338/640] SPR_1000_m3000_k50_1             pgm          converged  f =  8.2103567290e-09  it = 83      f_ev = 219     g_ev = 84      time = 1.18 s
+[339/640] SPR_1000_m3000_k20_3             p+           converged  f =  4.5905837244e-01  it = 6000    f_ev = 19118   g_ev = 15560   time = 151.99 s
+[340/640] SPR_1000_m3000_k50_0             p+m          converged  f =  8.7747323092e-08  it = 1220    f_ev = 3168    g_ev = 2805    time = 26.43 s
+[341/640] SPR_1000_m3000_k50_2             ggmm         converged  f =  1.0023462012e-07  it = 58      f_ev = 184     g_ev = 59      time = 0.95 s
+[342/640] SPR_1000_m3000_k50_2             pgm          converged  f =  2.0721220225e-07  it = 60      f_ev = 232     g_ev = 61      time = 1.09 s
+[343/640] SPR_1000_m3000_k50_1             p+           converged  f =  8.2238747586e-09  it = 2154    f_ev = 5226    g_ev = 4768    time = 44.51 s
+[344/640] SPR_1000_m3000_k50_1             p+m          converged  f =  9.8537652100e-09  it = 1465    f_ev = 3892    g_ev = 3412    time = 32.36 s
+[345/640] SPR_1000_m3000_k50_3             ggmm         converged  f =  9.9964746260e-09  it = 42      f_ev = 150     g_ev = 43      time = 0.74 s
+[346/640] SPR_1000_m3000_k50_3             pgm          converged  f =  1.4567680231e-08  it = 55      f_ev = 185     g_ev = 56      time = 0.91 s
+[347/640] SPR_1000_m3000_k50_3             p+           converged  f =  2.4244350115e-08  it = 724     f_ev = 1958    g_ev = 1704    time = 16.19 s
+[348/640] SPR_1000_m3000_k50_2             p+           converged  f =  4.1113509402e-07  it = 2087    f_ev = 5260    g_ev = 4718    time = 44.43 s
+[349/640] SPR_1000_m3000_k50_4             ggmm         converged  f =  6.8470941392e-08  it = 76      f_ev = 182     g_ev = 77      time = 1.07 s
+[350/640] SPR_1000_m3000_k50_4             pgm          converged  f =  7.4646158568e-08  it = 92      f_ev = 417     g_ev = 93      time = 1.88 s
+[351/640] SPR_1000_m3000_k50_3             p+m          converged  f =  3.2690261978e-08  it = 1222    f_ev = 3358    g_ev = 2902    time = 27.44 s
+[352/640] SPR_1000_m3000_k50_4             p+           converged  f =  1.2622110202e-07  it = 1106    f_ev = 2768    g_ev = 2491    time = 23.60 s
+[353/640] SPR_1000_m2000_k20_0             ggmm         converged  f =  2.3110763779e-10  it = 47      f_ev = 124     g_ev = 48      time = 0.47 s
+[354/640] SPR_1000_m2000_k20_0             pgm          converged  f =  3.1815121921e-10  it = 40      f_ev = 97      g_ev = 41      time = 0.37 s
+[355/640] SPR_2000_m2000_k100_2            p+m          max_time   f =  2.1888681422e-01  it = 17504   f_ev = 43092   g_ev = 39051   time = 600.03 s
+[356/640] SPR_1000_m3000_k50_2             p+m          converged  f =  4.4146285234e-07  it = 2950    f_ev = 6882    g_ev = 6392    time = 58.85 s
+[357/640] SPR_1000_m2000_k20_1             ggmm         converged  f =  5.3043240170e-09  it = 45      f_ev = 119     g_ev = 46      time = 0.45 s
+[358/640] SPR_1000_m2000_k20_1             pgm          converged  f =  1.6264157331e-09  it = 51      f_ev = 214     g_ev = 52      time = 0.66 s
+[359/640] SPR_1000_m2000_k20_0             p+           converged  f =  2.7207981696e-09  it = 1155    f_ev = 2940    g_ev = 2626    time = 16.78 s
+[360/640] SPR_1000_m2000_k20_1             p+           converged  f =  7.4478325706e-09  it = 1431    f_ev = 3546    g_ev = 3205    time = 19.94 s
+[361/640] SPR_1000_m2000_k20_2             ggmm         converged  f =  1.1695278356e-09  it = 47      f_ev = 122     g_ev = 48      time = 0.46 s
+[362/640] SPR_1000_m2000_k20_2             pgm          converged  f =  5.1018138563e-01  it = 96      f_ev = 219     g_ev = 97      time = 0.85 s
+[363/640] SPR_1000_m3000_k20_4             p+m          converged  f =  4.9746240693e-01  it = 9695    f_ev = 24314   g_ev = 21853   time = 205.17 s
+[364/640] SPR_1000_m3000_k50_4             p+m          converged  f =  1.4926305244e-07  it = 2690    f_ev = 6412    g_ev = 5897    time = 54.79 s
+[365/640] SPR_1000_m2000_k20_3             ggmm         converged  f =  2.8109212114e-09  it = 32      f_ev = 108     g_ev = 33      time = 0.37 s
+[366/640] SPR_1000_m2000_k20_3             pgm          converged  f =  7.5335894716e-09  it = 42      f_ev = 153     g_ev = 43      time = 0.50 s
+[367/640] SPR_1000_m2000_k20_1             p+m          converged  f =  1.0536716323e-08  it = 2767    f_ev = 6528    g_ev = 6032    time = 38.12 s
+[368/640] SPR_1000_m2000_k20_3             p+           converged  f =  9.7190737781e-09  it = 736     f_ev = 1892    g_ev = 1683    time = 10.65 s
+[369/640] SPR_1000_m2000_k20_4             ggmm         converged  f =  4.3817659447e-01  it = 91      f_ev = 210     g_ev = 92      time = 0.84 s
+[370/640] SPR_1000_m2000_k20_4             pgm          converged  f =  4.1024748123e-09  it = 76      f_ev = 347     g_ev = 77      time = 1.04 s
+[371/640] SPR_1000_m2000_k20_0             p+m          converged  f =  2.6055481165e-09  it = 2086    f_ev = 5174    g_ev = 4674    time = 63.89 s
+[372/640] SPR_1000_m2000_k20_2             p+           converged  f =  5.1483971620e-01  it = 2386    f_ev = 7304    g_ev = 6039    time = 38.80 s
+[373/640] SPR_1000_m2000_k50_0             ggmm         converged  f =  3.3732602541e-01  it = 97      f_ev = 213     g_ev = 98      time = 0.88 s
+[374/640] SPR_1000_m2000_k50_0             pgm          converged  f =  7.2573344682e-08  it = 65      f_ev = 136     g_ev = 66      time = 0.57 s
+[375/640] SPR_1000_m2000_k20_3             p+m          converged  f =  1.2661186253e-08  it = 1916    f_ev = 4712    g_ev = 4273    time = 27.06 s
+[376/640] SPR_1000_m2000_k20_2             p+m          converged  f =  5.1483978717e-01  it = 3985    f_ev = 10666   g_ev = 9319    time = 58.89 s
+[377/640] SPR_1000_m2000_k50_1             ggmm         converged  f =  1.3191141198e-08  it = 48      f_ev = 68      g_ev = 49      time = 0.36 s
+[378/640] SPR_1000_m2000_k50_1             pgm          converged  f =  6.2700091179e-09  it = 89      f_ev = 251     g_ev = 90      time = 0.92 s
+[379/640] SPR_1000_m2000_k20_4             p+           converged  f =  4.2496006619e-01  it = 2724    f_ev = 8020    g_ev = 6735    time = 43.15 s
+[380/640] SPR_2000_m2000_k100_3            p+m          max_time   f =  2.6909549838e-01  it = 15031   f_ev = 35280   g_ev = 32672   time = 600.00 s
+[381/640] SPR_1000_m2000_k50_2             ggmm         converged  f =  2.1905219299e-09  it = 57      f_ev = 149     g_ev = 58      time = 1.27 s
+[382/640] SPR_1000_m2000_k50_2             pgm          converged  f =  3.4702653221e-01  it = 139     f_ev = 204     g_ev = 140     time = 2.25 s
+[383/640] SPR_1000_m2000_k50_0             p+           converged  f =  3.2163616748e-01  it = 3968    f_ev = 10586   g_ev = 9262    time = 58.36 s
+[384/640] SPR_2000_m2000_k100_4            p+m          max_time   f =  2.4890320966e-01  it = 14907   f_ev = 34898   g_ev = 32357   time = 600.02 s
+[385/640] SPR_1000_m2000_k50_3             ggmm         converged  f =  3.9252194124e-01  it = 97      f_ev = 250     g_ev = 98      time = 1.69 s
+[386/640] SPR_1000_m2000_k50_3             pgm          converged  f =  9.5115049487e-08  it = 78      f_ev = 252     g_ev = 79      time = 1.53 s
+[387/640] SPR_1000_m3000_k20_2             p+m          converged  f =  4.5362269962e-01  it = 17546   f_ev = 49178   g_ev = 42136   time = 405.68 s
+[388/640] SPR_1000_m2000_k50_1             p+           converged  f =  3.5391024500e-01  it = 4447    f_ev = 12290   g_ev = 10593   time = 68.40 s
+[389/640] SPR_1000_m2000_k50_4             ggmm         converged  f =  3.1345372248e-01  it = 144     f_ev = 149     g_ev = 145     time = 0.95 s
+[390/640] SPR_1000_m2000_k50_4             pgm          converged  f =  3.1938505787e-01  it = 198     f_ev = 264     g_ev = 199     time = 1.36 s
+[391/640] SPR_1000_m2000_k50_4             p+           converged  f =  1.1305678859e-07  it = 668     f_ev = 1790    g_ev = 1564    time = 10.05 s
+[392/640] SPR_1000_m2000_k50_4             p+m          converged  f =  1.0569786888e-07  it = 1170    f_ev = 3258    g_ev = 2800    time = 17.94 s
+[393/640] SPR_1000_m1500_k20_0             ggmm         converged  f =  3.7800594065e-10  it = 37      f_ev = 143     g_ev = 38      time = 0.35 s
+[394/640] SPR_1000_m1500_k20_0             pgm          converged  f =  2.5943205347e-10  it = 57      f_ev = 175     g_ev = 58      time = 0.44 s
+[395/640] SPR_1000_m1500_k20_0             p+           converged  f =  9.8659428176e-10  it = 1488    f_ev = 3624    g_ev = 3301    time = 15.33 s
+[396/640] SPR_1000_m2000_k50_3             p+           converged  f =  3.9520057189e-01  it = 2790    f_ev = 8212    g_ev = 6897    time = 83.69 s
+[397/640] SPR_1000_m2000_k50_0             p+m          converged  f =  3.3056229268e-01  it = 10788   f_ev = 26910   g_ev = 24244   time = 154.76 s
+[398/640] SPR_1000_m1500_k20_1             ggmm         converged  f =  3.8811149849e-01  it = 91      f_ev = 144     g_ev = 92      time = 1.02 s
+[399/640] SPR_1000_m1500_k20_1             pgm          converged  f =  1.2678648440e-09  it = 62      f_ev = 242     g_ev = 63      time = 0.60 s
+[400/640] SPR_1000_m1500_k20_0             p+m          converged  f =  1.3741644979e-09  it = 2555    f_ev = 6034    g_ev = 5573    time = 25.57 s
+[401/640] SPR_1000_m1500_k20_2             ggmm         converged  f =  4.4854593316e-01  it = 124     f_ev = 205     g_ev = 125     time = 0.74 s
+[402/640] SPR_1000_m1500_k20_2             pgm          converged  f =  7.8806916482e-10  it = 86      f_ev = 375     g_ev = 87      time = 0.87 s
+[403/640] SPR_1000_m2000_k20_4             p+m          converged  f =  4.2444185089e-01  it = 6396    f_ev = 16426   g_ev = 14610   time = 185.01 s
+[404/640] SPR_1000_m1500_k20_1             p+           converged  f =  1.9098257408e-09  it = 822     f_ev = 2136    g_ev = 1891    time = 17.95 s
+[405/640] SPR_1000_m1500_k20_1             p+m          converged  f =  2.4822694758e-09  it = 1579    f_ev = 4232    g_ev = 3696    time = 17.72 s
+[406/640] SPR_1000_m1500_k20_3             pgm          converged  f =  2.9836172669e-09  it = 54      f_ev = 178     g_ev = 55      time = 0.46 s
+[407/640] SPR_1000_m1500_k20_3             ggmm         converged  f =  1.8383244865e-09  it = 92      f_ev = 168     g_ev = 93      time = 1.01 s
+[408/640] SPR_1000_m2000_k50_3             p+m          converged  f =  3.9520141424e-01  it = 9150    f_ev = 23872   g_ev = 21087   time = 132.70 s
+[409/640] SPR_1000_m1500_k20_4             ggmm         converged  f =  4.4838285848e-09  it = 94      f_ev = 189     g_ev = 95      time = 0.65 s
+[410/640] SPR_1000_m1500_k20_4             pgm          converged  f =  9.3372466183e-09  it = 103     f_ev = 323     g_ev = 104     time = 0.88 s
+[411/640] SPR_1000_m1500_k20_2             p+           converged  f =  4.4501034239e-01  it = 4384    f_ev = 13676   g_ev = 11223   time = 54.90 s
+[412/640] SPR_1000_m1500_k20_3             p+           converged  f =  3.8666469065e-01  it = 4802    f_ev = 14208   g_ev = 11907   time = 58.35 s
+[413/640] SPR_1000_m1500_k50_0             ggmm         converged  f =  3.3972915606e-01  it = 152     f_ev = 285     g_ev = 153     time = 0.99 s
+[414/640] SPR_1000_m2000_k50_2             p+           converged  f =  3.4597451175e-01  it = 5824    f_ev = 18494   g_ev = 15072   time = 195.20 s
+[415/640] SPR_1000_m1500_k50_0             pgm          converged  f =  3.3849394547e-01  it = 226     f_ev = 399     g_ev = 227     time = 1.36 s
+[416/640] SPR_1000_m3000_k20_3             p+m          converged  f =  4.5918958357e-01  it = 11940   f_ev = 31728   g_ev = 27805   time = 542.97 s
+[417/640] SPR_1000_m1500_k50_1             ggmm         converged  f =  5.9005213886e-09  it = 45      f_ev = 121     g_ev = 46      time = 0.65 s
+[418/640] SPR_1000_m1500_k50_1             pgm          converged  f =  3.8379979099e-01  it = 155     f_ev = 339     g_ev = 156     time = 1.91 s
+[419/640] SPR_1000_m1500_k20_4             p+           converged  f =  1.3034665932e-08  it = 3343    f_ev = 9356    g_ev = 8022    time = 38.70 s
+[420/640] SPR_1000_m2000_k50_2             p+m          converged  f =  3.4597470539e-01  it = 14034   f_ev = 37772   g_ev = 32921   time = 207.22 s
+[421/640] SPR_1000_m1500_k50_2             ggmm         converged  f =  2.9732773326e-01  it = 57      f_ev = 60      g_ev = 58      time = 0.28 s
+[422/640] SPR_1000_m1500_k50_2             pgm          converged  f =  2.9126302987e-01  it = 138     f_ev = 186     g_ev = 139     time = 0.71 s
+[423/640] SPR_1000_m1500_k50_0             p+           converged  f =  7.3865725015e-08  it = 1503    f_ev = 3628    g_ev = 3318    time = 30.45 s
+[424/640] SPR_1000_m1500_k50_1             p+           converged  f =  5.1014419954e-08  it = 1720    f_ev = 4388    g_ev = 3915    time = 35.12 s
+[425/640] SPR_1000_m1500_k50_3             ggmm         converged  f =  3.2453790082e-01  it = 143     f_ev = 336     g_ev = 144     time = 1.91 s
+[426/640] SPR_1000_m1500_k50_3             pgm          converged  f =  3.1997557298e-01  it = 74      f_ev = 129     g_ev = 75      time = 0.83 s
+[427/640] SPR_1000_m1500_k20_4             p+m          converged  f =  1.4221878551e-08  it = 5754    f_ev = 13734   g_ev = 12622   time = 59.49 s
+[428/640] SPR_1000_m2000_k50_1             p+m          converged  f =  3.6065869776e-01  it = 16681   f_ev = 48032   g_ev = 40698   time = 258.96 s
+[429/640] SPR_1000_m1500_k50_4             ggmm         converged  f =  3.4039338253e-08  it = 57      f_ev = 186     g_ev = 58      time = 0.50 s
+[430/640] SPR_1000_m1500_k50_4             pgm          converged  f =  5.0282935204e-08  it = 99      f_ev = 166     g_ev = 100     time = 0.58 s
+[431/640] SPR_1000_m1500_k50_2             p+           converged  f =  3.0861762031e-01  it = 2548    f_ev = 7030    g_ev = 6064    time = 29.69 s
+[432/640] SPR_1000_m1500_k50_3             p+           converged  f =  8.2925485004e-08  it = 759     f_ev = 2086    g_ev = 1803    time = 16.45 s
+[433/640] SPR_1000_m1000_k20_0             ggmm         converged  f =  3.6897952536e-01  it = 85      f_ev = 159     g_ev = 86      time = 0.60 s
+[434/640] SPR_1000_m1000_k20_0             pgm          converged  f =  3.7896662939e-01  it = 77      f_ev = 169     g_ev = 78      time = 0.56 s
+[435/640] SPR_1000_m1500_k50_3             p+m          converged  f =  1.0038424553e-07  it = 1404    f_ev = 3984    g_ev = 3397    time = 16.51 s
+[436/640] SPR_1000_m1500_k50_1             p+m          converged  f =  3.7976233035e-08  it = 4146    f_ev = 9986    g_ev = 9140    time = 43.40 s
+[437/640] SPR_1000_m1000_k20_1             ggmm         converged  f =  3.0175108096e-01  it = 97      f_ev = 155     g_ev = 98      time = 0.41 s
+[438/640] SPR_1000_m1000_k20_1             pgm          converged  f =  1.8751706725e-09  it = 65      f_ev = 150     g_ev = 66      time = 0.31 s
+[439/640] SPR_1000_m1000_k20_0             p+           converged  f =  1.1018488266e-09  it = 930     f_ev = 2318    g_ev = 2090    time = 9.75 s
+[440/640] SPR_1000_m1000_k20_0             p+m          converged  f =  1.0148665584e-09  it = 1874    f_ev = 4822    g_ev = 4286    time = 12.22 s
+[441/640] SPR_1000_m1000_k20_2             ggmm         converged  f =  3.4205218192e-01  it = 154     f_ev = 200     g_ev = 155     time = 0.59 s
+[442/640] SPR_1000_m1000_k20_2             pgm          converged  f =  1.3053656718e-09  it = 65      f_ev = 193     g_ev = 66      time = 0.36 s
+[443/640] SPR_1000_m1500_k50_4             p+           converged  f =  2.8914254596e-01  it = 2378    f_ev = 6486    g_ev = 5622    time = 26.86 s
+[444/640] SPR_1000_m1500_k50_0             p+m          converged  f =  3.1722378151e-01  it = 8506    f_ev = 22120   g_ev = 19567   time = 94.81 s
+[445/640] SPR_1000_m1000_k20_3             ggmm         converged  f =  4.8221345873e-10  it = 54      f_ev = 215     g_ev = 55      time = 0.38 s
+[446/640] SPR_1000_m1000_k20_3             pgm          converged  f =  6.8539130811e-10  it = 124     f_ev = 219     g_ev = 125     time = 0.53 s
+[447/640] SPR_1000_m1000_k20_3             p+           converged  f =  8.2080791701e-10  it = 1147    f_ev = 2824    g_ev = 2560    time = 8.40 s
+[448/640] SPR_1000_m1000_k20_2             p+           converged  f =  1.2444619111e-09  it = 4396    f_ev = 13656   g_ev = 11225   time = 36.83 s
+[449/640] SPR_1000_m1000_k20_4             ggmm         converged  f =  1.5952629027e-09  it = 73      f_ev = 338     g_ev = 74      time = 0.57 s
+[450/640] SPR_1000_m1000_k20_4             pgm          converged  f =  2.8185848715e-09  it = 51      f_ev = 88      g_ev = 52      time = 0.20 s
+[451/640] SPR_1000_m1000_k20_1             p+           converged  f =  3.0129861482e-01  it = 6301    f_ev = 21040   g_ev = 16822   time = 55.66 s
+[452/640] SPR_1000_m1000_k20_3             p+m          converged  f =  9.8258261450e-10  it = 2091    f_ev = 5040    g_ev = 4612    time = 14.86 s
+[453/640] SPR_1000_m1000_k50_0             ggmm         converged  f =  1.0776700436e-07  it = 63      f_ev = 157     g_ev = 64      time = 0.33 s
+[454/640] SPR_1000_m1000_k50_0             pgm          converged  f =  2.0865823148e-01  it = 156     f_ev = 226     g_ev = 157     time = 0.60 s
+[455/640] SPR_1000_m1000_k20_4             p+           converged  f =  3.8591809228e-01  it = 2104    f_ev = 6086    g_ev = 5148    time = 16.91 s
+[456/640] SPR_1000_m1500_k50_4             p+m          converged  f =  2.9026861512e-01  it = 6957    f_ev = 18032   g_ev = 15974   time = 75.67 s
+[457/640] SPR_1000_m1000_k50_1             ggmm         converged  f =  2.1712112039e-01  it = 89      f_ev = 92      g_ev = 90      time = 0.32 s
+[458/640] SPR_1000_m1000_k50_1             pgm          converged  f =  2.0529947275e-01  it = 146     f_ev = 188     g_ev = 147     time = 0.51 s
+[459/640] SPR_1000_m1000_k50_0             p+           converged  f =  2.0338872276e-01  it = 3012    f_ev = 7782    g_ev = 6904    time = 22.88 s
+[460/640] SPR_1000_m1000_k50_1             p+           converged  f =  1.7244719041e-01  it = 3878    f_ev = 10176   g_ev = 8967    time = 29.06 s
+[461/640] SPR_1000_m1000_k50_2             ggmm         converged  f =  1.8229659247e-01  it = 59      f_ev = 62      g_ev = 60      time = 0.21 s
+[462/640] SPR_1000_m1000_k50_2             pgm          converged  f =  1.8957903363e-01  it = 212     f_ev = 289     g_ev = 213     time = 0.79 s
+[463/640] SPR_1000_m1000_k20_2             p+m          converged  f =  1.4416767501e-09  it = 13080   f_ev = 35940   g_ev = 31051   time = 90.53 s
+[464/640] SPR_1000_m1000_k20_4             p+m          converged  f =  3.7477054377e-01  it = 7221    f_ev = 18824   g_ev = 16634   time = 53.54 s
+[465/640] SPR_1000_m1000_k50_3             ggmm         converged  f =  2.6939207721e-01  it = 108     f_ev = 146     g_ev = 109     time = 0.42 s
+[466/640] SPR_1000_m1000_k50_3             pgm          converged  f =  2.6600514337e-01  it = 154     f_ev = 225     g_ev = 155     time = 0.58 s
+[467/640] SPR_1000_m1500_k20_2             p+m          converged  f =  4.4501033799e-01  it = 11154   f_ev = 30504   g_ev = 26407   time = 237.19 s
+[468/640] SPR_1000_m1000_k50_0             p+m          converged  f =  2.0070640744e-01  it = 7912    f_ev = 19454   g_ev = 17640   time = 56.03 s
+[469/640] SPR_1000_m1000_k50_4             ggmm         converged  f =  2.1463407257e-01  it = 120     f_ev = 124     g_ev = 121     time = 0.43 s
+[470/640] SPR_1000_m1000_k50_4             pgm          converged  f =  2.3939122760e-01  it = 124     f_ev = 296     g_ev = 125     time = 0.60 s
+[471/640] SPR_1000_m1000_k50_1             p+m          converged  f =  2.1655209752e-01  it = 5973    f_ev = 15620   g_ev = 13784   time = 44.84 s
+[472/640] SPR_1000_m1000_k50_2             p+           converged  f =  1.9001653266e-01  it = 4493    f_ev = 13410   g_ev = 11199   time = 36.68 s
+[473/640] SPR_500_m1500_k10_0              ggmm         converged  f =  1.8637595169e-10  it = 26      f_ev = 64      g_ev = 27      time = 0.10 s
+[474/640] SPR_500_m1500_k10_0              pgm          converged  f =  2.3663579371e-10  it = 38      f_ev = 97      g_ev = 39      time = 0.12 s
+[475/640] SPR_500_m1500_k10_0              p+           converged  f =  3.5854617915e-10  it = 915     f_ev = 2430    g_ev = 2131    time = 3.57 s
+[476/640] SPR_500_m1500_k10_0              p+m          converged  f =  3.8387651105e-10  it = 1243    f_ev = 3092    g_ev = 2790    time = 4.41 s
+[477/640] SPR_500_m1500_k10_1              ggmm         converged  f =  4.4390582555e-01  it = 45      f_ev = 85      g_ev = 46      time = 0.15 s
+[478/640] SPR_500_m1500_k10_1              pgm          converged  f =  1.7409018702e-09  it = 47      f_ev = 165     g_ev = 48      time = 0.20 s
+[479/640] SPR_1000_m1000_k50_4             p+           converged  f =  2.2949346479e-01  it = 2705    f_ev = 7400    g_ev = 6406    time = 20.77 s
+[480/640] SPR_1000_m1000_k50_3             p+           converged  f =  2.8233365609e-01  it = 4353    f_ev = 13016   g_ev = 10862   time = 35.73 s
+[481/640] SPR_500_m1500_k10_2              ggmm         converged  f =  3.0528342971e-10  it = 44      f_ev = 134     g_ev = 45      time = 0.19 s
+[482/640] SPR_500_m1500_k10_2              pgm          converged  f =  4.4827268825e-01  it = 74      f_ev = 155     g_ev = 75      time = 0.26 s
+[483/640] SPR_500_m1500_k10_1              p+           converged  f =  4.4390590945e-01  it = 1054    f_ev = 2986    g_ev = 2548    time = 5.51 s
+[484/640] SPR_500_m1500_k10_1              p+m          converged  f =  4.4390605460e-01  it = 1887    f_ev = 5260    g_ev = 4518    time = 7.83 s
+[485/640] SPR_500_m1500_k10_3              ggmm         converged  f =  9.8728482841e-11  it = 27      f_ev = 85      g_ev = 28      time = 0.12 s
+[486/640] SPR_500_m1500_k10_3              pgm          converged  f =  5.3612780993e-11  it = 33      f_ev = 89      g_ev = 34      time = 0.12 s
+[487/640] SPR_500_m1500_k10_3              p+           converged  f =  5.3230071778e-10  it = 758     f_ev = 1954    g_ev = 1736    time = 3.66 s
+[488/640] SPR_500_m1500_k10_2              p+           converged  f =  4.4510404310e-01  it = 1850    f_ev = 5462    g_ev = 4582    time = 10.93 s
+[489/640] SPR_500_m1500_k10_4              ggmm         converged  f =  2.1296293904e-10  it = 31      f_ev = 105     g_ev = 32      time = 0.15 s
+[490/640] SPR_500_m1500_k10_4              pgm          converged  f =  7.9912118797e-10  it = 54      f_ev = 161     g_ev = 55      time = 0.23 s
+[491/640] SPR_500_m1500_k10_2              p+m          converged  f =  4.4510406309e-01  it = 2306    f_ev = 5960    g_ev = 5287    time = 11.04 s
+[492/640] SPR_500_m1500_k10_4              p+           converged  f =  9.7733495592e-10  it = 534     f_ev = 1412    g_ev = 1241    time = 2.86 s
+[493/640] SPR_500_m1500_k25_0              ggmm         converged  f =  8.3378367997e-09  it = 82      f_ev = 220     g_ev = 83      time = 0.32 s
+[494/640] SPR_500_m1500_k25_0              pgm          converged  f =  2.3221218296e-08  it = 46      f_ev = 53      g_ev = 47      time = 0.12 s
+[495/640] SPR_500_m1500_k10_3              p+m          converged  f =  2.5423145103e-10  it = 1218    f_ev = 2962    g_ev = 2700    time = 4.61 s
+[496/640] SPR_500_m1500_k10_4              p+m          converged  f =  1.0508102652e-09  it = 902     f_ev = 2372    g_ev = 2089    time = 4.22 s
+[497/640] SPR_500_m1500_k25_1              ggmm         converged  f =  6.5995298758e-08  it = 52      f_ev = 99      g_ev = 53      time = 0.18 s
+[498/640] SPR_500_m1500_k25_1              pgm          converged  f =  3.6820324488e-01  it = 164     f_ev = 229     g_ev = 165     time = 0.43 s
+[499/640] SPR_1000_m1000_k50_2             p+m          converged  f =  1.8524429293e-01  it = 8544    f_ev = 22174   g_ev = 19632   time = 57.18 s
+[500/640] SPR_1000_m1000_k50_4             p+m          converged  f =  2.3244398149e-01  it = 5764    f_ev = 14650   g_ev = 13090   time = 40.16 s
+[501/640] SPR_500_m1500_k25_2              ggmm         converged  f =  5.9920282291e-10  it = 29      f_ev = 85      g_ev = 30      time = 0.12 s
+[502/640] SPR_500_m1500_k25_2              pgm          converged  f =  3.5018860044e-09  it = 51      f_ev = 211     g_ev = 52      time = 0.25 s
+[503/640] SPR_500_m1500_k25_1              p+           converged  f =  5.4149637234e-08  it = 462     f_ev = 1216    g_ev = 1071    time = 2.45 s
+[504/640] SPR_500_m1500_k25_1              p+m          converged  f =  3.4101215535e-08  it = 642     f_ev = 1790    g_ev = 1538    time = 2.73 s
+[505/640] SPR_500_m1500_k25_2              p+           converged  f =  3.7298760570e-09  it = 355     f_ev = 970     g_ev = 841     time = 1.91 s
+[506/640] SPR_500_m1500_k25_3              ggmm         converged  f =  4.4764437363e-01  it = 62      f_ev = 114     g_ev = 63      time = 0.19 s
+[507/640] SPR_500_m1500_k25_3              pgm          converged  f =  3.0406964860e-08  it = 64      f_ev = 288     g_ev = 65      time = 0.34 s
+[508/640] SPR_1000_m1000_k20_1             p+m          converged  f =  3.0353797379e-01  it = 12683   f_ev = 36582   g_ev = 30975   time = 162.68 s
+[509/640] SPR_500_m1500_k25_4              ggmm         converged  f =  2.1193301527e-09  it = 44      f_ev = 140     g_ev = 45      time = 0.24 s
+[510/640] SPR_500_m1500_k25_3              p+           converged  f =  2.9501150048e-08  it = 431     f_ev = 1132    g_ev = 998     time = 2.14 s
+[511/640] SPR_500_m1500_k25_4              pgm          converged  f =  6.5749778413e-10  it = 57      f_ev = 237     g_ev = 58      time = 0.22 s
+[512/640] SPR_500_m1500_k25_0              p+           converged  f =  3.5096075324e-01  it = 1903    f_ev = 5194    g_ev = 4501    time = 10.21 s
+[513/640] SPR_500_m1000_k10_0              ggmm         converged  f =  8.6760402750e-11  it = 30      f_ev = 69      g_ev = 31      time = 0.06 s
+[514/640] SPR_500_m1000_k10_0              pgm          converged  f =  3.0361623251e-10  it = 35      f_ev = 109     g_ev = 36      time = 0.06 s
+[515/640] SPR_500_m1500_k25_2              p+m          converged  f =  4.1769403819e-09  it = 730     f_ev = 2176    g_ev = 1819    time = 3.81 s
+[516/640] SPR_500_m1500_k25_3              p+m          converged  f =  4.1199626426e-08  it = 840     f_ev = 2192    g_ev = 1937    time = 4.17 s
+[517/640] SPR_500_m1000_k10_1              ggmm         converged  f =  3.8995196410e-10  it = 33      f_ev = 112     g_ev = 34      time = 0.08 s
+[518/640] SPR_500_m1000_k10_1              pgm          converged  f =  1.5787991131e-09  it = 49      f_ev = 144     g_ev = 50      time = 0.09 s
+[519/640] SPR_500_m1000_k10_0              p+           converged  f =  4.3987852851e-10  it = 612     f_ev = 1616    g_ev = 1421    time = 1.42 s
+[520/640] SPR_500_m1000_k10_0              p+m          converged  f =  5.3162001962e-10  it = 923     f_ev = 2410    g_ev = 2129    time = 2.00 s
+[521/640] SPR_500_m1000_k10_2              ggmm         converged  f =  4.3672418873e-11  it = 30      f_ev = 106     g_ev = 31      time = 0.08 s
+[522/640] SPR_500_m1000_k10_2              pgm          converged  f =  9.1316558916e-11  it = 39      f_ev = 132     g_ev = 40      time = 0.09 s
+[523/640] SPR_500_m1000_k10_1              p+           converged  f =  1.3866376553e-09  it = 898     f_ev = 2254    g_ev = 2026    time = 2.07 s
+[524/640] SPR_500_m1000_k10_2              p+           converged  f =  3.7219850171e-10  it = 754     f_ev = 1948    g_ev = 1729    time = 2.00 s
+[525/640] SPR_500_m1000_k10_3              ggmm         converged  f =  1.2515040654e-11  it = 33      f_ev = 72      g_ev = 34      time = 0.07 s
+[526/640] SPR_500_m1000_k10_3              pgm          converged  f =  4.2442356380e-11  it = 35      f_ev = 93      g_ev = 36      time = 0.07 s
+[527/640] SPR_500_m1000_k10_1              p+m          converged  f =  1.4133614986e-09  it = 1484    f_ev = 3578    g_ev = 3274    time = 3.26 s
+[528/640] SPR_500_m1000_k10_3              p+           converged  f =  3.0287429582e-11  it = 562     f_ev = 1424    g_ev = 1275    time = 1.52 s
+[529/640] SPR_500_m1000_k10_2              p+m          converged  f =  3.2941783218e-10  it = 1274    f_ev = 3124    g_ev = 2837    time = 2.60 s
+[530/640] SPR_500_m1000_k10_4              ggmm         converged  f =  1.9831345467e-08  it = 54      f_ev = 160     g_ev = 55      time = 0.13 s
+[531/640] SPR_500_m1000_k10_4              pgm          converged  f =  1.4026855577e-08  it = 95      f_ev = 441     g_ev = 96      time = 0.25 s
+[532/640] SPR_500_m1500_k25_4              p+           converged  f =  4.3286622868e-09  it = 1551    f_ev = 4256    g_ev = 3680    time = 7.58 s
+[533/640] SPR_500_m1000_k25_0              ggmm         converged  f =  4.3483252989e-09  it = 36      f_ev = 56      g_ev = 37      time = 0.07 s
+[534/640] SPR_500_m1000_k10_3              p+m          converged  f =  3.6849943350e-11  it = 871     f_ev = 2214    g_ev = 1979    time = 1.98 s
+[535/640] SPR_500_m1000_k25_0              pgm          converged  f =  1.8606601282e-08  it = 73      f_ev = 198     g_ev = 74      time = 0.15 s
+[536/640] SPR_500_m1000_k10_4              p+           converged  f =  2.3742308687e-08  it = 877     f_ev = 2236    g_ev = 1996    time = 2.42 s
+[537/640] SPR_500_m1000_k25_1              ggmm         converged  f =  2.4067863255e-09  it = 56      f_ev = 62      g_ev = 57      time = 0.09 s
+[538/640] SPR_500_m1000_k25_0              p+           converged  f =  8.6772377966e-09  it = 756     f_ev = 1876    g_ev = 1695    time = 2.07 s
+[539/640] SPR_500_m1000_k25_1              pgm          converged  f =  2.3635283538e-09  it = 76      f_ev = 225     g_ev = 77      time = 0.19 s
+[540/640] SPR_500_m1000_k25_0              p+m          converged  f =  8.2894616000e-09  it = 1249    f_ev = 3116    g_ev = 2808    time = 2.81 s
+[541/640] SPR_500_m1000_k25_2              ggmm         converged  f =  4.6289368207e-10  it = 89      f_ev = 150     g_ev = 90      time = 0.17 s
+[542/640] SPR_500_m1000_k25_2              pgm          converged  f =  1.0855544437e-09  it = 51      f_ev = 163     g_ev = 52      time = 0.12 s
+[543/640] SPR_500_m1000_k10_4              p+m          converged  f =  2.5612277109e-08  it = 1774    f_ev = 4234    g_ev = 3892    time = 3.79 s
+[544/640] SPR_500_m1000_k25_1              p+           converged  f =  6.7105257544e-09  it = 664     f_ev = 1786    g_ev = 1558    time = 1.90 s
+[545/640] SPR_500_m1000_k25_3              ggmm         converged  f =  3.0311019299e-09  it = 35      f_ev = 108     g_ev = 36      time = 0.09 s
+[546/640] SPR_500_m1000_k25_3              pgm          converged  f =  3.8876147054e-01  it = 136     f_ev = 352     g_ev = 137     time = 0.29 s
+[547/640] SPR_500_m1000_k25_1              p+m          converged  f =  4.9821658529e-09  it = 1085    f_ev = 2970    g_ev = 2571    time = 2.86 s
+[548/640] SPR_500_m1000_k25_3              p+           converged  f =  4.1854890389e-09  it = 798     f_ev = 1962    g_ev = 1780    time = 2.23 s
+[549/640] SPR_500_m1000_k25_4              ggmm         converged  f =  3.3520937609e-01  it = 80      f_ev = 221     g_ev = 81      time = 0.20 s
+[550/640] SPR_500_m1000_k25_4              pgm          converged  f =  6.1252611818e-09  it = 64      f_ev = 219     g_ev = 65      time = 0.17 s
+[551/640] SPR_500_m1500_k25_0              p+m          converged  f =  3.4343152283e-01  it = 5286    f_ev = 13612   g_ev = 12093   time = 24.92 s
+[552/640] SPR_500_m1000_k25_3              p+m          converged  f =  5.8481582057e-09  it = 1935    f_ev = 4612    g_ev = 4242    time = 4.94 s
+[553/640] SPR_500_m750_k10_0               ggmm         converged  f =  4.2699382160e-01  it = 78      f_ev = 118     g_ev = 79      time = 0.11 s
+[554/640] SPR_500_m750_k10_0               pgm          converged  f =  4.2699383766e-01  it = 96      f_ev = 180     g_ev = 97      time = 0.10 s
+[555/640] SPR_500_m1000_k25_2              p+           converged  f =  3.7384453044e-01  it = 2561    f_ev = 7494    g_ev = 6309    time = 7.41 s
+[556/640] SPR_500_m1500_k25_4              p+m          converged  f =  8.4289165987e-09  it = 4912    f_ev = 12776   g_ev = 11301   time = 18.41 s
+[557/640] SPR_500_m750_k10_1               ggmm         converged  f =  4.9396427109e-11  it = 30      f_ev = 86      g_ev = 31      time = 0.04 s
+[558/640] SPR_500_m750_k10_1               pgm          converged  f =  6.1136436818e-11  it = 45      f_ev = 101     g_ev = 46      time = 0.04 s
+[559/640] SPR_500_m750_k10_0               p+           converged  f =  4.1515553180e-10  it = 863     f_ev = 2154    g_ev = 1941    time = 1.46 s
+[560/640] SPR_500_m750_k10_0               p+m          converged  f =  5.4990213527e-10  it = 1189    f_ev = 2868    g_ev = 2624    time = 1.76 s
+[561/640] SPR_500_m750_k10_1               p+           converged  f =  4.5119757065e-01  it = 1023    f_ev = 2838    g_ev = 2443    time = 1.66 s
+[562/640] SPR_500_m750_k10_2               pgm          converged  f =  4.7798963995e-10  it = 33      f_ev = 51      g_ev = 34      time = 0.03 s
+[563/640] SPR_500_m750_k10_2               ggmm         converged  f =  1.4169947272e-10  it = 46      f_ev = 151     g_ev = 47      time = 0.09 s
+[564/640] SPR_500_m750_k10_2               p+           converged  f =  4.2091928441e-10  it = 618     f_ev = 1568    g_ev = 1403    time = 0.94 s
+[565/640] SPR_500_m750_k10_3               ggmm         converged  f =  3.8287167908e-01  it = 51      f_ev = 106     g_ev = 52      time = 0.06 s
+[566/640] SPR_500_m750_k10_3               pgm          converged  f =  2.1189101911e-10  it = 39      f_ev = 130     g_ev = 40      time = 0.05 s
+[567/640] SPR_500_m750_k10_1               p+m          converged  f =  4.5119756772e-01  it = 1651    f_ev = 4332    g_ev = 3818    time = 2.62 s
+[568/640] SPR_500_m1000_k25_4              p+           converged  f =  3.6325250214e-01  it = 2253    f_ev = 6986    g_ev = 5747    time = 7.35 s
+[569/640] SPR_500_m750_k10_4               ggmm         converged  f =  2.9770938798e-10  it = 35      f_ev = 75      g_ev = 36      time = 0.06 s
+[570/640] SPR_500_m750_k10_4               pgm          converged  f =  1.1196848823e-10  it = 53      f_ev = 95      g_ev = 54      time = 0.06 s
+[571/640] SPR_1000_m1000_k50_3             p+m          converged  f =  2.8123693789e-01  it = 7507    f_ev = 23094   g_ev = 19055   time = 81.31 s
+[572/640] SPR_500_m750_k10_4               p+           converged  f =  2.4208614364e-10  it = 557     f_ev = 1418    g_ev = 1267    time = 1.00 s
+[573/640] SPR_500_m750_k10_3               p+           converged  f =  4.0623395165e-01  it = 1178    f_ev = 3452    g_ev = 2905    time = 1.92 s
+[574/640] SPR_500_m750_k25_0               ggmm         converged  f =  1.0944632504e-09  it = 50      f_ev = 146     g_ev = 51      time = 0.09 s
+[575/640] SPR_500_m750_k25_0               pgm          converged  f =  6.5191899034e-09  it = 120     f_ev = 207     g_ev = 121     time = 0.10 s
+[576/640] SPR_500_m750_k10_4               p+m          converged  f =  2.5350058587e-10  it = 799     f_ev = 2086    g_ev = 1843    time = 1.10 s
+[577/640] SPR_500_m1000_k25_2              p+m          converged  f =  3.7384452878e-01  it = 4965    f_ev = 13072   g_ev = 11502   time = 12.31 s
+[578/640] SPR_500_m750_k25_1               ggmm         converged  f =  7.3327718126e-09  it = 58      f_ev = 113     g_ev = 59      time = 0.06 s
+[579/640] SPR_500_m750_k25_1               pgm          converged  f =  2.8967829835e-01  it = 165     f_ev = 435     g_ev = 166     time = 0.22 s
+[580/640] SPR_500_m750_k10_2               p+m          converged  f =  5.8832818152e-10  it = 2356    f_ev = 5610    g_ev = 5162    time = 3.50 s
+[581/640] SPR_500_m750_k25_2               ggmm         converged  f =  5.9948068139e-09  it = 46      f_ev = 139     g_ev = 47      time = 0.08 s
+[582/640] SPR_500_m750_k25_2               pgm          converged  f =  2.9496353080e-01  it = 60      f_ev = 98      g_ev = 61      time = 0.06 s
+[583/640] SPR_500_m750_k10_3               p+m          converged  f =  4.0623394956e-01  it = 1629    f_ev = 4216    g_ev = 3738    time = 2.68 s
+[584/640] SPR_500_m750_k25_2               p+           converged  f =  2.3620459203e-08  it = 682     f_ev = 1828    g_ev = 1597    time = 1.24 s
+[585/640] SPR_500_m750_k25_3               ggmm         converged  f =  3.1097706629e-01  it = 61      f_ev = 80      g_ev = 62      time = 0.08 s
+[586/640] SPR_500_m1000_k25_4              p+m          converged  f =  3.6233864279e-01  it = 3420    f_ev = 9016    g_ev = 7929    time = 9.72 s
+[587/640] SPR_500_m750_k25_3               pgm          converged  f =  1.2166314146e-07  it = 68      f_ev = 151     g_ev = 69      time = 0.09 s
+[588/640] SPR_500_m750_k25_1               p+           converged  f =  3.3543109405e-08  it = 1324    f_ev = 3290    g_ev = 2970    time = 1.83 s
+[589/640] SPR_500_m750_k25_4               ggmm         converged  f =  3.0039752498e-10  it = 48      f_ev = 64      g_ev = 49      time = 0.05 s
+[590/640] SPR_500_m750_k25_4               pgm          converged  f =  2.9608604566e-01  it = 112     f_ev = 171     g_ev = 113     time = 0.08 s
+[591/640] SPR_500_m750_k25_2               p+m          converged  f =  2.2567798729e-08  it = 1108    f_ev = 3032    g_ev = 2625    time = 2.00 s
+[592/640] SPR_500_m750_k25_3               p+           converged  f =  1.2588456783e-07  it = 798     f_ev = 2004    g_ev = 1801    time = 1.57 s
+[593/640] SPR_500_m500_k10_0               ggmm         converged  f =  3.2221583135e-01  it = 70      f_ev = 161     g_ev = 71      time = 0.07 s
+[594/640] SPR_500_m500_k10_0               pgm          converged  f =  9.9622060376e-11  it = 55      f_ev = 109     g_ev = 56      time = 0.04 s
+[595/640] SPR_500_m750_k25_0               p+           converged  f =  2.8976838133e-01  it = 1991    f_ev = 5902    g_ev = 4943    time = 4.17 s
+[596/640] SPR_500_m750_k25_3               p+m          converged  f =  1.1011176564e-07  it = 1297    f_ev = 3354    g_ev = 2975    time = 2.25 s
+[597/640] SPR_500_m500_k10_1               ggmm         converged  f =  4.7195334765e-09  it = 49      f_ev = 154     g_ev = 50      time = 0.06 s
+[598/640] SPR_500_m500_k10_1               pgm          converged  f =  1.6634993448e-09  it = 82      f_ev = 272     g_ev = 83      time = 0.08 s
+[599/640] SPR_500_m750_k25_4               p+           converged  f =  3.0946893069e-01  it = 2033    f_ev = 5792    g_ev = 4930    time = 3.07 s
+[600/640] SPR_500_m750_k25_0               p+m          converged  f =  2.8976835048e-01  it = 4136    f_ev = 11148   g_ev = 9711    time = 5.85 s
+[601/640] SPR_500_m500_k10_2               ggmm         converged  f =  1.5859861300e-09  it = 51      f_ev = 174     g_ev = 52      time = 0.05 s
+[602/640] SPR_500_m500_k10_2               pgm          converged  f =  5.5867432171e-09  it = 55      f_ev = 78      g_ev = 56      time = 0.03 s
+[603/640] SPR_500_m750_k25_1               p+m          converged  f =  2.9741526390e-08  it = 3613    f_ev = 8900    g_ev = 8064    time = 5.71 s
+[604/640] SPR_500_m750_k25_4               p+m          converged  f =  2.6649558608e-09  it = 1620    f_ev = 3978    g_ev = 3610    time = 2.68 s
+[605/640] SPR_500_m500_k10_3               ggmm         converged  f =  3.3454469331e-01  it = 64      f_ev = 137     g_ev = 65      time = 0.06 s
+[606/640] SPR_500_m500_k10_3               pgm          converged  f =  3.5762484006e-01  it = 76      f_ev = 151     g_ev = 77      time = 0.05 s
+[607/640] SPR_500_m500_k10_1               p+           converged  f =  3.0395010647e-01  it = 1695    f_ev = 4658    g_ev = 4025    time = 1.95 s
+[608/640] SPR_500_m500_k10_0               p+           converged  f =  1.7890695760e-10  it = 2808    f_ev = 8444    g_ev = 7031    time = 3.42 s
+[609/640] SPR_500_m500_k10_4               ggmm         converged  f =  1.3296908284e-09  it = 38      f_ev = 113     g_ev = 39      time = 0.04 s
+[610/640] SPR_500_m500_k10_4               pgm          converged  f =  3.7532591049e-01  it = 60      f_ev = 116     g_ev = 61      time = 0.04 s
+[611/640] SPR_500_m500_k10_2               p+           converged  f =  2.9675623462e-01  it = 1750    f_ev = 5082    g_ev = 4292    time = 1.92 s
+[612/640] SPR_500_m500_k10_3               p+           converged  f =  3.4368423912e-01  it = 1741    f_ev = 5070    g_ev = 4277    time = 1.98 s
+[613/640] SPR_500_m500_k25_0               ggmm         converged  f =  1.6333771683e-01  it = 174     f_ev = 182     g_ev = 175     time = 0.12 s
+[614/640] SPR_500_m500_k10_1               p+m          converged  f =  3.0395017275e-01  it = 3355    f_ev = 8626    g_ev = 7669    time = 3.20 s
+[615/640] SPR_500_m500_k25_0               pgm          converged  f =  1.6737856128e-01  it = 219     f_ev = 489     g_ev = 220     time = 0.16 s
+[616/640] SPR_500_m500_k10_2               p+m          converged  f =  2.9675623785e-01  it = 3339    f_ev = 8814    g_ev = 7747    time = 3.30 s
+[617/640] SPR_500_m500_k10_4               p+           converged  f =  3.6937592717e-01  it = 1864    f_ev = 5746    g_ev = 4738    time = 2.21 s
+[618/640] SPR_500_m500_k25_1               ggmm         converged  f =  1.2796649634e-01  it = 219     f_ev = 281     g_ev = 220     time = 0.15 s
+[619/640] SPR_500_m500_k25_1               pgm          converged  f =  1.7909938616e-01  it = 100     f_ev = 195     g_ev = 101     time = 0.07 s
+[620/640] SPR_500_m500_k10_3               p+m          converged  f =  3.4368424605e-01  it = 2775    f_ev = 8778    g_ev = 7165    time = 3.19 s
+[621/640] SPR_500_m500_k25_2               ggmm         converged  f =  1.7421338675e-01  it = 94      f_ev = 166     g_ev = 95      time = 0.08 s
+[622/640] SPR_500_m500_k25_2               pgm          converged  f =  1.7290656960e-01  it = 212     f_ev = 316     g_ev = 213     time = 0.12 s
+[623/640] SPR_500_m500_k25_0               p+           converged  f =  1.8143353757e-01  it = 1499    f_ev = 4442    g_ev = 3721    time = 1.64 s
+[624/640] SPR_500_m500_k10_0               p+m          converged  f =  2.6161928451e-10  it = 5926    f_ev = 15866   g_ev = 13860   time = 6.34 s
+[625/640] SPR_500_m500_k25_3               ggmm         converged  f =  1.6834974125e-01  it = 80      f_ev = 117     g_ev = 81      time = 0.06 s
+[626/640] SPR_500_m500_k25_3               pgm          converged  f =  1.9453106821e-01  it = 75      f_ev = 136     g_ev = 76      time = 0.05 s
+[627/640] SPR_500_m500_k25_1               p+           converged  f =  1.7400132529e-01  it = 1835    f_ev = 4974    g_ev = 4323    time = 1.95 s
+[628/640] SPR_500_m500_k25_2               p+           converged  f =  1.8299768960e-01  it = 1711    f_ev = 4570    g_ev = 3997    time = 1.84 s
+[629/640] SPR_500_m500_k25_4               ggmm         converged  f =  1.5178894318e-01  it = 76      f_ev = 78      g_ev = 77      time = 0.05 s
+[630/640] SPR_500_m500_k25_4               pgm          converged  f =  1.4233804770e-01  it = 169     f_ev = 214     g_ev = 170     time = 0.09 s
+[631/640] SPR_500_m500_k25_0               p+m          converged  f =  1.7918594651e-01  it = 3450    f_ev = 8504    g_ev = 7703    time = 3.33 s
+[632/640] SPR_500_m500_k10_4               p+m          converged  f =  3.6937592364e-01  it = 4002    f_ev = 11446   g_ev = 9726    time = 4.14 s
+[633/640] SPR_500_m500_k25_4               p+           converged  f =  1.5772841365e-01  it = 1823    f_ev = 5044    g_ev = 4346    time = 1.90 s
+[634/640] SPR_500_m500_k25_3               p+           converged  f =  1.6792846744e-01  it = 2960    f_ev = 8870    g_ev = 7396    time = 4.35 s
+[635/640] SPR_500_m500_k25_2               p+m          converged  f =  1.8299772960e-01  it = 5947    f_ev = 15932   g_ev = 13914   time = 5.83 s
+[636/640] SPR_500_m500_k25_1               p+m          converged  f =  1.7048330404e-01  it = 6856    f_ev = 18678   g_ev = 16196   time = 6.80 s
+[637/640] SPR_500_m500_k25_4               p+m          converged  f =  1.5486361879e-01  it = 4584    f_ev = 12948   g_ev = 11059   time = 4.53 s
+[638/640] SPR_500_m500_k25_3               p+m          converged  f =  1.6792877588e-01  it = 5457    f_ev = 15234   g_ev = 13075   time = 5.31 s
+[639/640] SPR_1000_m1500_k50_2             p+m          converged  f =  3.0591253935e-01  it = 14764   f_ev = 40180   g_ev = 34855   time = 259.09 s
+[640/640] SPR_1000_m1500_k20_3             p+m          converged  f =  4.1040065454e-01  it = 22037   f_ev = 65204   g_ev = 54640   time = 370.90 s

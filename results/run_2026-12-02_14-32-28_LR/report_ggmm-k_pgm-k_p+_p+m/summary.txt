@@ -1,0 +1,29 @@
+Instances: 144 (144 with all the solvers)
+
+Termination    converged    max_time    max_iter  small_step       error
+ggmm-k               144           0           0           0           0
+pgm-k                141           3           0           0           0
+p+                   144           0           0           0           0
+p+m                  144           0           0           0           0
+
+Shifted geometric means relative to ggmm-k (failures = 2 x max on the instance; shifts {'time': 0.1, 'iters': 10, 'inner_iters': 10, 'f_evals': 10, 'g_evals': 10, 'evals': 10})
+solver               time        iters  inner_iters      f_evals      g_evals        evals
+ggmm-k              1.000        1.000        1.000        1.000        1.000        1.000
+pgm-k               2.271        1.916        2.494        2.481        1.907        2.214
+p+                  1.157        0.625        0.626        1.144        1.269        1.189
+p+m                 2.152        1.198        1.309        2.407        2.561        2.447
+
+Final f: mean and max relative gap (f - f_best) / max(|f_best|, 1e-12), instances with f better / worse than ggmm-k (relative tolerance 1e-6)
+solver          mean gap     max gap   better    worse
+ggmm-k           26.13%    1649.21%        0        0
+pgm-k           444.27%   32300.29%       51       48
+p+           618563.72% 70331875.93%       10      113
+p+m           99359.27% 8288227.92%       13      112
+
+Fraction of wins (tau = 1 in the profiles)
+time        ggmm-k 0.35  pgm-k 0.31  p+ 0.31  p+m 0.03
+iters       ggmm-k 0.16  pgm-k 0.15  p+ 0.72  p+m 0.04
+f_evals     ggmm-k 0.47  pgm-k 0.24  p+ 0.33  p+m 0.01
+g_evals     ggmm-k 0.41  pgm-k 0.37  p+ 0.26  p+m 0.01
+evals       ggmm-k 0.44  pgm-k 0.28  p+ 0.31  p+m 0.01
+f_val       ggmm-k 0.35  pgm-k 0.51  p+ 0.06  p+m 0.08

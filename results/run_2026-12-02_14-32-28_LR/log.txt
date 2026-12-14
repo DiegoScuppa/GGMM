@@ -1,0 +1,864 @@
+[  1/864] LR_gisette_s4                    ggmm-k       converged  f =  3.3362242835e-01  it = 16      f_ev = 17      g_ev = 17      time = 2.52 s
+[  2/864] LR_gisette_s4                    ggmm         converged  f =  3.3362242835e-01  it = 16      f_ev = 17      g_ev = 17      time = 3.19 s
+[  3/864] LR_gisette_s3                    ggmm-k       converged  f =  3.7202315757e-01  it = 20      f_ev = 25      g_ev = 21      time = 3.34 s
+[  4/864] LR_gisette_s3                    p+           converged  f =  4.0732956490e-01  it = 11      f_ev = 23      g_ev = 23      time = 3.95 s
+[  5/864] LR_gisette_s3                    pgm-k        converged  f =  3.7202315757e-01  it = 24      f_ev = 34      g_ev = 25      time = 4.19 s
+[  6/864] LR_gisette_s4                    pgm          converged  f =  3.3362242834e-01  it = 23      f_ev = 29      g_ev = 24      time = 4.39 s
+[  7/864] LR_gisette_s3                    ggmm         converged  f =  3.5200655352e-01  it = 31      f_ev = 34      g_ev = 32      time = 6.11 s
+[  8/864] LR_gisette_s4                    pgm-k        converged  f =  3.3362242825e-01  it = 21      f_ev = 28      g_ev = 22      time = 3.62 s
+[  9/864] LR_gisette_s3                    p+m          converged  f =  4.0732956496e-01  it = 21      f_ev = 47      g_ev = 45      time = 6.85 s
+[ 10/864] LR_gisette_s4                    p+           converged  f =  3.8740601817e-01  it = 12      f_ev = 25      g_ev = 25      time = 4.66 s
+[ 11/864] LR_gisette_s5                    pgm-k        converged  f =  3.2354688551e-01  it = 25      f_ev = 38      g_ev = 26      time = 5.50 s
+[ 12/864] LR_gisette_s5                    ggmm         converged  f =  2.9664205546e-01  it = 49      f_ev = 57      g_ev = 50      time = 7.89 s
+[ 13/864] LR_gisette_s4                    p+m          converged  f =  3.8740601826e-01  it = 30      f_ev = 67      g_ev = 64      time = 9.79 s
+[ 14/864] LR_gisette_s5                    pgm          converged  f =  2.9305809570e-01  it = 53      f_ev = 86      g_ev = 54      time = 9.82 s
+[ 15/864] LR_gisette_s5                    p+           converged  f =  3.2354688554e-01  it = 25      f_ev = 61      g_ev = 56      time = 8.67 s
+[ 16/864] LR_gisette_s6                    ggmm         converged  f =  2.9726817189e-01  it = 50      f_ev = 58      g_ev = 51      time = 8.66 s
+[ 17/864] LR_gisette_s5                    ggmm-k       converged  f =  2.9818430910e-01  it = 84      f_ev = 97      g_ev = 85      time = 13.37 s
+[ 18/864] LR_gisette_s5                    p+m          converged  f =  3.2354688561e-01  it = 44      f_ev = 105     g_ev = 97      time = 15.09 s
+[ 19/864] LR_gisette_s6                    ggmm-k       converged  f =  2.9726817196e-01  it = 52      f_ev = 57      g_ev = 53      time = 9.65 s
+[ 20/864] LR_gisette_s6                    pgm-k        converged  f =  2.6388438052e-01  it = 59      f_ev = 72      g_ev = 60      time = 9.69 s
+[ 21/864] LR_gisette_s3                    pgm          converged  f =  3.7202315760e-01  it = 136     f_ev = 214     g_ev = 137     time = 25.63 s
+[ 22/864] LR_gisette_s6                    p+m          converged  f =  3.7638869458e-01  it = 33      f_ev = 79      g_ev = 73      time = 11.29 s
+[ 23/864] LR_gisette_s6                    p+           converged  f =  2.9581324609e-01  it = 37      f_ev = 89      g_ev = 82      time = 12.59 s
+[ 24/864] LR_gisette_s7                    ggmm-k       converged  f =  2.5714017481e-01  it = 62      f_ev = 69      g_ev = 63      time = 9.77 s
+[ 25/864] LR_gisette_s7                    ggmm         converged  f =  2.5659713889e-01  it = 67      f_ev = 72      g_ev = 68      time = 10.44 s
+[ 26/864] LR_gisette_s7                    pgm-k        converged  f =  2.6266737096e-01  it = 49      f_ev = 58      g_ev = 50      time = 8.92 s
+[ 27/864] LR_gisette_s6                    pgm          converged  f =  2.6388438102e-01  it = 113     f_ev = 185     g_ev = 114     time = 20.79 s
+[ 28/864] LR_gisette_s8                    ggmm         converged  f =  2.2317303592e-01  it = 45      f_ev = 50      g_ev = 46      time = 7.10 s
+[ 29/864] LR_gisette_s7                    pgm          converged  f =  2.5983851852e-01  it = 70      f_ev = 103     g_ev = 71      time = 12.40 s
+[ 30/864] LR_gisette_s8                    ggmm-k       converged  f =  2.2529404245e-01  it = 48      f_ev = 54      g_ev = 49      time = 7.56 s
+[ 31/864] LR_gisette_s7                    p+m          converged  f =  3.7287315918e-01  it = 30      f_ev = 66      g_ev = 63      time = 9.59 s
+[ 32/864] LR_real-sim_s3                   ggmm-k       converged  f =  5.6359043071e-01  it = 84      f_ev = 160     g_ev = 85      time = 3.26 s
+[ 33/864] LR_real-sim_s3                   ggmm         converged  f =  5.6407165134e-01  it = 89      f_ev = 243     g_ev = 90      time = 4.11 s
+[ 34/864] LR_real-sim_s3                   p+           converged  f =  6.3214620107e-01  it = 11      f_ev = 25      g_ev = 23      time = 0.63 s
+[ 35/864] LR_real-sim_s3                   p+m          converged  f =  6.3214620109e-01  it = 22      f_ev = 49      g_ev = 46      time = 1.22 s
+[ 36/864] LR_gisette_s8                    pgm-k        converged  f =  2.2225341254e-01  it = 64      f_ev = 77      g_ev = 65      time = 11.89 s
+[ 37/864] LR_gisette_s7                    p+           converged  f =  2.9326921581e-01  it = 55      f_ev = 146     g_ev = 128     time = 20.24 s
+[ 38/864] LR_real-sim_s4                   ggmm-k       converged  f =  4.7708502104e-01  it = 145     f_ev = 387     g_ev = 146     time = 6.08 s
+[ 39/864] LR_real-sim_s4                   p+           converged  f =  5.1569200749e-01  it = 34      f_ev = 85      g_ev = 76      time = 2.15 s
+[ 40/864] LR_gisette_s8                    pgm          converged  f =  2.2080930734e-01  it = 110     f_ev = 193     g_ev = 111     time = 20.89 s
+[ 41/864] LR_gisette_s8                    p+           converged  f =  2.7507749163e-01  it = 68      f_ev = 170     g_ev = 153     time = 26.09 s
+[ 42/864] LR_real-sim_s5                   ggmm         converged  f =  4.5033230245e-01  it = 156     f_ev = 787     g_ev = 157     time = 10.92 s
+[ 43/864] LR_real-sim_s4                   ggmm         converged  f =  4.7708513044e-01  it = 396     f_ev = 1595    g_ev = 397     time = 21.57 s
+[ 44/864] LR_real-sim_s5                   ggmm-k       converged  f =  4.5842583374e-01  it = 120     f_ev = 349     g_ev = 121     time = 6.13 s
+[ 45/864] LR_real-sim_s5                   p+           converged  f =  4.8733533892e-01  it = 84      f_ev = 199     g_ev = 183     time = 5.60 s
+[ 46/864] LR_gisette_s8                    p+m          converged  f =  2.7507749180e-01  it = 98      f_ev = 270     g_ev = 233     time = 36.89 s
+[ 47/864] LR_real-sim_s4                   p+m          converged  f =  5.1569206699e-01  it = 320     f_ev = 1037    g_ev = 838     time = 24.85 s
+[ 48/864] LR_real-sim_s6                   ggmm-k       converged  f =  4.3328867452e-01  it = 177     f_ev = 494     g_ev = 178     time = 8.45 s
+[ 49/864] LR_real-sim_s6                   ggmm         converged  f =  4.3328898234e-01  it = 639     f_ev = 4641    g_ev = 640     time = 60.09 s
+[ 50/864] LR_real-sim_s5                   p+m          converged  f =  4.6551137080e-01  it = 923     f_ev = 2933    g_ev = 2389    time = 87.18 s
+[ 51/864] LR_real-sim_s6                   p+           converged  f =  4.6162794651e-01  it = 235     f_ev = 521     g_ev = 495     time = 16.65 s
+[ 52/864] LR_real-sim_s6                   p+m          converged  f =  4.4377211152e-01  it = 1023    f_ev = 3143    g_ev = 2594    time = 93.25 s
+[ 53/864] LR_real-sim_s7                   ggmm         converged  f =  4.1675399130e-01  it = 174     f_ev = 890     g_ev = 175     time = 15.73 s
+[ 54/864] LR_real-sim_s7                   ggmm-k       converged  f =  4.0934207787e-01  it = 164     f_ev = 459     g_ev = 165     time = 9.42 s
+[ 55/864] LR_real-sim_s5                   pgm-k        converged  f =  4.5338862846e-01  it = 6774    f_ev = 37389   g_ev = 6775    time = 568.41 s
+[ 56/864] LR_real-sim_s3                   pgm-k        max_time   f =  5.0952718777e-01  it = 6077    f_ev = 37024   g_ev = 6078    time = 600.03 s
+[ 57/864] LR_real-sim_s3                   pgm          max_time   f =  5.0981135630e-01  it = 3719    f_ev = 39247   g_ev = 3720    time = 600.13 s
+[ 58/864] LR_real-sim_s4                   pgm          max_time   f =  4.7831914511e-01  it = 3804    f_ev = 40119   g_ev = 3805    time = 600.07 s
+[ 59/864] LR_real-sim_s4                   pgm-k        max_time   f =  4.7809397686e-01  it = 8328    f_ev = 43876   g_ev = 8329    time = 600.12 s
+[ 60/864] LR_real-sim_s7                   p+           converged  f =  4.4267184295e-01  it = 148     f_ev = 323     g_ev = 309     time = 11.70 s
+[ 61/864] LR_real-sim_s8                   ggmm-k       converged  f =  3.9094355849e-01  it = 279     f_ev = 748     g_ev = 280     time = 11.97 s
+[ 62/864] LR_real-sim_s5                   pgm          max_time   f =  4.5353049366e-01  it = 5144    f_ev = 55105   g_ev = 5145    time = 600.08 s
+[ 63/864] LR_real-sim_s8                   p+           converged  f =  4.3318450407e-01  it = 162     f_ev = 381     g_ev = 352     time = 9.55 s
+[ 64/864] LR_real-sim_s8                   ggmm         converged  f =  3.9094373995e-01  it = 393     f_ev = 2036    g_ev = 394     time = 30.15 s
+[ 65/864] LR_rcv1_s3                       ggmm         converged  f =  5.5621859402e-01  it = 23      f_ev = 41      g_ev = 24      time = 0.38 s
+[ 66/864] LR_rcv1_s3                       ggmm-k       converged  f =  5.5621859396e-01  it = 18      f_ev = 29      g_ev = 19      time = 0.29 s
+[ 67/864] LR_rcv1_s3                       pgm          converged  f =  5.5621859400e-01  it = 79      f_ev = 264     g_ev = 80      time = 1.83 s
+[ 68/864] LR_rcv1_s3                       pgm-k        converged  f =  5.5621859396e-01  it = 15      f_ev = 25      g_ev = 16      time = 0.24 s
+[ 69/864] LR_rcv1_s3                       p+           converged  f =  5.4491921208e-01  it = 18      f_ev = 39      g_ev = 37      time = 0.49 s
+[ 70/864] LR_rcv1_s3                       p+m          converged  f =  5.4491921211e-01  it = 39      f_ev = 101     g_ev = 89      time = 1.27 s
+[ 71/864] LR_rcv1_s4                       ggmm         converged  f =  5.1735728505e-01  it = 24      f_ev = 28      g_ev = 25      time = 0.34 s
+[ 72/864] LR_rcv1_s4                       ggmm-k       converged  f =  5.1735728508e-01  it = 23      f_ev = 29      g_ev = 24      time = 0.34 s
+[ 73/864] LR_real-sim_s6                   pgm-k        converged  f =  4.2232046300e-01  it = 8436    f_ev = 42847   g_ev = 8437    time = 548.00 s
+[ 74/864] LR_rcv1_s4                       pgm-k        converged  f =  5.1735728505e-01  it = 37      f_ev = 46      g_ev = 38      time = 0.50 s
+[ 75/864] LR_rcv1_s4                       pgm          converged  f =  5.3636843002e-01  it = 207     f_ev = 402     g_ev = 208     time = 3.47 s
+[ 76/864] LR_rcv1_s4                       p+           converged  f =  5.3679205728e-01  it = 18      f_ev = 39      g_ev = 37      time = 0.47 s
+[ 77/864] LR_rcv1_s5                       ggmm         converged  f =  5.0530689200e-01  it = 29      f_ev = 39      g_ev = 30      time = 0.41 s
+[ 78/864] LR_rcv1_s4                       p+m          converged  f =  5.3679205732e-01  it = 31      f_ev = 71      g_ev = 66      time = 0.84 s
+[ 79/864] LR_rcv1_s5                       ggmm-k       converged  f =  5.0530689201e-01  it = 27      f_ev = 35      g_ev = 28      time = 0.39 s
+[ 80/864] LR_rcv1_s5                       pgm-k        converged  f =  5.1045568518e-01  it = 46      f_ev = 60      g_ev = 47      time = 0.64 s
+[ 81/864] LR_real-sim_s6                   pgm          max_time   f =  4.2252331941e-01  it = 5065    f_ev = 54354   g_ev = 5066    time = 600.14 s
+[ 82/864] LR_rcv1_s5                       p+           converged  f =  5.3148896599e-01  it = 24      f_ev = 54      g_ev = 50      time = 0.64 s
+[ 83/864] LR_rcv1_s6                       ggmm         converged  f =  4.9986498779e-01  it = 38      f_ev = 49      g_ev = 39      time = 0.53 s
+[ 84/864] LR_rcv1_s6                       ggmm-k       converged  f =  4.9543445236e-01  it = 34      f_ev = 44      g_ev = 35      time = 0.49 s
+[ 85/864] LR_rcv1_s5                       p+m          converged  f =  5.3148896600e-01  it = 41      f_ev = 110     g_ev = 95      time = 1.19 s
+[ 86/864] LR_real-sim_s7                   p+m          converged  f =  4.4267183890e-01  it = 544     f_ev = 1635    g_ev = 1361    time = 50.78 s
+[ 87/864] LR_rcv1_s6                       p+           converged  f =  5.2906567006e-01  it = 24      f_ev = 54      g_ev = 50      time = 1.17 s
+[ 88/864] LR_rcv1_s6                       pgm-k        converged  f =  4.9543445236e-01  it = 397     f_ev = 407     g_ev = 398     time = 4.93 s
+[ 89/864] LR_rcv1_s7                       ggmm         converged  f =  4.8342650942e-01  it = 69      f_ev = 103     g_ev = 70      time = 1.02 s
+[ 90/864] LR_rcv1_s6                       pgm          converged  f =  4.9986498779e-01  it = 480     f_ev = 635     g_ev = 481     time = 6.48 s
+[ 91/864] LR_rcv1_s6                       p+m          converged  f =  5.2906567011e-01  it = 53      f_ev = 124     g_ev = 114     time = 2.57 s
+[ 92/864] LR_rcv1_s7                       ggmm-k       converged  f =  4.8342650942e-01  it = 88      f_ev = 118     g_ev = 89      time = 1.27 s
+[ 93/864] LR_rcv1_s7                       p+           converged  f =  5.0178010972e-01  it = 17      f_ev = 41      g_ev = 37      time = 0.47 s
+[ 94/864] LR_rcv1_s7                       pgm-k        converged  f =  4.8571616423e-01  it = 33      f_ev = 42      g_ev = 34      time = 0.78 s
+[ 95/864] LR_rcv1_s7                       p+m          converged  f =  5.0178010974e-01  it = 37      f_ev = 81      g_ev = 77      time = 0.94 s
+[ 96/864] LR_rcv1_s8                       ggmm         converged  f =  4.6493295530e-01  it = 54      f_ev = 86      g_ev = 55      time = 1.33 s
+[ 97/864] LR_rcv1_s8                       ggmm-k       converged  f =  4.7449277441e-01  it = 49      f_ev = 75      g_ev = 50      time = 0.75 s
+[ 98/864] LR_rcv1_s8                       pgm-k        converged  f =  4.7745907254e-01  it = 396     f_ev = 409     g_ev = 397     time = 4.92 s
+[ 99/864] LR_rcv1_s8                       p+           converged  f =  4.8663043414e-01  it = 33      f_ev = 82      g_ev = 73      time = 0.95 s
+[100/864] LR_rcv1_s8                       p+m          converged  f =  5.1389645541e-01  it = 38      f_ev = 92      g_ev = 83      time = 1.04 s
+[101/864] LR_ijcnn1_s3                     ggmm         converged  f =  3.5419676790e-01  it = 8       f_ev = 9       g_ev = 9       time = 0.08 s
+[102/864] LR_ijcnn1_s3                     ggmm-k       converged  f =  3.5419676790e-01  it = 8       f_ev = 9       g_ev = 9       time = 0.07 s
+[103/864] LR_ijcnn1_s3                     pgm          converged  f =  3.5419676787e-01  it = 8       f_ev = 9       g_ev = 9       time = 0.07 s
+[104/864] LR_ijcnn1_s3                     pgm-k        converged  f =  3.5419676787e-01  it = 8       f_ev = 9       g_ev = 9       time = 0.08 s
+[105/864] LR_ijcnn1_s3                     p+           converged  f =  3.5419676785e-01  it = 9       f_ev = 19      g_ev = 19      time = 0.16 s
+[106/864] LR_ijcnn1_s3                     p+m          converged  f =  3.5419676787e-01  it = 10      f_ev = 21      g_ev = 21      time = 0.21 s
+[107/864] LR_ijcnn1_s4                     ggmm         converged  f =  3.3851591265e-01  it = 12      f_ev = 13      g_ev = 13      time = 0.26 s
+[108/864] LR_ijcnn1_s4                     ggmm-k       converged  f =  3.3851591265e-01  it = 12      f_ev = 13      g_ev = 13      time = 0.11 s
+[109/864] LR_ijcnn1_s4                     pgm          converged  f =  3.3851591265e-01  it = 8       f_ev = 9       g_ev = 9       time = 0.07 s
+[110/864] LR_ijcnn1_s4                     pgm-k        converged  f =  3.3851591265e-01  it = 8       f_ev = 9       g_ev = 9       time = 0.07 s
+[111/864] LR_ijcnn1_s4                     p+           converged  f =  3.3851591261e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.18 s
+[112/864] LR_ijcnn1_s4                     p+m          converged  f =  3.3851591261e-01  it = 15      f_ev = 32      g_ev = 31      time = 0.26 s
+[113/864] LR_ijcnn1_s5                     ggmm         converged  f =  3.3055717687e-01  it = 17      f_ev = 18      g_ev = 18      time = 0.15 s
+[114/864] LR_ijcnn1_s5                     ggmm-k       converged  f =  3.3055717687e-01  it = 17      f_ev = 18      g_ev = 18      time = 0.15 s
+[115/864] LR_rcv1_s8                       pgm          converged  f =  4.7745907259e-01  it = 489     f_ev = 653     g_ev = 490     time = 9.40 s
+[116/864] LR_ijcnn1_s5                     pgm          converged  f =  3.3055717682e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.09 s
+[117/864] LR_ijcnn1_s5                     pgm-k        converged  f =  3.3055717682e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.10 s
+[118/864] LR_ijcnn1_s5                     p+           converged  f =  3.3055717683e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.18 s
+[119/864] LR_rcv1_s5                       pgm          converged  f =  5.1045568524e-01  it = 1120    f_ev = 1616    g_ev = 1121    time = 21.61 s
+[120/864] LR_ijcnn1_s6                     ggmm         converged  f =  3.2591449590e-01  it = 17      f_ev = 18      g_ev = 18      time = 0.15 s
+[121/864] LR_ijcnn1_s5                     p+m          converged  f =  3.3055717689e-01  it = 15      f_ev = 36      g_ev = 33      time = 0.31 s
+[122/864] LR_ijcnn1_s6                     ggmm-k       converged  f =  3.2591449590e-01  it = 17      f_ev = 18      g_ev = 18      time = 0.17 s
+[123/864] LR_ijcnn1_s6                     pgm          converged  f =  3.2591449590e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.09 s
+[124/864] LR_ijcnn1_s6                     pgm-k        converged  f =  3.2591449590e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.10 s
+[125/864] LR_ijcnn1_s6                     p+           converged  f =  3.2591449596e-01  it = 9       f_ev = 20      g_ev = 19      time = 0.17 s
+[126/864] LR_ijcnn1_s7                     ggmm         converged  f =  3.2294086779e-01  it = 28      f_ev = 29      g_ev = 29      time = 0.29 s
+[127/864] LR_ijcnn1_s6                     p+m          converged  f =  3.2591449592e-01  it = 17      f_ev = 42      g_ev = 38      time = 0.33 s
+[128/864] LR_ijcnn1_s7                     ggmm-k       converged  f =  3.2294086779e-01  it = 28      f_ev = 29      g_ev = 29      time = 0.26 s
+[129/864] LR_ijcnn1_s7                     pgm-k        converged  f =  3.2294086786e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.09 s
+[130/864] LR_ijcnn1_s7                     pgm          converged  f =  3.2294086786e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.13 s
+[131/864] LR_ijcnn1_s7                     p+           converged  f =  3.2294086783e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.19 s
+[132/864] LR_ijcnn1_s8                     ggmm         converged  f =  3.2094417079e-01  it = 14      f_ev = 15      g_ev = 15      time = 0.17 s
+[133/864] LR_ijcnn1_s7                     p+m          converged  f =  3.2294086798e-01  it = 15      f_ev = 38      g_ev = 34      time = 0.30 s
+[134/864] LR_ijcnn1_s8                     ggmm-k       converged  f =  3.2094417079e-01  it = 14      f_ev = 15      g_ev = 15      time = 0.14 s
+[135/864] LR_ijcnn1_s8                     p+           converged  f =  3.2094417064e-01  it = 14      f_ev = 31      g_ev = 29      time = 0.26 s
+[136/864] LR_ijcnn1_s8                     p+m          converged  f =  3.2094417066e-01  it = 22      f_ev = 59      g_ev = 51      time = 0.48 s
+[137/864] LR_madelon_s3                    ggmm         converged  f =  6.5947092681e-01  it = 18      f_ev = 20      g_ev = 19      time = 0.12 s
+[138/864] LR_madelon_s3                    ggmm-k       converged  f =  6.5947092682e-01  it = 27      f_ev = 32      g_ev = 28      time = 0.19 s
+[139/864] LR_madelon_s3                    pgm          converged  f =  6.5976397172e-01  it = 20      f_ev = 21      g_ev = 21      time = 0.13 s
+[140/864] LR_madelon_s3                    pgm-k        converged  f =  6.5976397172e-01  it = 20      f_ev = 21      g_ev = 21      time = 0.13 s
+[141/864] LR_madelon_s3                    p+           converged  f =  6.5976397173e-01  it = 29      f_ev = 84      g_ev = 71      time = 0.47 s
+[142/864] LR_ijcnn1_s8                     pgm-k        converged  f =  2.0992957480e-01  it = 206     f_ev = 368     g_ev = 207     time = 2.23 s
+[143/864] LR_madelon_s3                    p+m          converged  f =  6.5976397173e-01  it = 30      f_ev = 70      g_ev = 65      time = 0.41 s
+[144/864] LR_madelon_s4                    ggmm         converged  f =  6.5807453744e-01  it = 35      f_ev = 38      g_ev = 36      time = 0.22 s
+[145/864] LR_madelon_s4                    ggmm-k       converged  f =  6.5807453744e-01  it = 36      f_ev = 42      g_ev = 37      time = 0.24 s
+[146/864] LR_madelon_s4                    pgm-k        converged  f =  6.5774543211e-01  it = 40      f_ev = 45      g_ev = 41      time = 0.37 s
+[147/864] LR_madelon_s4                    p+           converged  f =  6.5946161037e-01  it = 33      f_ev = 76      g_ev = 71      time = 0.55 s
+[148/864] LR_madelon_s4                    pgm          converged  f =  6.5774543211e-01  it = 131     f_ev = 590     g_ev = 132     time = 1.79 s
+[149/864] LR_madelon_s4                    p+m          converged  f =  6.5944144076e-01  it = 52      f_ev = 124     g_ev = 114     time = 0.94 s
+[150/864] LR_madelon_s5                    ggmm         converged  f =  6.5650867429e-01  it = 30      f_ev = 38      g_ev = 31      time = 0.20 s
+[151/864] LR_madelon_s5                    ggmm-k       converged  f =  6.5651649719e-01  it = 32      f_ev = 39      g_ev = 33      time = 0.29 s
+[152/864] LR_madelon_s5                    pgm-k        converged  f =  6.5650867429e-01  it = 54      f_ev = 104     g_ev = 55      time = 0.58 s
+[153/864] LR_madelon_s5                    p+           converged  f =  6.5806721535e-01  it = 27      f_ev = 60      g_ev = 57      time = 0.43 s
+[154/864] LR_madelon_s5                    p+m          converged  f =  6.5822740354e-01  it = 64      f_ev = 136     g_ev = 132     time = 1.00 s
+[155/864] LR_madelon_s6                    ggmm         converged  f =  6.5430254595e-01  it = 40      f_ev = 43      g_ev = 41      time = 0.31 s
+[156/864] LR_madelon_s5                    pgm          converged  f =  6.5633104223e-01  it = 174     f_ev = 1062    g_ev = 175     time = 2.86 s
+[157/864] LR_madelon_s6                    ggmm-k       converged  f =  6.5459069118e-01  it = 31      f_ev = 37      g_ev = 32      time = 0.26 s
+[158/864] LR_madelon_s6                    pgm-k        converged  f =  6.5459069118e-01  it = 40      f_ev = 50      g_ev = 41      time = 0.33 s
+[159/864] LR_madelon_s6                    p+           converged  f =  6.5612075259e-01  it = 40      f_ev = 94      g_ev = 87      time = 0.67 s
+[160/864] LR_ijcnn1_s8                     pgm          converged  f =  2.0992957482e-01  it = 483     f_ev = 1341    g_ev = 484     time = 8.83 s
+[161/864] LR_madelon_s7                    ggmm         converged  f =  6.5284117878e-01  it = 44      f_ev = 52      g_ev = 45      time = 0.36 s
+[162/864] LR_madelon_s7                    ggmm-k       converged  f =  6.5280826541e-01  it = 30      f_ev = 35      g_ev = 31      time = 0.24 s
+[163/864] LR_madelon_s6                    p+m          converged  f =  6.5616697397e-01  it = 77      f_ev = 168     g_ev = 161     time = 1.21 s
+[164/864] LR_madelon_s7                    pgm-k        converged  f =  6.5284117878e-01  it = 82      f_ev = 147     g_ev = 83      time = 0.79 s
+[165/864] LR_madelon_s6                    pgm          converged  f =  6.5453848373e-01  it = 210     f_ev = 1248    g_ev = 211     time = 3.39 s
+[166/864] LR_madelon_s7                    p+           converged  f =  6.5745556459e-01  it = 58      f_ev = 128     g_ev = 122     time = 0.93 s
+[167/864] LR_madelon_s8                    ggmm         converged  f =  6.5280452742e-01  it = 49      f_ev = 68      g_ev = 50      time = 0.42 s
+[168/864] LR_madelon_s8                    ggmm-k       converged  f =  6.5136106863e-01  it = 38      f_ev = 49      g_ev = 39      time = 0.32 s
+[169/864] LR_madelon_s7                    p+m          converged  f =  6.5741367436e-01  it = 119     f_ev = 266     g_ev = 252     time = 1.50 s
+[170/864] LR_madelon_s8                    pgm-k        converged  f =  6.5102219381e-01  it = 54      f_ev = 76      g_ev = 55      time = 0.37 s
+[171/864] LR_madelon_s8                    p+           converged  f =  6.5279488673e-01  it = 45      f_ev = 100     g_ev = 95      time = 0.57 s
+[172/864] LR_madelon_s8                    p+m          converged  f =  6.5383271598e-01  it = 97      f_ev = 212     g_ev = 203     time = 1.20 s
+[173/864] LR_madelon_s8                    pgm          converged  f =  6.5102219381e-01  it = 138     f_ev = 747     g_ev = 139     time = 2.60 s
+[174/864] LR_w8a_s3                        ggmm         converged  f =  3.7683250947e-01  it = 85      f_ev = 168     g_ev = 86      time = 0.86 s
+[175/864] LR_w8a_s3                        pgm          converged  f =  3.5808231014e-01  it = 44      f_ev = 103     g_ev = 45      time = 0.44 s
+[176/864] LR_w8a_s3                        ggmm-k       converged  f =  3.6556187651e-01  it = 75      f_ev = 153     g_ev = 76      time = 1.12 s
+[177/864] LR_w8a_s3                        pgm-k        converged  f =  3.5808231007e-01  it = 30      f_ev = 48      g_ev = 31      time = 0.26 s
+[178/864] LR_w8a_s3                        p+           converged  f =  3.5808230993e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.22 s
+[179/864] LR_w8a_s3                        p+m          converged  f =  3.5808230998e-01  it = 11      f_ev = 24      g_ev = 23      time = 0.16 s
+[180/864] LR_w8a_s4                        ggmm-k       converged  f =  3.2422644923e-01  it = 69      f_ev = 100     g_ev = 70      time = 0.59 s
+[181/864] LR_w8a_s4                        ggmm         converged  f =  3.2422650789e-01  it = 165     f_ev = 411     g_ev = 166     time = 2.55 s
+[182/864] LR_madelon_s7                    pgm          converged  f =  6.5428501835e-01  it = 708     f_ev = 5378    g_ev = 709     time = 17.48 s
+[183/864] LR_w8a_s4                        p+           converged  f =  3.3777304276e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.24 s
+[184/864] LR_w8a_s4                        p+m          converged  f =  3.3777304296e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.19 s
+[185/864] LR_w8a_s5                        ggmm         converged  f =  3.0155319877e-01  it = 204     f_ev = 567     g_ev = 205     time = 2.73 s
+[186/864] LR_w8a_s5                        ggmm-k       converged  f =  3.0833525465e-01  it = 71      f_ev = 122     g_ev = 72      time = 0.77 s
+[187/864] LR_w8a_s4                        pgm-k        converged  f =  3.2422707401e-01  it = 1118    f_ev = 7367    g_ev = 1119    time = 26.18 s
+[188/864] LR_real-sim_s8                   p+m          converged  f =  4.1527043340e-01  it = 1086    f_ev = 3419    g_ev = 2795    time = 80.46 s
+[189/864] LR_w8a_s5                        p+           converged  f =  3.2635950904e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.18 s
+[190/864] LR_w8a_s5                        p+m          converged  f =  3.2635950961e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.19 s
+[191/864] LR_w8a_s6                        ggmm         converged  f =  2.8852190905e-01  it = 156     f_ev = 424     g_ev = 157     time = 1.69 s
+[192/864] LR_w8a_s6                        ggmm-k       converged  f =  2.9432519507e-01  it = 73      f_ev = 117     g_ev = 74      time = 0.63 s
+[193/864] LR_rcv1_s7                       pgm          converged  f =  4.8511203947e-01  it = 5363    f_ev = 7431    g_ev = 5364    time = 75.12 s
+[194/864] LR_w8a_s5                        pgm-k        converged  f =  3.0155431018e-01  it = 1010    f_ev = 5810    g_ev = 1011    time = 26.09 s
+[195/864] LR_w8a_s6                        p+           converged  f =  3.1236676209e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.24 s
+[196/864] LR_w8a_s6                        p+m          converged  f =  3.1236676263e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.26 s
+[197/864] LR_w8a_s7                        ggmm         converged  f =  2.7706540612e-01  it = 164     f_ev = 389     g_ev = 165     time = 1.96 s
+[198/864] LR_w8a_s7                        ggmm-k       converged  f =  2.7851444813e-01  it = 48      f_ev = 72      g_ev = 49      time = 0.56 s
+[199/864] LR_w8a_s6                        pgm-k        converged  f =  2.9001554054e-01  it = 1321    f_ev = 6117    g_ev = 1322    time = 21.04 s
+[200/864] LR_w8a_s7                        pgm-k        converged  f =  2.7837455079e-01  it = 1379    f_ev = 5679    g_ev = 1380    time = 19.71 s
+[201/864] LR_w8a_s7                        p+           converged  f =  3.0726540800e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.19 s
+[202/864] LR_w8a_s7                        p+m          converged  f =  3.0726540804e-01  it = 16      f_ev = 35      g_ev = 33      time = 0.23 s
+[203/864] LR_w8a_s8                        ggmm         converged  f =  2.6822771343e-01  it = 164     f_ev = 427     g_ev = 165     time = 1.76 s
+[204/864] LR_w8a_s8                        ggmm-k       converged  f =  2.7444277119e-01  it = 94      f_ev = 183     g_ev = 95      time = 0.89 s
+[205/864] LR_real-sim_s7                   pgm          max_time   f =  4.1214277522e-01  it = 4214    f_ev = 44958   g_ev = 4215    time = 600.03 s
+[206/864] LR_w8a_s8                        pgm-k        converged  f =  2.8523001870e-01  it = 1301    f_ev = 7212    g_ev = 1302    time = 30.46 s
+[207/864] LR_w8a_s8                        p+           converged  f =  3.0417627389e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.20 s
+[208/864] LR_w8a_s8                        p+m          converged  f =  3.0417627393e-01  it = 16      f_ev = 35      g_ev = 33      time = 0.25 s
+[209/864] LR_cod-rna_s3                    ggmm         converged  f =  5.2798743816e-01  it = 43      f_ev = 49      g_ev = 44      time = 0.27 s
+[210/864] LR_cod-rna_s3                    ggmm-k       converged  f =  5.3147457753e-01  it = 30      f_ev = 33      g_ev = 31      time = 0.18 s
+[211/864] LR_cod-rna_s3                    pgm          converged  f =  5.3147457765e-01  it = 63      f_ev = 92      g_ev = 64      time = 0.44 s
+[212/864] LR_cod-rna_s3                    pgm-k        converged  f =  5.3147457748e-01  it = 43      f_ev = 48      g_ev = 44      time = 0.26 s
+[213/864] LR_cod-rna_s3                    p+           converged  f =  5.3147457753e-01  it = 16      f_ev = 34      g_ev = 33      time = 0.18 s
+[214/864] LR_cod-rna_s3                    p+m          converged  f =  5.4484513552e-01  it = 31      f_ev = 88      g_ev = 75      time = 0.46 s
+[215/864] LR_cod-rna_s4                    ggmm         converged  f =  5.2041368853e-01  it = 49      f_ev = 50      g_ev = 50      time = 0.31 s
+[216/864] LR_cod-rna_s4                    ggmm-k       converged  f =  5.2041368853e-01  it = 49      f_ev = 50      g_ev = 50      time = 0.31 s
+[217/864] LR_cod-rna_s4                    pgm          converged  f =  5.2041368845e-01  it = 28      f_ev = 29      g_ev = 29      time = 0.17 s
+[218/864] LR_cod-rna_s4                    pgm-k        converged  f =  5.2041368845e-01  it = 28      f_ev = 29      g_ev = 29      time = 0.18 s
+[219/864] LR_cod-rna_s4                    p+           converged  f =  5.2041368845e-01  it = 15      f_ev = 34      g_ev = 32      time = 0.19 s
+[220/864] LR_cod-rna_s4                    p+m          converged  f =  5.2041368843e-01  it = 36      f_ev = 88      g_ev = 80      time = 0.51 s
+[221/864] LR_cod-rna_s5                    ggmm         converged  f =  5.1974133156e-01  it = 48      f_ev = 49      g_ev = 49      time = 0.31 s
+[222/864] LR_cod-rna_s5                    ggmm-k       converged  f =  5.1974133156e-01  it = 48      f_ev = 49      g_ev = 49      time = 0.30 s
+[223/864] LR_cod-rna_s5                    pgm          converged  f =  5.1974133163e-01  it = 71      f_ev = 98      g_ev = 72      time = 0.69 s
+[224/864] LR_cod-rna_s5                    pgm-k        converged  f =  5.1974133196e-01  it = 43      f_ev = 48      g_ev = 44      time = 0.39 s
+[225/864] LR_cod-rna_s5                    p+           converged  f =  5.1974133156e-01  it = 40      f_ev = 89      g_ev = 84      time = 0.73 s
+[226/864] LR_cod-rna_s5                    p+m          converged  f =  5.1974133152e-01  it = 63      f_ev = 161     g_ev = 143     time = 1.29 s
+[227/864] LR_cod-rna_s6                    ggmm         converged  f =  5.1964008870e-01  it = 54      f_ev = 57      g_ev = 55      time = 0.48 s
+[228/864] LR_cod-rna_s6                    ggmm-k       converged  f =  5.1964008855e-01  it = 54      f_ev = 57      g_ev = 55      time = 0.49 s
+[229/864] LR_cod-rna_s6                    pgm          converged  f =  5.1771583572e-01  it = 74      f_ev = 84      g_ev = 75      time = 0.68 s
+[230/864] LR_cod-rna_s6                    pgm-k        converged  f =  5.1771583572e-01  it = 74      f_ev = 85      g_ev = 75      time = 0.68 s
+[231/864] LR_cod-rna_s6                    p+           converged  f =  5.1964008859e-01  it = 40      f_ev = 93      g_ev = 86      time = 0.75 s
+[232/864] LR_cod-rna_s6                    p+m          converged  f =  5.1886196468e-01  it = 107     f_ev = 267     g_ev = 240     time = 2.17 s
+[233/864] LR_cod-rna_s7                    ggmm         converged  f =  5.1762237951e-01  it = 70      f_ev = 71      g_ev = 71      time = 0.63 s
+[234/864] LR_cod-rna_s7                    ggmm-k       converged  f =  5.1762237951e-01  it = 70      f_ev = 71      g_ev = 71      time = 0.63 s
+[235/864] LR_cod-rna_s7                    pgm          converged  f =  5.1760600217e-01  it = 193     f_ev = 324     g_ev = 194     time = 2.16 s
+[236/864] LR_cod-rna_s7                    pgm-k        converged  f =  5.1760600108e-01  it = 115     f_ev = 139     g_ev = 116     time = 1.09 s
+[237/864] LR_cod-rna_s7                    p+           converged  f =  5.1760600134e-01  it = 52      f_ev = 123     g_ev = 113     time = 1.00 s
+[238/864] LR_cod-rna_s7                    p+m          converged  f =  5.1762237957e-01  it = 119     f_ev = 283     g_ev = 260     time = 2.33 s
+[239/864] LR_w8a_s6                        pgm          converged  f =  2.9001554264e-01  it = 5793    f_ev = 66749   g_ev = 5794    time = 191.29 s
+[240/864] LR_cod-rna_s8                    ggmm-k       converged  f =  5.1641126411e-01  it = 111     f_ev = 115     g_ev = 112     time = 0.66 s
+[241/864] LR_cod-rna_s8                    ggmm         converged  f =  5.1641126411e-01  it = 111     f_ev = 115     g_ev = 112     time = 1.01 s
+[242/864] LR_cod-rna_s8                    pgm          converged  f =  5.1641126390e-01  it = 73      f_ev = 90      g_ev = 74      time = 0.46 s
+[243/864] LR_cod-rna_s8                    pgm-k        converged  f =  5.1641126390e-01  it = 73      f_ev = 90      g_ev = 74      time = 0.70 s
+[244/864] LR_cod-rna_s8                    p+           converged  f =  5.1641126399e-01  it = 56      f_ev = 117     g_ev = 114     time = 0.65 s
+[245/864] LR_a9a_s3                        ggmm         converged  f =  4.1746462652e-01  it = 79      f_ev = 90      g_ev = 80      time = 0.46 s
+[246/864] LR_a9a_s3                        ggmm-k       converged  f =  4.1746462652e-01  it = 63      f_ev = 70      g_ev = 64      time = 0.37 s
+[247/864] LR_a9a_s3                        pgm          converged  f =  4.0038462563e-01  it = 40      f_ev = 51      g_ev = 41      time = 0.24 s
+[248/864] LR_cod-rna_s8                    p+m          converged  f =  5.1641126429e-01  it = 79      f_ev = 187     g_ev = 172     time = 1.54 s
+[249/864] LR_a9a_s3                        pgm-k        converged  f =  4.1746462651e-01  it = 25      f_ev = 30      g_ev = 26      time = 0.15 s
+[250/864] LR_a9a_s3                        p+           converged  f =  4.1746462651e-01  it = 25      f_ev = 61      g_ev = 55      time = 0.46 s
+[251/864] LR_a9a_s3                        p+m          converged  f =  4.1746462660e-01  it = 48      f_ev = 119     g_ev = 107     time = 0.60 s
+[252/864] LR_a9a_s4                        ggmm-k       converged  f =  3.7986975092e-01  it = 56      f_ev = 61      g_ev = 57      time = 0.32 s
+[253/864] LR_a9a_s4                        ggmm         converged  f =  3.7986975095e-01  it = 75      f_ev = 77      g_ev = 76      time = 0.60 s
+[254/864] LR_a9a_s4                        pgm          converged  f =  3.8897884451e-01  it = 35      f_ev = 36      g_ev = 36      time = 0.19 s
+[255/864] LR_a9a_s4                        pgm-k        converged  f =  3.8897884451e-01  it = 35      f_ev = 36      g_ev = 36      time = 0.28 s
+[256/864] LR_a9a_s4                        p+           converged  f =  4.1632769889e-01  it = 29      f_ev = 71      g_ev = 64      time = 0.36 s
+[257/864] LR_a9a_s5                        ggmm         converged  f =  3.7427025311e-01  it = 65      f_ev = 71      g_ev = 66      time = 0.37 s
+[258/864] LR_a9a_s4                        p+m          converged  f =  5.1116575861e-01  it = 39      f_ev = 125     g_ev = 101     time = 0.81 s
+[259/864] LR_a9a_s5                        ggmm-k       converged  f =  3.7427025329e-01  it = 59      f_ev = 69      g_ev = 60      time = 0.34 s
+[260/864] LR_a9a_s5                        pgm-k        converged  f =  3.7655310744e-01  it = 44      f_ev = 50      g_ev = 45      time = 0.25 s
+[261/864] LR_a9a_s5                        pgm          converged  f =  3.7384545896e-01  it = 63      f_ev = 82      g_ev = 64      time = 0.43 s
+[262/864] LR_a9a_s5                        p+           converged  f =  5.1000215315e-01  it = 21      f_ev = 48      g_ev = 44      time = 0.25 s
+[263/864] LR_a9a_s6                        ggmm         converged  f =  3.7083412533e-01  it = 71      f_ev = 73      g_ev = 72      time = 0.39 s
+[264/864] LR_a9a_s6                        ggmm-k       converged  f =  3.7083412533e-01  it = 71      f_ev = 73      g_ev = 72      time = 0.39 s
+[265/864] LR_a9a_s6                        pgm          converged  f =  3.7059211927e-01  it = 66      f_ev = 94      g_ev = 67      time = 0.41 s
+[266/864] LR_a9a_s5                        p+m          converged  f =  3.7968030000e-01  it = 98      f_ev = 248     g_ev = 221     time = 1.66 s
+[267/864] LR_a9a_s6                        pgm-k        converged  f =  3.7059211857e-01  it = 57      f_ev = 70      g_ev = 58      time = 0.33 s
+[268/864] LR_a9a_s6                        p+           converged  f =  4.1416386765e-01  it = 59      f_ev = 144     g_ev = 130     time = 1.01 s
+[269/864] LR_a9a_s6                        p+m          converged  f =  3.7601967898e-01  it = 104     f_ev = 268     g_ev = 237     time = 1.31 s
+[270/864] LR_a9a_s7                        ggmm         converged  f =  3.6595408844e-01  it = 79      f_ev = 80      g_ev = 80      time = 0.54 s
+[271/864] LR_a9a_s7                        ggmm-k       converged  f =  3.6595408844e-01  it = 79      f_ev = 80      g_ev = 80      time = 0.43 s
+[272/864] LR_a9a_s7                        pgm          converged  f =  3.6251121885e-01  it = 68      f_ev = 100     g_ev = 69      time = 0.51 s
+[273/864] LR_a9a_s7                        pgm-k        converged  f =  3.5794623272e-01  it = 68      f_ev = 104     g_ev = 69      time = 0.44 s
+[274/864] LR_a9a_s7                        p+           converged  f =  4.1262581420e-01  it = 56      f_ev = 130     g_ev = 120     time = 0.92 s
+[275/864] LR_a9a_s8                        ggmm         converged  f =  3.6130383464e-01  it = 70      f_ev = 73      g_ev = 71      time = 0.52 s
+[276/864] LR_a9a_s7                        p+m          converged  f =  3.7480397266e-01  it = 103     f_ev = 278     g_ev = 241     time = 1.35 s
+[277/864] LR_a9a_s8                        pgm          converged  f =  3.5794855109e-01  it = 67      f_ev = 111     g_ev = 68      time = 0.45 s
+[278/864] LR_a9a_s8                        ggmm-k       converged  f =  3.6109627231e-01  it = 71      f_ev = 75      g_ev = 72      time = 0.54 s
+[279/864] LR_a9a_s8                        pgm-k        converged  f =  3.5794855064e-01  it = 59      f_ev = 74      g_ev = 60      time = 0.35 s
+[280/864] LR_a9a_s8                        p+m          converged  f =  3.9871763532e-01  it = 77      f_ev = 206     g_ev = 179     time = 1.01 s
+[281/864] LR_phishing_s3                   ggmm         converged  f =  2.3465674086e-01  it = 50      f_ev = 53      g_ev = 51      time = 0.13 s
+[282/864] LR_phishing_s3                   ggmm-k       converged  f =  2.3465674044e-01  it = 56      f_ev = 59      g_ev = 57      time = 0.15 s
+[283/864] LR_phishing_s3                   pgm          converged  f =  2.4251074028e-01  it = 91      f_ev = 177     g_ev = 92      time = 0.31 s
+[284/864] LR_phishing_s3                   pgm-k        converged  f =  2.4251073945e-01  it = 32      f_ev = 42      g_ev = 33      time = 0.09 s
+[285/864] LR_a9a_s8                        p+           converged  f =  3.6582462793e-01  it = 129     f_ev = 302     g_ev = 279     time = 2.06 s
+[286/864] LR_phishing_s3                   p+           converged  f =  2.3465674026e-01  it = 20      f_ev = 88      g_ev = 65      time = 0.19 s
+[287/864] LR_phishing_s4                   ggmm         converged  f =  2.2325813809e-01  it = 43      f_ev = 59      g_ev = 44      time = 0.13 s
+[288/864] LR_phishing_s3                   p+m          converged  f =  2.4251074033e-01  it = 49      f_ev = 126     g_ev = 113     time = 0.40 s
+[289/864] LR_phishing_s4                   ggmm-k       converged  f =  2.2872582578e-01  it = 47      f_ev = 63      g_ev = 48      time = 0.14 s
+[290/864] LR_phishing_s4                   pgm-k        converged  f =  2.2638017737e-01  it = 54      f_ev = 69      g_ev = 55      time = 0.15 s
+[291/864] LR_phishing_s4                   p+           converged  f =  2.5098378874e-01  it = 14      f_ev = 28      g_ev = 29      time = 0.07 s
+[292/864] LR_phishing_s4                   p+m          converged  f =  2.5098378962e-01  it = 28      f_ev = 60      g_ev = 59      time = 0.15 s
+[293/864] LR_phishing_s5                   ggmm         converged  f =  2.2321699968e-01  it = 42      f_ev = 69      g_ev = 43      time = 0.14 s
+[294/864] LR_phishing_s5                   ggmm-k       converged  f =  2.1564046412e-01  it = 45      f_ev = 53      g_ev = 46      time = 0.12 s
+[295/864] LR_phishing_s5                   pgm          converged  f =  2.0681395663e-01  it = 99      f_ev = 184     g_ev = 100     time = 0.34 s
+[296/864] LR_phishing_s5                   pgm-k        converged  f =  2.1264081045e-01  it = 63      f_ev = 82      g_ev = 64      time = 0.18 s
+[297/864] LR_phishing_s5                   p+           converged  f =  2.4270132962e-01  it = 16      f_ev = 34      g_ev = 34      time = 0.09 s
+[298/864] LR_phishing_s5                   p+m          converged  f =  2.4270132965e-01  it = 29      f_ev = 60      g_ev = 60      time = 0.15 s
+[299/864] LR_phishing_s4                   pgm          converged  f =  2.2813293117e-01  it = 300     f_ev = 729     g_ev = 301     time = 1.65 s
+[300/864] LR_phishing_s6                   ggmm         converged  f =  1.9284976724e-01  it = 88      f_ev = 103     g_ev = 89      time = 0.24 s
+[301/864] LR_phishing_s6                   pgm          converged  f =  1.9485467229e-01  it = 93      f_ev = 186     g_ev = 94      time = 0.33 s
+[302/864] LR_phishing_s6                   ggmm-k       converged  f =  1.9284976729e-01  it = 112     f_ev = 122     g_ev = 113     time = 0.44 s
+[303/864] LR_phishing_s6                   pgm-k        converged  f =  1.9570765265e-01  it = 56      f_ev = 69      g_ev = 57      time = 0.16 s
+[304/864] LR_phishing_s6                   p+           converged  f =  1.9284976769e-01  it = 50      f_ev = 102     g_ev = 102     time = 0.36 s
+[305/864] LR_phishing_s6                   p+m          converged  f =  2.0211427343e-01  it = 96      f_ev = 242     g_ev = 218     time = 0.55 s
+[306/864] LR_phishing_s7                   ggmm         converged  f =  1.8939343927e-01  it = 88      f_ev = 104     g_ev = 89      time = 0.35 s
+[307/864] LR_phishing_s7                   ggmm-k       converged  f =  1.8939343942e-01  it = 92      f_ev = 113     g_ev = 93      time = 0.26 s
+[308/864] LR_phishing_s7                   pgm          converged  f =  1.8198370158e-01  it = 67      f_ev = 108     g_ev = 68      time = 0.31 s
+[309/864] LR_phishing_s7                   pgm-k        converged  f =  1.8198370125e-01  it = 46      f_ev = 57      g_ev = 47      time = 0.13 s
+[310/864] LR_phishing_s7                   p+m          converged  f =  1.8198370195e-01  it = 74      f_ev = 190     g_ev = 170     time = 0.43 s
+[311/864] LR_phishing_s7                   p+           converged  f =  1.9223155964e-01  it = 65      f_ev = 142     g_ev = 137     time = 0.50 s
+[312/864] LR_phishing_s8                   ggmm         converged  f =  1.7817955881e-01  it = 71      f_ev = 73      g_ev = 72      time = 0.18 s
+[313/864] LR_phishing_s8                   ggmm-k       converged  f =  1.7817955881e-01  it = 71      f_ev = 73      g_ev = 72      time = 0.27 s
+[314/864] LR_phishing_s8                   pgm          converged  f =  1.7531315983e-01  it = 92      f_ev = 159     g_ev = 93      time = 0.30 s
+[315/864] LR_phishing_s8                   pgm-k        converged  f =  1.7531315940e-01  it = 79      f_ev = 90      g_ev = 80      time = 0.31 s
+[316/864] LR_phishing_s8                   p+           converged  f =  1.7648413634e-01  it = 180     f_ev = 445     g_ev = 403     time = 1.02 s
+[317/864] LR_duke_s3                       ggmm         converged  f =  3.1875452608e-01  it = 63      f_ev = 80      g_ev = 64      time = 0.16 s
+[318/864] LR_duke_s3                       ggmm-k       converged  f =  2.3293374242e-01  it = 54      f_ev = 70      g_ev = 55      time = 0.14 s
+[319/864] LR_duke_s3                       pgm          converged  f =  1.9752367150e-01  it = 145     f_ev = 295     g_ev = 146     time = 0.43 s
+[320/864] LR_duke_s3                       pgm-k        converged  f =  2.6680985862e-01  it = 35      f_ev = 49      g_ev = 36      time = 0.09 s
+[321/864] LR_duke_s3                       p+           converged  f =  3.1542254346e-01  it = 11      f_ev = 22      g_ev = 23      time = 0.05 s
+[322/864] LR_duke_s3                       p+m          converged  f =  3.1542254350e-01  it = 24      f_ev = 64      g_ev = 57      time = 0.13 s
+[323/864] LR_duke_s4                       ggmm         converged  f =  1.0423901343e-05  it = 51      f_ev = 62      g_ev = 52      time = 0.13 s
+[324/864] LR_duke_s4                       ggmm-k       converged  f =  6.4667352713e-06  it = 75      f_ev = 81      g_ev = 76      time = 0.18 s
+[325/864] LR_duke_s4                       pgm          converged  f =  1.4498859748e-01  it = 142     f_ev = 603     g_ev = 143     time = 0.67 s
+[326/864] LR_phishing_s8                   p+m          converged  f =  1.9160213336e-01  it = 391     f_ev = 1065    g_ev = 924     time = 3.48 s
+[327/864] LR_duke_s4                       p+           converged  f =  9.3545453801e-02  it = 31      f_ev = 77      g_ev = 70      time = 0.20 s
+[328/864] LR_duke_s4                       p+m          converged  f =  1.7224894501e-01  it = 80      f_ev = 213     g_ev = 187     time = 0.55 s
+[329/864] LR_w8a_s8                        pgm          converged  f =  2.6518323576e-01  it = 4555    f_ev = 53478   g_ev = 4556    time = 158.24 s
+[330/864] LR_duke_s4                       pgm-k        converged  f =  8.7360410154e-05  it = 521     f_ev = 1014    g_ev = 522     time = 1.55 s
+[331/864] LR_duke_s5                       ggmm-k       converged  f =  5.1840538704e-05  it = 118     f_ev = 142     g_ev = 119     time = 0.31 s
+[332/864] LR_duke_s5                       pgm-k        converged  f =  2.7277691566e-05  it = 161     f_ev = 293     g_ev = 162     time = 0.48 s
+[333/864] LR_duke_s5                       ggmm         converged  f =  1.9785045379e-05  it = 300     f_ev = 358     g_ev = 301     time = 0.97 s
+[334/864] LR_duke_s5                       p+           converged  f =  1.5494329375e-01  it = 44      f_ev = 95      g_ev = 92      time = 0.21 s
+[335/864] LR_duke_s5                       pgm          converged  f =  4.0071104272e-05  it = 312     f_ev = 685     g_ev = 313     time = 0.99 s
+[336/864] LR_duke_s6                       ggmm         converged  f =  1.2307805583e-07  it = 51      f_ev = 55      g_ev = 52      time = 0.13 s
+[337/864] LR_duke_s6                       ggmm-k       converged  f =  3.1197643022e-07  it = 46      f_ev = 49      g_ev = 47      time = 0.11 s
+[338/864] LR_duke_s6                       pgm-k        converged  f =  1.8156129927e-05  it = 123     f_ev = 192     g_ev = 124     time = 0.34 s
+[339/864] LR_duke_s6                       pgm          converged  f =  2.1630931161e-05  it = 161     f_ev = 275     g_ev = 162     time = 0.45 s
+[340/864] LR_duke_s5                       p+m          converged  f =  1.5494329286e-01  it = 108     f_ev = 285     g_ev = 251     time = 0.71 s
+[341/864] LR_duke_s7                       ggmm         converged  f =  4.9044385800e-06  it = 23      f_ev = 25      g_ev = 24      time = 0.07 s
+[342/864] LR_duke_s7                       ggmm-k       converged  f =  3.2234250777e-06  it = 29      f_ev = 31      g_ev = 30      time = 0.09 s
+[343/864] LR_duke_s6                       p+           converged  f =  2.1941918780e-01  it = 48      f_ev = 109     g_ev = 103     time = 0.24 s
+[344/864] LR_duke_s7                       pgm          converged  f =  7.0329850625e-06  it = 48      f_ev = 52      g_ev = 49      time = 0.14 s
+[345/864] LR_duke_s7                       pgm-k        converged  f =  1.9083984315e-05  it = 73      f_ev = 120     g_ev = 74      time = 0.21 s
+[346/864] LR_duke_s7                       p+           converged  f =  7.9950233106e-02  it = 79      f_ev = 175     g_ev = 167     time = 0.50 s
+[347/864] LR_duke_s8                       ggmm         converged  f =  2.7943377947e-06  it = 56      f_ev = 60      g_ev = 57      time = 0.17 s
+[348/864] LR_duke_s8                       ggmm-k       converged  f =  2.6807334774e-06  it = 48      f_ev = 52      g_ev = 49      time = 0.16 s
+[349/864] LR_duke_s8                       pgm          converged  f =  5.2201462699e-06  it = 61      f_ev = 69      g_ev = 62      time = 0.18 s
+[350/864] LR_w8a_s5                        pgm          converged  f =  3.0155431195e-01  it = 5592    f_ev = 66972   g_ev = 5593    time = 235.82 s
+[351/864] LR_duke_s8                       p+           converged  f =  1.3464708309e-06  it = 29      f_ev = 98      g_ev = 78      time = 0.20 s
+[352/864] LR_duke_s8                       pgm-k        converged  f =  3.9638380329e-06  it = 83      f_ev = 142     g_ev = 84      time = 0.31 s
+[353/864] LR_duke_s8                       p+m          converged  f =  9.9190484898e-07  it = 16      f_ev = 86      g_ev = 59      time = 0.16 s
+[354/864] LR_duke_s7                       p+m          converged  f =  1.5756798627e-06  it = 198     f_ev = 759     g_ev = 578     time = 1.39 s
+[355/864] LR_leu_s3                        ggmm         converged  f =  9.6658709250e-02  it = 89      f_ev = 136     g_ev = 90      time = 0.29 s
+[356/864] LR_leu_s3                        ggmm-k       converged  f =  9.6658711557e-02  it = 90      f_ev = 139     g_ev = 91      time = 0.31 s
+[357/864] LR_leu_s3                        pgm-k        converged  f =  1.0537425559e-01  it = 47      f_ev = 71      g_ev = 48      time = 0.14 s
+[358/864] LR_leu_s3                        p+           converged  f =  2.9612496510e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.07 s
+[359/864] LR_leu_s4                        ggmm         converged  f =  1.2220336721e-06  it = 31      f_ev = 32      g_ev = 32      time = 0.09 s
+[360/864] LR_leu_s4                        ggmm-k       converged  f =  1.2220336721e-06  it = 31      f_ev = 32      g_ev = 32      time = 0.09 s
+[361/864] LR_duke_s6                       p+m          converged  f =  1.4444680177e-05  it = 395     f_ev = 1213    g_ev = 1002    time = 2.36 s
+[362/864] LR_leu_s4                        pgm          converged  f =  1.1338913207e-05  it = 58      f_ev = 64      g_ev = 59      time = 0.16 s
+[363/864] LR_leu_s4                        pgm-k        converged  f =  1.8395611896e-05  it = 86      f_ev = 116     g_ev = 87      time = 0.19 s
+[364/864] LR_leu_s3                        p+m          converged  f =  1.0537425412e-01  it = 96      f_ev = 283     g_ev = 237     time = 0.50 s
+[365/864] LR_leu_s3                        pgm          converged  f =  6.4960694595e-05  it = 306     f_ev = 655     g_ev = 307     time = 0.82 s
+[366/864] LR_leu_s5                        ggmm-k       converged  f =  1.2245623839e-06  it = 24      f_ev = 27      g_ev = 25      time = 0.05 s
+[367/864] LR_leu_s5                        ggmm         converged  f =  1.4125247205e-06  it = 29      f_ev = 35      g_ev = 30      time = 0.07 s
+[368/864] LR_leu_s5                        pgm          converged  f =  1.2044739808e-05  it = 63      f_ev = 80      g_ev = 64      time = 0.13 s
+[369/864] LR_leu_s5                        pgm-k        converged  f =  1.3187973811e-05  it = 66      f_ev = 89      g_ev = 67      time = 0.16 s
+[370/864] LR_leu_s4                        p+           converged  f =  9.4815302194e-02  it = 68      f_ev = 157     g_ev = 146     time = 0.40 s
+[371/864] LR_leu_s6                        ggmm         converged  f =  5.3564666198e-07  it = 30      f_ev = 33      g_ev = 31      time = 0.08 s
+[372/864] LR_leu_s6                        ggmm-k       converged  f =  1.9588735280e-06  it = 27      f_ev = 30      g_ev = 28      time = 0.07 s
+[373/864] LR_leu_s5                        p+           converged  f =  6.7530185066e-06  it = 46      f_ev = 151     g_ev = 121     time = 0.27 s
+[374/864] LR_leu_s6                        pgm          converged  f =  1.0704760600e-05  it = 33      f_ev = 37      g_ev = 34      time = 0.07 s
+[375/864] LR_leu_s4                        p+m          converged  f =  1.0128615799e-01  it = 122     f_ev = 373     g_ev = 308     time = 0.62 s
+[376/864] LR_leu_s6                        pgm-k        converged  f =  7.8898996842e-06  it = 40      f_ev = 45      g_ev = 41      time = 0.08 s
+[377/864] LR_leu_s7                        ggmm         converged  f =  5.9282080149e-06  it = 27      f_ev = 29      g_ev = 28      time = 0.06 s
+[378/864] LR_leu_s6                        p+           converged  f =  4.1922532962e-06  it = 34      f_ev = 76      g_ev = 71      time = 0.15 s
+[379/864] LR_leu_s7                        ggmm-k       converged  f =  8.6430547397e-06  it = 25      f_ev = 27      g_ev = 26      time = 0.05 s
+[380/864] LR_leu_s7                        pgm-k        converged  f =  7.5604434108e-06  it = 35      f_ev = 38      g_ev = 36      time = 0.07 s
+[381/864] LR_leu_s7                        pgm          converged  f =  6.0893849427e-06  it = 37      f_ev = 43      g_ev = 38      time = 0.09 s
+[382/864] LR_leu_s7                        p+           converged  f =  1.1000635528e-05  it = 32      f_ev = 84      g_ev = 73      time = 0.15 s
+[383/864] LR_leu_s8                        ggmm         converged  f =  3.6849966671e-06  it = 24      f_ev = 25      g_ev = 25      time = 0.05 s
+[384/864] LR_leu_s8                        ggmm-k       converged  f =  3.6849966671e-06  it = 24      f_ev = 25      g_ev = 25      time = 0.05 s
+[385/864] LR_leu_s8                        pgm          converged  f =  4.8931233241e-06  it = 28      f_ev = 31      g_ev = 29      time = 0.06 s
+[386/864] LR_leu_s8                        pgm-k        converged  f =  7.0518230691e-06  it = 39      f_ev = 42      g_ev = 40      time = 0.08 s
+[387/864] LR_leu_s8                        p+           converged  f =  3.3813560203e-06  it = 49      f_ev = 118     g_ev = 107     time = 0.21 s
+[388/864] LR_leu_s6                        p+m          converged  f =  5.9835063927e-07  it = 224     f_ev = 812     g_ev = 629     time = 1.29 s
+[389/864] LR_leu_s7                        p+m          converged  f =  1.7466105125e-06  it = 143     f_ev = 532     g_ev = 408     time = 1.12 s
+[390/864] LR_mushrooms_s3                  ggmm         converged  f =  1.8665437934e-01  it = 45      f_ev = 55      g_ev = 46      time = 0.07 s
+[391/864] LR_mushrooms_s3                  ggmm-k       converged  f =  1.8665437931e-01  it = 23      f_ev = 28      g_ev = 24      time = 0.06 s
+[392/864] LR_leu_s5                        p+m          converged  f =  7.0006511142e-08  it = 239     f_ev = 1081    g_ev = 779     time = 1.72 s
+[393/864] LR_mushrooms_s3                  p+           converged  f =  4.2805026505e-01  it = 12      f_ev = 29      g_ev = 27      time = 0.05 s
+[394/864] LR_mushrooms_s3                  p+m          converged  f =  2.3512218197e-01  it = 53      f_ev = 137     g_ev = 122     time = 0.19 s
+[395/864] LR_mushrooms_s4                  ggmm         converged  f =  1.2797683398e-01  it = 66      f_ev = 95      g_ev = 67      time = 0.12 s
+[396/864] LR_mushrooms_s4                  ggmm-k       converged  f =  1.3196638202e-01  it = 61      f_ev = 70      g_ev = 62      time = 0.10 s
+[397/864] LR_leu_s8                        p+m          converged  f =  7.0643198724e-07  it = 404     f_ev = 1718    g_ev = 1262    time = 2.58 s
+[398/864] LR_mushrooms_s3                  pgm-k        converged  f =  1.3989515423e-01  it = 1712    f_ev = 6063    g_ev = 1713    time = 5.01 s
+[399/864] LR_mushrooms_s4                  p+           converged  f =  1.3025616902e-01  it = 63      f_ev = 153     g_ev = 140     time = 0.20 s
+[400/864] LR_mushrooms_s4                  pgm-k        converged  f =  1.1862044652e-01  it = 1809    f_ev = 5164    g_ev = 1810    time = 4.28 s
+[401/864] LR_mushrooms_s4                  p+m          converged  f =  1.1309719823e-01  it = 279     f_ev = 923     g_ev = 741     time = 1.11 s
+[402/864] LR_mushrooms_s5                  ggmm         converged  f =  6.0650020898e-02  it = 121     f_ev = 139     g_ev = 122     time = 0.18 s
+[403/864] LR_mushrooms_s5                  ggmm-k       converged  f =  6.0650020898e-02  it = 121     f_ev = 149     g_ev = 122     time = 0.19 s
+[404/864] LR_w8a_s4                        pgm          converged  f =  3.2422707435e-01  it = 7194    f_ev = 89188   g_ev = 7195    time = 260.42 s
+[405/864] LR_mushrooms_s5                  p+           converged  f =  1.1939262670e-01  it = 86      f_ev = 205     g_ev = 189     time = 0.26 s
+[406/864] LR_mushrooms_s5                  p+m          converged  f =  1.1939262696e-01  it = 436     f_ev = 1729    g_ev = 1301    time = 1.87 s
+[407/864] LR_mushrooms_s6                  ggmm         converged  f =  4.3751182672e-02  it = 438     f_ev = 561     g_ev = 439     time = 0.65 s
+[408/864] LR_mushrooms_s6                  ggmm-k       converged  f =  4.3750971412e-02  it = 185     f_ev = 247     g_ev = 186     time = 0.28 s
+[409/864] LR_mushrooms_s5                  pgm-k        converged  f =  6.0656076349e-02  it = 1678    f_ev = 4959    g_ev = 1679    time = 4.10 s
+[410/864] LR_mushrooms_s6                  pgm-k        converged  f =  3.2645755992e-02  it = 559     f_ev = 2274    g_ev = 560     time = 1.79 s
+[411/864] LR_mushrooms_s6                  p+           converged  f =  1.0745642544e-01  it = 145     f_ev = 344     g_ev = 317     time = 0.46 s
+[412/864] LR_mushrooms_s6                  p+m          converged  f =  9.9051380751e-02  it = 715     f_ev = 2562    g_ev = 1996    time = 2.98 s
+[413/864] LR_mushrooms_s7                  ggmm         converged  f =  3.5560538533e-02  it = 244     f_ev = 276     g_ev = 245     time = 0.37 s
+[414/864] LR_mushrooms_s7                  ggmm-k       converged  f =  3.5558661662e-02  it = 136     f_ev = 177     g_ev = 137     time = 0.22 s
+[415/864] LR_mushrooms_s7                  pgm          converged  f =  4.1568537322e-03  it = 472     f_ev = 1273    g_ev = 473     time = 1.11 s
+[416/864] LR_mushrooms_s4                  pgm          converged  f =  1.1862044744e-01  it = 5949    f_ev = 23247   g_ev = 5950    time = 19.04 s
+[417/864] LR_mushrooms_s7                  p+           converged  f =  9.6477806963e-02  it = 119     f_ev = 310     g_ev = 274     time = 0.38 s
+[418/864] LR_mushrooms_s7                  pgm-k        converged  f =  3.0544807009e-02  it = 1480    f_ev = 3776    g_ev = 1481    time = 3.31 s
+[419/864] LR_mushrooms_s6                  pgm          converged  f =  8.8477449137e-02  it = 3558    f_ev = 13519   g_ev = 3559    time = 10.71 s
+[420/864] LR_mushrooms_s8                  ggmm         converged  f =  4.7122288583e-02  it = 353     f_ev = 374     g_ev = 354     time = 0.51 s
+[421/864] LR_mushrooms_s8                  pgm          converged  f =  2.4419211304e-05  it = 151     f_ev = 220     g_ev = 152     time = 0.24 s
+[422/864] LR_mushrooms_s8                  ggmm-k       converged  f =  4.7122288583e-02  it = 353     f_ev = 374     g_ev = 354     time = 0.48 s
+[423/864] LR_mushrooms_s8                  p+           converged  f =  1.0676970099e-01  it = 125     f_ev = 310     g_ev = 280     time = 0.37 s
+[424/864] LR_mushrooms_s7                  p+m          converged  f =  9.6477787585e-02  it = 820     f_ev = 2832    g_ev = 2236    time = 3.22 s
+[425/864] LR_mushrooms_s8                  p+m          converged  f =  9.5635116652e-02  it = 328     f_ev = 1002    g_ev = 829     time = 1.10 s
+[426/864] LR_colon-cancer_s3               ggmm         converged  f =  2.1555888655e-01  it = 42      f_ev = 59      g_ev = 43      time = 0.06 s
+[427/864] LR_colon-cancer_s3               ggmm-k       converged  f =  2.1555888681e-01  it = 24      f_ev = 29      g_ev = 25      time = 0.03 s
+[428/864] LR_colon-cancer_s3               pgm-k        converged  f =  1.4464642156e-01  it = 72      f_ev = 115     g_ev = 73      time = 0.09 s
+[429/864] LR_colon-cancer_s3               pgm          converged  f =  1.5550474060e-01  it = 91      f_ev = 163     g_ev = 92      time = 0.12 s
+[430/864] LR_colon-cancer_s3               p+           converged  f =  2.5826533387e-01  it = 11      f_ev = 23      g_ev = 23      time = 0.02 s
+[431/864] LR_colon-cancer_s3               p+m          converged  f =  2.5826533387e-01  it = 20      f_ev = 47      g_ev = 44      time = 0.05 s
+[432/864] LR_colon-cancer_s4               ggmm         converged  f =  2.9949787418e-05  it = 63      f_ev = 93      g_ev = 64      time = 0.08 s
+[433/864] LR_colon-cancer_s4               ggmm-k       converged  f =  1.5212025524e-01  it = 38      f_ev = 49      g_ev = 39      time = 0.05 s
+[434/864] LR_mushrooms_s8                  pgm-k        converged  f =  1.3008119549e-02  it = 674     f_ev = 1675    g_ev = 675     time = 1.89 s
+[435/864] LR_colon-cancer_s4               p+           converged  f =  2.3161444451e-01  it = 10      f_ev = 21      g_ev = 21      time = 0.03 s
+[436/864] LR_colon-cancer_s4               pgm-k        converged  f =  1.0847770767e-01  it = 117     f_ev = 238     g_ev = 118     time = 0.31 s
+[437/864] LR_colon-cancer_s4               p+m          converged  f =  2.3161444455e-01  it = 22      f_ev = 47      g_ev = 46      time = 0.06 s
+[438/864] LR_colon-cancer_s5               ggmm         converged  f =  1.2628046663e-01  it = 33      f_ev = 42      g_ev = 34      time = 0.06 s
+[439/864] LR_colon-cancer_s5               ggmm-k       converged  f =  1.2628046673e-01  it = 38      f_ev = 49      g_ev = 39      time = 0.06 s
+[440/864] LR_colon-cancer_s5               pgm-k        converged  f =  1.2628046756e-01  it = 35      f_ev = 50      g_ev = 36      time = 0.05 s
+[441/864] LR_colon-cancer_s5               p+           converged  f =  1.5107972997e-01  it = 39      f_ev = 98      g_ev = 88      time = 0.12 s
+[442/864] LR_colon-cancer_s4               pgm          converged  f =  1.4520188144e-01  it = 246     f_ev = 1333    g_ev = 247     time = 0.75 s
+[443/864] LR_colon-cancer_s6               ggmm         converged  f =  1.1130048027e-05  it = 43      f_ev = 44      g_ev = 44      time = 0.05 s
+[444/864] LR_colon-cancer_s6               ggmm-k       converged  f =  1.1130048027e-05  it = 43      f_ev = 44      g_ev = 44      time = 0.05 s
+[445/864] LR_colon-cancer_s6               pgm          converged  f =  3.2942129371e-05  it = 202     f_ev = 297     g_ev = 203     time = 0.24 s
+[446/864] LR_colon-cancer_s5               p+m          converged  f =  9.0990975997e-02  it = 254     f_ev = 820     g_ev = 664     time = 0.92 s
+[447/864] LR_colon-cancer_s6               p+           converged  f =  1.4903087952e-01  it = 55      f_ev = 134     g_ev = 122     time = 0.17 s
+[448/864] LR_colon-cancer_s6               p+m          converged  f =  1.4903088067e-01  it = 104     f_ev = 288     g_ev = 248     time = 0.27 s
+[449/864] LR_colon-cancer_s7               ggmm         converged  f =  4.8511474585e-06  it = 30      f_ev = 31      g_ev = 31      time = 0.03 s
+[450/864] LR_colon-cancer_s7               ggmm-k       converged  f =  4.8511474585e-06  it = 30      f_ev = 31      g_ev = 31      time = 0.03 s
+[451/864] LR_colon-cancer_s7               pgm          converged  f =  3.8885369606e-05  it = 186     f_ev = 366     g_ev = 187     time = 0.31 s
+[452/864] LR_colon-cancer_s7               pgm-k        converged  f =  2.9933951007e-05  it = 148     f_ev = 201     g_ev = 149     time = 0.22 s
+[453/864] LR_colon-cancer_s7               p+           converged  f =  1.2328617228e-01  it = 67      f_ev = 174     g_ev = 154     time = 0.22 s
+[454/864] LR_colon-cancer_s7               p+m          converged  f =  6.9594005983e-02  it = 1526    f_ev = 5316    g_ev = 4184    time = 5.18 s
+[455/864] LR_colon-cancer_s8               ggmm         converged  f =  1.7333954548e-06  it = 50      f_ev = 53      g_ev = 51      time = 0.08 s
+[456/864] LR_colon-cancer_s8               ggmm-k       converged  f =  1.1500124607e-05  it = 35      f_ev = 38      g_ev = 36      time = 0.05 s
+[457/864] LR_colon-cancer_s8               pgm          converged  f =  9.7408509741e-06  it = 101     f_ev = 124     g_ev = 102     time = 0.14 s
+[458/864] LR_colon-cancer_s8               pgm-k        converged  f =  1.0487360749e-05  it = 55      f_ev = 65      g_ev = 56      time = 0.08 s
+[459/864] LR_colon-cancer_s8               p+           converged  f =  6.6540110100e-06  it = 109     f_ev = 272     g_ev = 245     time = 0.33 s
+[460/864] LR_colon-cancer_s8               p+m          converged  f =  5.1515536392e-04  it = 181     f_ev = 920     g_ev = 641     time = 0.83 s
+[461/864] LR_splice_s3                     ggmm         converged  f =  5.6134070217e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.01 s
+[462/864] LR_splice_s3                     ggmm-k       converged  f =  5.6134070217e-01  it = 10      f_ev = 11      g_ev = 11      time = 0.01 s
+[463/864] LR_splice_s3                     pgm          converged  f =  5.6134070217e-01  it = 13      f_ev = 14      g_ev = 14      time = 0.01 s
+[464/864] LR_splice_s3                     pgm-k        converged  f =  5.6134070217e-01  it = 13      f_ev = 14      g_ev = 14      time = 0.01 s
+[465/864] LR_splice_s3                     p+           converged  f =  5.6134070217e-01  it = 7       f_ev = 16      g_ev = 15      time = 0.01 s
+[466/864] LR_splice_s3                     p+m          converged  f =  5.6134070216e-01  it = 9       f_ev = 20      g_ev = 19      time = 0.01 s
+[467/864] LR_splice_s4                     ggmm         converged  f =  5.5074976619e-01  it = 11      f_ev = 12      g_ev = 12      time = 0.01 s
+[468/864] LR_splice_s4                     ggmm-k       converged  f =  5.5074976619e-01  it = 11      f_ev = 12      g_ev = 12      time = 0.01 s
+[469/864] LR_splice_s4                     pgm          converged  f =  5.5074976618e-01  it = 36      f_ev = 47      g_ev = 37      time = 0.04 s
+[470/864] LR_splice_s4                     pgm-k        converged  f =  5.5074976618e-01  it = 30      f_ev = 34      g_ev = 31      time = 0.03 s
+[471/864] LR_splice_s4                     p+           converged  f =  5.5621129365e-01  it = 8       f_ev = 18      g_ev = 17      time = 0.02 s
+[472/864] LR_splice_s4                     p+m          converged  f =  5.5621129366e-01  it = 9       f_ev = 20      g_ev = 19      time = 0.02 s
+[473/864] LR_splice_s5                     ggmm         converged  f =  5.4410247777e-01  it = 17      f_ev = 18      g_ev = 18      time = 0.02 s
+[474/864] LR_splice_s5                     ggmm-k       converged  f =  5.4410247777e-01  it = 17      f_ev = 18      g_ev = 18      time = 0.02 s
+[475/864] LR_splice_s5                     pgm          converged  f =  5.4410247777e-01  it = 21      f_ev = 30      g_ev = 22      time = 0.02 s
+[476/864] LR_splice_s5                     pgm-k        converged  f =  5.4410247776e-01  it = 17      f_ev = 21      g_ev = 18      time = 0.02 s
+[477/864] LR_splice_s5                     p+           converged  f =  5.4764493257e-01  it = 8       f_ev = 18      g_ev = 17      time = 0.02 s
+[478/864] LR_splice_s5                     p+m          converged  f =  5.4764493257e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.02 s
+[479/864] LR_splice_s6                     ggmm         converged  f =  5.3730969986e-01  it = 14      f_ev = 15      g_ev = 15      time = 0.02 s
+[480/864] LR_splice_s6                     ggmm-k       converged  f =  5.3730969986e-01  it = 14      f_ev = 15      g_ev = 15      time = 0.02 s
+[481/864] LR_splice_s6                     pgm          converged  f =  5.3730969986e-01  it = 16      f_ev = 17      g_ev = 17      time = 0.02 s
+[482/864] LR_splice_s6                     pgm-k        converged  f =  5.3730969986e-01  it = 16      f_ev = 17      g_ev = 17      time = 0.02 s
+[483/864] LR_splice_s6                     p+           converged  f =  5.4435224244e-01  it = 10      f_ev = 23      g_ev = 21      time = 0.02 s
+[484/864] LR_splice_s6                     p+m          converged  f =  5.4435224244e-01  it = 11      f_ev = 25      g_ev = 23      time = 0.02 s
+[485/864] LR_splice_s7                     ggmm         converged  f =  5.3399570121e-01  it = 13      f_ev = 14      g_ev = 14      time = 0.01 s
+[486/864] LR_splice_s7                     ggmm-k       converged  f =  5.3399570121e-01  it = 13      f_ev = 14      g_ev = 14      time = 0.02 s
+[487/864] LR_splice_s7                     pgm          converged  f =  5.3331575372e-01  it = 22      f_ev = 23      g_ev = 23      time = 0.02 s
+[488/864] LR_splice_s7                     pgm-k        converged  f =  5.3331575372e-01  it = 22      f_ev = 23      g_ev = 23      time = 0.02 s
+[489/864] LR_splice_s7                     p+           converged  f =  5.4182749727e-01  it = 10      f_ev = 23      g_ev = 21      time = 0.01 s
+[490/864] LR_splice_s7                     p+m          converged  f =  5.4182749729e-01  it = 10      f_ev = 23      g_ev = 21      time = 0.01 s
+[491/864] LR_splice_s8                     ggmm         converged  f =  5.3023955577e-01  it = 13      f_ev = 14      g_ev = 14      time = 0.01 s
+[492/864] LR_splice_s8                     ggmm-k       converged  f =  5.3023955577e-01  it = 13      f_ev = 14      g_ev = 14      time = 0.01 s
+[493/864] LR_splice_s8                     pgm          converged  f =  5.3005768201e-01  it = 21      f_ev = 28      g_ev = 22      time = 0.02 s
+[494/864] LR_splice_s8                     pgm-k        converged  f =  5.3005768201e-01  it = 34      f_ev = 41      g_ev = 35      time = 0.03 s
+[495/864] LR_splice_s8                     p+           converged  f =  5.3146033129e-01  it = 10      f_ev = 23      g_ev = 21      time = 0.01 s
+[496/864] LR_splice_s8                     p+m          converged  f =  5.3146033131e-01  it = 11      f_ev = 25      g_ev = 23      time = 0.02 s
+[497/864] LR_colon-cancer_s5               pgm          converged  f =  5.6993271245e-04  it = 6077    f_ev = 11325   g_ev = 6078    time = 9.94 s
+[498/864] LR_w1a_s3                        ggmm-k       converged  f =  3.6231585392e-01  it = 35      f_ev = 46      g_ev = 36      time = 0.03 s
+[499/864] LR_w1a_s3                        pgm          converged  f =  3.6231585402e-01  it = 47      f_ev = 111     g_ev = 48      time = 0.04 s
+[500/864] LR_w1a_s3                        ggmm         converged  f =  3.6377349522e-01  it = 169     f_ev = 725     g_ev = 170     time = 0.23 s
+[501/864] LR_w1a_s3                        p+           converged  f =  3.6231585385e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.01 s
+[502/864] LR_w1a_s3                        p+m          converged  f =  3.6231585393e-01  it = 11      f_ev = 24      g_ev = 23      time = 0.01 s
+[503/864] LR_w1a_s4                        ggmm         converged  f =  3.2537868605e-01  it = 194     f_ev = 519     g_ev = 195     time = 0.20 s
+[504/864] LR_w1a_s4                        ggmm-k       converged  f =  3.4314305031e-01  it = 17      f_ev = 23      g_ev = 18      time = 0.01 s
+[505/864] LR_w1a_s3                        pgm-k        converged  f =  3.6377349623e-01  it = 1318    f_ev = 8822    g_ev = 1319    time = 2.49 s
+[506/864] LR_w1a_s4                        pgm-k        converged  f =  3.4458578241e-01  it = 38      f_ev = 73      g_ev = 39      time = 0.03 s
+[507/864] LR_w1a_s4                        p+           converged  f =  3.4458578228e-01  it = 11      f_ev = 25      g_ev = 23      time = 0.01 s
+[508/864] LR_w1a_s4                        p+m          converged  f =  3.4458578229e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.01 s
+[509/864] LR_w1a_s5                        ggmm         converged  f =  3.0620571149e-01  it = 234     f_ev = 537     g_ev = 235     time = 0.22 s
+[510/864] LR_w1a_s5                        ggmm-k       converged  f =  3.0620547563e-01  it = 80      f_ev = 140     g_ev = 81      time = 0.07 s
+[511/864] LR_w8a_s7                        pgm          converged  f =  2.8344477221e-01  it = 5491    f_ev = 66165   g_ev = 5492    time = 235.16 s
+[512/864] LR_w1a_s5                        pgm-k        converged  f =  3.3513871092e-01  it = 23      f_ev = 34      g_ev = 24      time = 0.02 s
+[513/864] LR_w1a_s5                        p+           converged  f =  3.3513871060e-01  it = 11      f_ev = 25      g_ev = 23      time = 0.01 s
+[514/864] LR_w1a_s5                        p+m          converged  f =  3.3513871077e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.01 s
+[515/864] LR_w1a_s6                        ggmm         converged  f =  2.9389326415e-01  it = 259     f_ev = 637     g_ev = 260     time = 0.25 s
+[516/864] LR_w1a_s6                        ggmm-k       converged  f =  2.9389238393e-01  it = 47      f_ev = 127     g_ev = 48      time = 0.05 s
+[517/864] LR_w1a_s6                        pgm          converged  f =  2.9025781757e-01  it = 6066    f_ev = 73535   g_ev = 6067    time = 17.59 s
+[518/864] LR_w1a_s6                        pgm-k        converged  f =  2.9141322706e-01  it = 949     f_ev = 5620    g_ev = 950     time = 1.51 s
+[519/864] LR_w1a_s6                        p+           converged  f =  3.2373182628e-01  it = 11      f_ev = 25      g_ev = 23      time = 0.01 s
+[520/864] LR_w1a_s6                        p+m          converged  f =  3.2373182633e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.02 s
+[521/864] LR_w1a_s7                        ggmm         converged  f =  2.7628793200e-01  it = 331     f_ev = 865     g_ev = 332     time = 0.34 s
+[522/864] LR_w1a_s4                        pgm          converged  f =  3.2537949227e-01  it = 6838    f_ev = 84570   g_ev = 6839    time = 25.22 s
+[523/864] LR_w1a_s7                        ggmm-k       converged  f =  2.7841475789e-01  it = 105     f_ev = 350     g_ev = 106     time = 0.12 s
+[524/864] LR_w1a_s7                        pgm-k        converged  f =  2.7572419960e-01  it = 1003    f_ev = 6320    g_ev = 1004    time = 1.71 s
+[525/864] LR_w1a_s7                        p+           converged  f =  3.1750480662e-01  it = 12      f_ev = 27      g_ev = 25      time = 0.01 s
+[526/864] LR_w1a_s7                        p+m          converged  f =  3.1750480645e-01  it = 15      f_ev = 33      g_ev = 31      time = 0.02 s
+[527/864] LR_w1a_s8                        ggmm         converged  f =  2.6284103768e-01  it = 301     f_ev = 787     g_ev = 302     time = 0.30 s
+[528/864] LR_w1a_s8                        ggmm-k       converged  f =  2.6284024703e-01  it = 87      f_ev = 158     g_ev = 88      time = 0.07 s
+[529/864] LR_w1a_s5                        pgm          converged  f =  3.1306839534e-01  it = 6309    f_ev = 80005   g_ev = 6310    time = 25.42 s
+[530/864] LR_w1a_s8                        pgm-k        converged  f =  2.6378482050e-01  it = 866     f_ev = 4470    g_ev = 867     time = 1.24 s
+[531/864] LR_w1a_s8                        p+           converged  f =  3.0928250683e-01  it = 13      f_ev = 29      g_ev = 27      time = 0.02 s
+[532/864] LR_w1a_s8                        p+m          converged  f =  3.0928250708e-01  it = 15      f_ev = 33      g_ev = 31      time = 0.02 s
+[533/864] LR_svmguide3_s3                  ggmm         converged  f =  5.0470524605e-01  it = 120     f_ev = 145     g_ev = 121     time = 0.06 s
+[534/864] LR_svmguide3_s3                  ggmm-k       converged  f =  5.0003850414e-01  it = 49      f_ev = 62      g_ev = 50      time = 0.03 s
+[535/864] LR_svmguide3_s3                  pgm          converged  f =  5.0003850421e-01  it = 92      f_ev = 163     g_ev = 93      time = 0.05 s
+[536/864] LR_svmguide3_s3                  pgm-k        converged  f =  4.8779158154e-01  it = 45      f_ev = 63      g_ev = 46      time = 0.02 s
+[537/864] LR_svmguide3_s3                  p+           converged  f =  5.2106621624e-01  it = 29      f_ev = 83      g_ev = 71      time = 0.03 s
+[538/864] LR_svmguide3_s3                  p+m          converged  f =  5.0235520495e-01  it = 78      f_ev = 207     g_ev = 182     time = 0.07 s
+[539/864] LR_svmguide3_s4                  ggmm         converged  f =  4.7943149999e-01  it = 107     f_ev = 118     g_ev = 108     time = 0.05 s
+[540/864] LR_svmguide3_s4                  ggmm-k       converged  f =  4.7943150005e-01  it = 122     f_ev = 136     g_ev = 123     time = 0.06 s
+[541/864] LR_svmguide3_s4                  pgm          converged  f =  4.7943150109e-01  it = 109     f_ev = 150     g_ev = 110     time = 0.05 s
+[542/864] LR_svmguide3_s4                  pgm-k        converged  f =  4.8289660081e-01  it = 130     f_ev = 238     g_ev = 131     time = 0.07 s
+[543/864] LR_svmguide3_s4                  p+           converged  f =  5.0431332043e-01  it = 34      f_ev = 80      g_ev = 74      time = 0.03 s
+[544/864] LR_svmguide3_s4                  p+m          converged  f =  5.0443507630e-01  it = 129     f_ev = 362     g_ev = 310     time = 0.13 s
+[545/864] LR_svmguide3_s5                  ggmm         converged  f =  4.7781311514e-01  it = 152     f_ev = 170     g_ev = 153     time = 0.11 s
+[546/864] LR_svmguide3_s5                  ggmm-k       converged  f =  4.6974722010e-01  it = 164     f_ev = 191     g_ev = 165     time = 0.14 s
+[547/864] LR_svmguide3_s5                  pgm          converged  f =  4.7715791033e-01  it = 388     f_ev = 1048    g_ev = 389     time = 0.43 s
+[548/864] LR_svmguide3_s5                  pgm-k        converged  f =  4.7781311911e-01  it = 145     f_ev = 230     g_ev = 146     time = 0.13 s
+[549/864] LR_svmguide3_s5                  p+           converged  f =  5.0430031987e-01  it = 95      f_ev = 228     g_ev = 209     time = 0.14 s
+[550/864] LR_svmguide3_s5                  p+m          converged  f =  4.8012246176e-01  it = 185     f_ev = 484     g_ev = 427     time = 0.29 s
+[551/864] LR_svmguide3_s6                  ggmm         converged  f =  4.7054444644e-01  it = 357     f_ev = 423     g_ev = 358     time = 0.30 s
+[552/864] LR_svmguide3_s6                  ggmm-k       converged  f =  4.6915193090e-01  it = 317     f_ev = 415     g_ev = 318     time = 0.21 s
+[553/864] LR_svmguide3_s6                  pgm          converged  f =  4.5391474332e-01  it = 411     f_ev = 1102    g_ev = 412     time = 0.28 s
+[554/864] LR_svmguide3_s6                  pgm-k        converged  f =  4.5901150288e-01  it = 236     f_ev = 482     g_ev = 237     time = 0.14 s
+[555/864] LR_svmguide3_s6                  p+           converged  f =  4.8403332842e-01  it = 120     f_ev = 290     g_ev = 265     time = 0.11 s
+[556/864] LR_svmguide3_s6                  p+m          converged  f =  4.7038807497e-01  it = 602     f_ev = 1544    g_ev = 1374    time = 0.56 s
+[557/864] LR_svmguide3_s7                  ggmm         converged  f =  4.7662658075e-01  it = 117     f_ev = 141     g_ev = 118     time = 0.06 s
+[558/864] LR_svmguide3_s7                  ggmm-k       converged  f =  4.7662657428e-01  it = 150     f_ev = 194     g_ev = 151     time = 0.08 s
+[559/864] LR_svmguide3_s7                  pgm          converged  f =  4.5371442453e-01  it = 316     f_ev = 576     g_ev = 317     time = 0.18 s
+[560/864] LR_svmguide3_s7                  pgm-k        converged  f =  4.5371442107e-01  it = 197     f_ev = 349     g_ev = 198     time = 0.11 s
+[561/864] LR_svmguide3_s7                  p+           converged  f =  4.7722618155e-01  it = 392     f_ev = 897     g_ev = 840     time = 0.35 s
+[562/864] LR_svmguide3_s7                  p+m          converged  f =  4.6686629143e-01  it = 1242    f_ev = 3397    g_ev = 2940    time = 1.22 s
+[563/864] LR_svmguide3_s8                  ggmm         converged  f =  4.7608483711e-01  it = 236     f_ev = 286     g_ev = 237     time = 0.12 s
+[564/864] LR_svmguide3_s8                  ggmm-k       converged  f =  4.7608485155e-01  it = 241     f_ev = 298     g_ev = 242     time = 0.13 s
+[565/864] LR_svmguide3_s8                  pgm          converged  f =  4.4282476359e-01  it = 607     f_ev = 1444    g_ev = 608     time = 0.40 s
+[566/864] LR_svmguide3_s8                  pgm-k        converged  f =  4.5390174445e-01  it = 182     f_ev = 475     g_ev = 183     time = 0.13 s
+[567/864] LR_svmguide3_s8                  p+           converged  f =  4.6136374642e-01  it = 588     f_ev = 1325    g_ev = 1250    time = 0.52 s
+[568/864] LR_svmguide3_s8                  p+m          converged  f =  4.7681461116e-01  it = 797     f_ev = 2127    g_ev = 1860    time = 0.77 s
+[569/864] LR_a1a_s3                        ggmm         converged  f =  4.0725672932e-01  it = 40      f_ev = 42      g_ev = 41      time = 0.02 s
+[570/864] LR_a1a_s3                        ggmm-k       converged  f =  4.0725672932e-01  it = 40      f_ev = 43      g_ev = 41      time = 0.02 s
+[571/864] LR_a1a_s3                        pgm          converged  f =  4.0725672934e-01  it = 38      f_ev = 47      g_ev = 39      time = 0.02 s
+[572/864] LR_a1a_s3                        pgm-k        converged  f =  4.0725672931e-01  it = 32      f_ev = 37      g_ev = 33      time = 0.02 s
+[573/864] LR_a1a_s3                        p+           converged  f =  4.2418358163e-01  it = 28      f_ev = 65      g_ev = 60      time = 0.03 s
+[574/864] LR_a1a_s3                        p+m          converged  f =  4.2418358159e-01  it = 54      f_ev = 125     g_ev = 116     time = 0.06 s
+[575/864] LR_a1a_s4                        ggmm         converged  f =  3.8500030670e-01  it = 69      f_ev = 76      g_ev = 70      time = 0.04 s
+[576/864] LR_a1a_s4                        ggmm-k       converged  f =  3.8500030682e-01  it = 62      f_ev = 89      g_ev = 63      time = 0.04 s
+[577/864] LR_a1a_s4                        pgm          converged  f =  3.9492004181e-01  it = 30      f_ev = 40      g_ev = 31      time = 0.02 s
+[578/864] LR_a1a_s4                        pgm-k        converged  f =  3.9492004165e-01  it = 25      f_ev = 30      g_ev = 26      time = 0.01 s
+[579/864] LR_a1a_s4                        p+           converged  f =  4.2383498066e-01  it = 40      f_ev = 89      g_ev = 84      time = 0.04 s
+[580/864] LR_a1a_s4                        p+m          converged  f =  3.8500030670e-01  it = 68      f_ev = 183     g_ev = 159     time = 0.08 s
+[581/864] LR_a1a_s5                        ggmm         converged  f =  3.7780438806e-01  it = 76      f_ev = 86      g_ev = 77      time = 0.04 s
+[582/864] LR_a1a_s5                        ggmm-k       converged  f =  3.7780438806e-01  it = 76      f_ev = 91      g_ev = 77      time = 0.05 s
+[583/864] LR_a1a_s5                        pgm          converged  f =  3.7619530258e-01  it = 54      f_ev = 68      g_ev = 55      time = 0.03 s
+[584/864] LR_a1a_s5                        pgm-k        converged  f =  3.8184828922e-01  it = 41      f_ev = 52      g_ev = 42      time = 0.02 s
+[585/864] LR_a1a_s5                        p+           converged  f =  4.2142565344e-01  it = 44      f_ev = 97      g_ev = 92      time = 0.05 s
+[586/864] LR_a1a_s5                        p+m          converged  f =  3.8424374097e-01  it = 61      f_ev = 175     g_ev = 148     time = 0.07 s
+[587/864] LR_a1a_s6                        ggmm         converged  f =  3.6745512244e-01  it = 120     f_ev = 127     g_ev = 121     time = 0.07 s
+[588/864] LR_a1a_s6                        ggmm-k       converged  f =  3.6745512283e-01  it = 106     f_ev = 112     g_ev = 107     time = 0.06 s
+[589/864] LR_a1a_s6                        pgm          converged  f =  3.6769383514e-01  it = 70      f_ev = 109     g_ev = 71      time = 0.04 s
+[590/864] LR_a1a_s6                        pgm-k        converged  f =  3.6779752262e-01  it = 81      f_ev = 110     g_ev = 82      time = 0.05 s
+[591/864] LR_a1a_s6                        p+           converged  f =  4.6382525443e-01  it = 41      f_ev = 91      g_ev = 86      time = 0.04 s
+[592/864] LR_a1a_s6                        p+m          converged  f =  4.1822546251e-01  it = 56      f_ev = 173     g_ev = 142     time = 0.07 s
+[593/864] LR_a1a_s7                        ggmm         converged  f =  3.5966607447e-01  it = 107     f_ev = 113     g_ev = 108     time = 0.06 s
+[594/864] LR_a1a_s7                        ggmm-k       converged  f =  3.6656823063e-01  it = 94      f_ev = 101     g_ev = 95      time = 0.06 s
+[595/864] LR_a1a_s7                        pgm          converged  f =  3.6216852144e-01  it = 70      f_ev = 103     g_ev = 71      time = 0.04 s
+[596/864] LR_a1a_s7                        pgm-k        converged  f =  3.5966607447e-01  it = 60      f_ev = 74      g_ev = 61      time = 0.03 s
+[597/864] LR_a1a_s7                        p+           converged  f =  3.7535159800e-01  it = 122     f_ev = 302     g_ev = 272     time = 0.13 s
+[598/864] LR_a1a_s7                        p+m          converged  f =  3.8134492845e-01  it = 117     f_ev = 324     g_ev = 278     time = 0.13 s
+[599/864] LR_a1a_s8                        ggmm         converged  f =  3.6395278922e-01  it = 66      f_ev = 68      g_ev = 67      time = 0.04 s
+[600/864] LR_a1a_s8                        ggmm-k       converged  f =  3.6395278922e-01  it = 66      f_ev = 69      g_ev = 67      time = 0.04 s
+[601/864] LR_a1a_s8                        pgm          converged  f =  3.5474562805e-01  it = 95      f_ev = 143     g_ev = 96      time = 0.06 s
+[602/864] LR_a1a_s8                        pgm-k        converged  f =  3.5474562686e-01  it = 79      f_ev = 100     g_ev = 80      time = 0.04 s
+[603/864] LR_a1a_s8                        p+           converged  f =  3.8067052209e-01  it = 81      f_ev = 216     g_ev = 188     time = 0.09 s
+[604/864] LR_a1a_s8                        p+m          converged  f =  4.0774610544e-01  it = 72      f_ev = 208     g_ev = 175     time = 0.09 s
+[605/864] LR_germannumer_s3                ggmm         converged  f =  5.4428855059e-01  it = 21      f_ev = 23      g_ev = 22      time = 0.01 s
+[606/864] LR_germannumer_s3                ggmm-k       converged  f =  5.3319595273e-01  it = 43      f_ev = 54      g_ev = 44      time = 0.03 s
+[607/864] LR_germannumer_s3                pgm          converged  f =  5.3319595275e-01  it = 37      f_ev = 43      g_ev = 38      time = 0.02 s
+[608/864] LR_germannumer_s3                pgm-k        converged  f =  5.3319595271e-01  it = 21      f_ev = 25      g_ev = 22      time = 0.01 s
+[609/864] LR_germannumer_s3                p+           converged  f =  5.3644103242e-01  it = 31      f_ev = 88      g_ev = 75      time = 0.04 s
+[610/864] LR_germannumer_s3                p+m          converged  f =  5.4926990513e-01  it = 44      f_ev = 112     g_ev = 100     time = 0.04 s
+[611/864] LR_germannumer_s4                ggmm         converged  f =  5.2463700981e-01  it = 32      f_ev = 36      g_ev = 33      time = 0.02 s
+[612/864] LR_germannumer_s4                ggmm-k       converged  f =  5.2463700982e-01  it = 44      f_ev = 49      g_ev = 45      time = 0.02 s
+[613/864] LR_germannumer_s4                pgm          converged  f =  5.2463700983e-01  it = 57      f_ev = 73      g_ev = 58      time = 0.03 s
+[614/864] LR_germannumer_s4                pgm-k        converged  f =  5.2463700981e-01  it = 42      f_ev = 53      g_ev = 43      time = 0.02 s
+[615/864] LR_germannumer_s4                p+           converged  f =  5.4252168808e-01  it = 21      f_ev = 48      g_ev = 45      time = 0.02 s
+[616/864] LR_germannumer_s4                p+m          converged  f =  5.4252168809e-01  it = 43      f_ev = 116     g_ev = 101     time = 0.05 s
+[617/864] LR_germannumer_s5                ggmm         converged  f =  5.1847947464e-01  it = 39      f_ev = 42      g_ev = 40      time = 0.02 s
+[618/864] LR_germannumer_s5                ggmm-k       converged  f =  5.1847947471e-01  it = 40      f_ev = 42      g_ev = 41      time = 0.02 s
+[619/864] LR_germannumer_s5                pgm          converged  f =  4.9797273470e-01  it = 62      f_ev = 110     g_ev = 63      time = 0.04 s
+[620/864] LR_germannumer_s5                pgm-k        converged  f =  4.9797273463e-01  it = 65      f_ev = 78      g_ev = 66      time = 0.03 s
+[621/864] LR_germannumer_s5                p+           converged  f =  5.3717401162e-01  it = 31      f_ev = 74      g_ev = 68      time = 0.03 s
+[622/864] LR_germannumer_s5                p+m          converged  f =  5.3717401174e-01  it = 69      f_ev = 154     g_ev = 146     time = 0.07 s
+[623/864] LR_germannumer_s6                ggmm         converged  f =  5.0743221327e-01  it = 59      f_ev = 68      g_ev = 60      time = 0.03 s
+[624/864] LR_germannumer_s6                ggmm-k       converged  f =  5.0743221317e-01  it = 64      f_ev = 69      g_ev = 65      time = 0.03 s
+[625/864] LR_germannumer_s6                pgm          converged  f =  4.9436686211e-01  it = 99      f_ev = 153     g_ev = 100     time = 0.05 s
+[626/864] LR_germannumer_s6                pgm-k        converged  f =  4.9436686207e-01  it = 61      f_ev = 76      g_ev = 62      time = 0.03 s
+[627/864] LR_germannumer_s6                p+           converged  f =  5.3371380959e-01  it = 41      f_ev = 91      g_ev = 86      time = 0.04 s
+[628/864] LR_germannumer_s6                p+m          converged  f =  5.3738760745e-01  it = 59      f_ev = 161     g_ev = 139     time = 0.06 s
+[629/864] LR_germannumer_s7                ggmm         converged  f =  5.0014186252e-01  it = 58      f_ev = 65      g_ev = 59      time = 0.03 s
+[630/864] LR_germannumer_s7                ggmm-k       converged  f =  5.0014186249e-01  it = 67      f_ev = 75      g_ev = 68      time = 0.04 s
+[631/864] LR_germannumer_s7                pgm          converged  f =  5.0102189246e-01  it = 70      f_ev = 96      g_ev = 71      time = 0.04 s
+[632/864] LR_germannumer_s7                pgm-k        converged  f =  5.0306853350e-01  it = 49      f_ev = 61      g_ev = 50      time = 0.03 s
+[633/864] LR_germannumer_s7                p+           converged  f =  5.2370994731e-01  it = 44      f_ev = 101     g_ev = 94      time = 0.04 s
+[634/864] LR_germannumer_s7                p+m          converged  f =  5.8289501056e-01  it = 49      f_ev = 129     g_ev = 113     time = 0.05 s
+[635/864] LR_germannumer_s8                ggmm         converged  f =  4.8974076810e-01  it = 50      f_ev = 57      g_ev = 51      time = 0.03 s
+[636/864] LR_germannumer_s8                ggmm-k       converged  f =  4.8974076790e-01  it = 58      f_ev = 65      g_ev = 59      time = 0.03 s
+[637/864] LR_germannumer_s8                pgm          converged  f =  4.8974076816e-01  it = 204     f_ev = 376     g_ev = 205     time = 0.12 s
+[638/864] LR_germannumer_s8                pgm-k        converged  f =  4.8974076788e-01  it = 75      f_ev = 97      g_ev = 76      time = 0.04 s
+[639/864] LR_germannumer_s8                p+           converged  f =  5.0180862679e-01  it = 70      f_ev = 171     g_ev = 155     time = 0.07 s
+[640/864] LR_germannumer_s8                p+m          converged  f =  5.1991571119e-01  it = 49      f_ev = 127     g_ev = 112     time = 0.05 s
+[641/864] LR_sonar_s3                      ggmm         converged  f =  5.5401962620e-01  it = 27      f_ev = 31      g_ev = 28      time = 0.01 s
+[642/864] LR_sonar_s3                      ggmm-k       converged  f =  5.5401962620e-01  it = 30      f_ev = 34      g_ev = 31      time = 0.01 s
+[643/864] LR_sonar_s3                      pgm          converged  f =  5.5401962620e-01  it = 28      f_ev = 35      g_ev = 29      time = 0.01 s
+[644/864] LR_sonar_s3                      pgm-k        converged  f =  5.5401962620e-01  it = 32      f_ev = 44      g_ev = 33      time = 0.01 s
+[645/864] LR_sonar_s3                      p+           converged  f =  5.9281187461e-01  it = 8       f_ev = 16      g_ev = 17      time = 0.01 s
+[646/864] LR_sonar_s3                      p+m          converged  f =  5.9281187460e-01  it = 12      f_ev = 24      g_ev = 25      time = 0.01 s
+[647/864] LR_sonar_s4                      ggmm         converged  f =  5.3395325353e-01  it = 26      f_ev = 32      g_ev = 27      time = 0.01 s
+[648/864] LR_sonar_s4                      ggmm-k       converged  f =  5.3395325354e-01  it = 35      f_ev = 42      g_ev = 36      time = 0.01 s
+[649/864] LR_sonar_s4                      pgm          converged  f =  5.3487947147e-01  it = 76      f_ev = 126     g_ev = 77      time = 0.03 s
+[650/864] LR_sonar_s4                      pgm-k        converged  f =  5.3487947145e-01  it = 52      f_ev = 69      g_ev = 53      time = 0.02 s
+[651/864] LR_sonar_s4                      p+           converged  f =  5.4730564016e-01  it = 19      f_ev = 40      g_ev = 40      time = 0.01 s
+[652/864] LR_sonar_s4                      p+m          converged  f =  5.5615731649e-01  it = 31      f_ev = 68      g_ev = 66      time = 0.02 s
+[653/864] LR_sonar_s5                      ggmm         converged  f =  5.1245333843e-01  it = 34      f_ev = 36      g_ev = 35      time = 0.01 s
+[654/864] LR_sonar_s5                      ggmm-k       converged  f =  5.1245333844e-01  it = 36      f_ev = 38      g_ev = 37      time = 0.01 s
+[655/864] LR_sonar_s5                      pgm          converged  f =  5.0256235729e-01  it = 78      f_ev = 126     g_ev = 79      time = 0.03 s
+[656/864] LR_sonar_s5                      pgm-k        converged  f =  5.0256235727e-01  it = 35      f_ev = 46      g_ev = 36      time = 0.01 s
+[657/864] LR_sonar_s5                      p+           converged  f =  5.4517353648e-01  it = 25      f_ev = 52      g_ev = 52      time = 0.02 s
+[658/864] LR_sonar_s5                      p+m          converged  f =  5.4517353650e-01  it = 50      f_ev = 108     g_ev = 105     time = 0.03 s
+[659/864] LR_sonar_s6                      ggmm         converged  f =  4.8060187256e-01  it = 49      f_ev = 52      g_ev = 50      time = 0.02 s
+[660/864] LR_sonar_s6                      ggmm-k       converged  f =  4.8020100520e-01  it = 46      f_ev = 48      g_ev = 47      time = 0.02 s
+[661/864] LR_sonar_s6                      pgm          converged  f =  5.0665004464e-01  it = 261     f_ev = 1366    g_ev = 262     time = 0.18 s
+[662/864] LR_sonar_s6                      pgm-k        converged  f =  4.7359326930e-01  it = 43      f_ev = 51      g_ev = 44      time = 0.01 s
+[663/864] LR_sonar_s6                      p+           converged  f =  5.0665004451e-01  it = 31      f_ev = 66      g_ev = 65      time = 0.02 s
+[664/864] LR_sonar_s6                      p+m          converged  f =  5.0665004453e-01  it = 59      f_ev = 140     g_ev = 130     time = 0.04 s
+[665/864] LR_sonar_s7                      ggmm         converged  f =  4.7752314212e-01  it = 42      f_ev = 44      g_ev = 43      time = 0.02 s
+[666/864] LR_sonar_s7                      ggmm-k       converged  f =  4.7907207641e-01  it = 63      f_ev = 65      g_ev = 64      time = 0.02 s
+[667/864] LR_sonar_s7                      pgm          converged  f =  4.6926849533e-01  it = 58      f_ev = 72      g_ev = 59      time = 0.02 s
+[668/864] LR_sonar_s7                      pgm-k        converged  f =  4.9556877191e-01  it = 53      f_ev = 95      g_ev = 54      time = 0.02 s
+[669/864] LR_sonar_s7                      p+           converged  f =  5.0499477926e-01  it = 39      f_ev = 82      g_ev = 81      time = 0.02 s
+[670/864] LR_sonar_s7                      p+m          converged  f =  5.1427886313e-01  it = 57      f_ev = 134     g_ev = 125     time = 0.04 s
+[671/864] LR_sonar_s8                      ggmm         converged  f =  4.6235134309e-01  it = 66      f_ev = 68      g_ev = 67      time = 0.02 s
+[672/864] LR_sonar_s8                      ggmm-k       converged  f =  4.6235134307e-01  it = 65      f_ev = 67      g_ev = 66      time = 0.02 s
+[673/864] LR_sonar_s8                      pgm          converged  f =  4.6801159395e-01  it = 96      f_ev = 190     g_ev = 97      time = 0.04 s
+[674/864] LR_sonar_s8                      pgm-k        converged  f =  4.7168926273e-01  it = 78      f_ev = 102     g_ev = 79      time = 0.03 s
+[675/864] LR_sonar_s8                      p+           converged  f =  5.0277845862e-01  it = 66      f_ev = 147     g_ev = 140     time = 0.04 s
+[676/864] LR_sonar_s8                      p+m          converged  f =  5.0277845871e-01  it = 95      f_ev = 209     g_ev = 200     time = 0.06 s
+[677/864] LR_ionosphere_s3                 ggmm         converged  f =  4.4413047917e-01  it = 23      f_ev = 27      g_ev = 24      time = 0.01 s
+[678/864] LR_ionosphere_s3                 ggmm-k       converged  f =  4.4413047909e-01  it = 38      f_ev = 43      g_ev = 39      time = 0.02 s
+[679/864] LR_ionosphere_s3                 pgm          converged  f =  4.5799421137e-01  it = 52      f_ev = 87      g_ev = 53      time = 0.02 s
+[680/864] LR_ionosphere_s3                 pgm-k        converged  f =  4.4454526917e-01  it = 56      f_ev = 69      g_ev = 57      time = 0.02 s
+[681/864] LR_ionosphere_s3                 p+           converged  f =  5.1075756996e-01  it = 12      f_ev = 26      g_ev = 25      time = 0.01 s
+[682/864] LR_ionosphere_s3                 p+m          converged  f =  5.1075757000e-01  it = 22      f_ev = 54      g_ev = 49      time = 0.01 s
+[683/864] LR_ionosphere_s4                 ggmm         converged  f =  4.0970031004e-01  it = 38      f_ev = 43      g_ev = 39      time = 0.01 s
+[684/864] LR_ionosphere_s4                 ggmm-k       converged  f =  4.0970031002e-01  it = 45      f_ev = 53      g_ev = 46      time = 0.02 s
+[685/864] LR_ionosphere_s4                 pgm          converged  f =  4.0970031028e-01  it = 36      f_ev = 44      g_ev = 37      time = 0.01 s
+[686/864] LR_ionosphere_s4                 pgm-k        converged  f =  4.2427730463e-01  it = 48      f_ev = 62      g_ev = 49      time = 0.02 s
+[687/864] LR_ionosphere_s4                 p+           converged  f =  5.1041261695e-01  it = 14      f_ev = 30      g_ev = 29      time = 0.01 s
+[688/864] LR_ionosphere_s4                 p+m          converged  f =  5.1041261695e-01  it = 28      f_ev = 64      g_ev = 60      time = 0.02 s
+[689/864] LR_ionosphere_s5                 ggmm         converged  f =  3.9778140414e-01  it = 65      f_ev = 71      g_ev = 66      time = 0.02 s
+[690/864] LR_ionosphere_s5                 ggmm-k       converged  f =  3.9778140453e-01  it = 71      f_ev = 79      g_ev = 72      time = 0.03 s
+[691/864] LR_ionosphere_s5                 pgm          converged  f =  3.9342487727e-01  it = 47      f_ev = 61      g_ev = 48      time = 0.02 s
+[692/864] LR_ionosphere_s5                 pgm-k        converged  f =  3.9778140428e-01  it = 61      f_ev = 76      g_ev = 62      time = 0.02 s
+[693/864] LR_ionosphere_s5                 p+           converged  f =  4.2982401568e-01  it = 33      f_ev = 76      g_ev = 71      time = 0.02 s
+[694/864] LR_ionosphere_s5                 p+m          converged  f =  4.2982401560e-01  it = 62      f_ev = 148     g_ev = 136     time = 0.04 s
+[695/864] LR_ionosphere_s6                 ggmm         converged  f =  3.8248097307e-01  it = 54      f_ev = 55      g_ev = 55      time = 0.02 s
+[696/864] LR_ionosphere_s6                 ggmm-k       converged  f =  3.8248097307e-01  it = 54      f_ev = 55      g_ev = 55      time = 0.02 s
+[697/864] LR_ionosphere_s6                 pgm          converged  f =  3.8604566461e-01  it = 66      f_ev = 104     g_ev = 67      time = 0.03 s
+[698/864] LR_ionosphere_s6                 pgm-k        converged  f =  3.8248097352e-01  it = 50      f_ev = 57      g_ev = 51      time = 0.02 s
+[699/864] LR_ionosphere_s6                 p+           converged  f =  4.2338693542e-01  it = 26      f_ev = 54      g_ev = 53      time = 0.02 s
+[700/864] LR_ionosphere_s6                 p+m          converged  f =  4.0116855032e-01  it = 70      f_ev = 198     g_ev = 169     time = 0.05 s
+[701/864] LR_ionosphere_s7                 ggmm         converged  f =  3.7357813027e-01  it = 52      f_ev = 54      g_ev = 53      time = 0.02 s
+[702/864] LR_ionosphere_s7                 ggmm-k       converged  f =  3.7357812976e-01  it = 57      f_ev = 59      g_ev = 58      time = 0.02 s
+[703/864] LR_ionosphere_s7                 pgm          converged  f =  3.7646912933e-01  it = 146     f_ev = 195     g_ev = 147     time = 0.05 s
+[704/864] LR_ionosphere_s7                 pgm-k        converged  f =  3.7659895022e-01  it = 52      f_ev = 68      g_ev = 53      time = 0.02 s
+[705/864] LR_ionosphere_s7                 p+           converged  f =  4.2028870594e-01  it = 45      f_ev = 109     g_ev = 99      time = 0.03 s
+[706/864] LR_ionosphere_s7                 p+m          converged  f =  4.2028870652e-01  it = 72      f_ev = 193     g_ev = 168     time = 0.05 s
+[707/864] LR_ionosphere_s8                 ggmm         converged  f =  3.7136411479e-01  it = 59      f_ev = 62      g_ev = 60      time = 0.02 s
+[708/864] LR_ionosphere_s8                 ggmm-k       converged  f =  3.7136411479e-01  it = 59      f_ev = 64      g_ev = 60      time = 0.02 s
+[709/864] LR_ionosphere_s8                 pgm          converged  f =  3.6268512710e-01  it = 80      f_ev = 119     g_ev = 81      time = 0.03 s
+[710/864] LR_ionosphere_s8                 pgm-k        converged  f =  3.7015866373e-01  it = 54      f_ev = 66      g_ev = 55      time = 0.02 s
+[711/864] LR_ionosphere_s8                 p+           converged  f =  4.1668422458e-01  it = 54      f_ev = 131     g_ev = 119     time = 0.04 s
+[712/864] LR_ionosphere_s8                 p+m          converged  f =  3.9936058180e-01  it = 76      f_ev = 201     g_ev = 176     time = 0.05 s
+[713/864] LR_australian_s3                 ggmm         converged  f =  3.5972921789e-01  it = 27      f_ev = 36      g_ev = 28      time = 0.01 s
+[714/864] LR_australian_s3                 ggmm-k       converged  f =  3.5972921779e-01  it = 22      f_ev = 24      g_ev = 23      time = 0.01 s
+[715/864] LR_australian_s3                 pgm          converged  f =  3.5972921788e-01  it = 33      f_ev = 69      g_ev = 34      time = 0.02 s
+[716/864] LR_australian_s3                 pgm-k        converged  f =  3.5972921775e-01  it = 20      f_ev = 25      g_ev = 21      time = 0.01 s
+[717/864] LR_australian_s3                 p+           converged  f =  3.5972921775e-01  it = 11      f_ev = 23      g_ev = 23      time = 0.01 s
+[718/864] LR_australian_s3                 p+m          converged  f =  3.5972921792e-01  it = 14      f_ev = 33      g_ev = 31      time = 0.01 s
+[719/864] LR_australian_s4                 ggmm         converged  f =  3.4412766299e-01  it = 15      f_ev = 16      g_ev = 16      time = 0.01 s
+[720/864] LR_australian_s4                 ggmm-k       converged  f =  3.4412766299e-01  it = 15      f_ev = 16      g_ev = 16      time = 0.01 s
+[721/864] LR_australian_s4                 pgm          converged  f =  3.4412766291e-01  it = 15      f_ev = 16      g_ev = 16      time = 0.01 s
+[722/864] LR_australian_s4                 pgm-k        converged  f =  3.4412766291e-01  it = 15      f_ev = 16      g_ev = 16      time = 0.01 s
+[723/864] LR_australian_s4                 p+           converged  f =  3.4412766291e-01  it = 12      f_ev = 25      g_ev = 25      time = 0.01 s
+[724/864] LR_australian_s4                 p+m          converged  f =  3.4412766296e-01  it = 18      f_ev = 39      g_ev = 38      time = 0.01 s
+[725/864] LR_australian_s5                 ggmm         converged  f =  3.3763356113e-01  it = 37      f_ev = 40      g_ev = 38      time = 0.01 s
+[726/864] LR_australian_s5                 ggmm-k       converged  f =  3.3763356135e-01  it = 32      f_ev = 34      g_ev = 33      time = 0.01 s
+[727/864] LR_australian_s5                 pgm          converged  f =  3.3768603720e-01  it = 30      f_ev = 35      g_ev = 31      time = 0.01 s
+[728/864] LR_australian_s5                 pgm-k        converged  f =  3.3768603696e-01  it = 26      f_ev = 29      g_ev = 27      time = 0.01 s
+[729/864] LR_australian_s5                 p+           converged  f =  3.4404641141e-01  it = 20      f_ev = 41      g_ev = 41      time = 0.01 s
+[730/864] LR_australian_s5                 p+m          converged  f =  3.4404641142e-01  it = 29      f_ev = 67      g_ev = 63      time = 0.02 s
+[731/864] LR_australian_s6                 ggmm         converged  f =  3.3353045037e-01  it = 49      f_ev = 51      g_ev = 50      time = 0.02 s
+[732/864] LR_australian_s6                 ggmm-k       converged  f =  3.3353045037e-01  it = 49      f_ev = 51      g_ev = 50      time = 0.02 s
+[733/864] LR_australian_s6                 pgm          converged  f =  3.2635018703e-01  it = 209     f_ev = 364     g_ev = 210     time = 0.08 s
+[734/864] LR_australian_s6                 pgm-k        converged  f =  3.2635018198e-01  it = 116     f_ev = 156     g_ev = 117     time = 0.04 s
+[735/864] LR_australian_s6                 p+           converged  f =  3.4283378655e-01  it = 31      f_ev = 75      g_ev = 69      time = 0.02 s
+[736/864] LR_australian_s6                 p+m          converged  f =  3.3761993707e-01  it = 60      f_ev = 143     g_ev = 132     time = 0.04 s
+[737/864] LR_australian_s7                 ggmm         converged  f =  3.2549485366e-01  it = 105     f_ev = 110     g_ev = 106     time = 0.04 s
+[738/864] LR_australian_s7                 ggmm-k       converged  f =  3.3037762794e-01  it = 69      f_ev = 75      g_ev = 70      time = 0.03 s
+[739/864] LR_australian_s7                 pgm          converged  f =  3.2515339293e-01  it = 230     f_ev = 464     g_ev = 231     time = 0.10 s
+[740/864] LR_australian_s7                 pgm-k        converged  f =  3.3037762877e-01  it = 72      f_ev = 91      g_ev = 73      time = 0.03 s
+[741/864] LR_australian_s7                 p+           converged  f =  3.4367832972e-01  it = 25      f_ev = 53      g_ev = 52      time = 0.02 s
+[742/864] LR_australian_s7                 p+m          converged  f =  3.4367833048e-01  it = 43      f_ev = 95      g_ev = 91      time = 0.03 s
+[743/864] LR_australian_s8                 ggmm         converged  f =  3.2405117575e-01  it = 93      f_ev = 96      g_ev = 94      time = 0.04 s
+[744/864] LR_australian_s8                 ggmm-k       converged  f =  3.2405117575e-01  it = 93      f_ev = 96      g_ev = 94      time = 0.04 s
+[745/864] LR_australian_s8                 pgm          converged  f =  3.2405118223e-01  it = 222     f_ev = 460     g_ev = 223     time = 0.10 s
+[746/864] LR_australian_s8                 pgm-k        converged  f =  3.2405117720e-01  it = 126     f_ev = 194     g_ev = 127     time = 0.05 s
+[747/864] LR_australian_s8                 p+           converged  f =  3.2829547962e-01  it = 61      f_ev = 147     g_ev = 135     time = 0.04 s
+[748/864] LR_australian_s8                 p+m          converged  f =  3.2829548771e-01  it = 114     f_ev = 253     g_ev = 241     time = 0.07 s
+[749/864] LR_diabetes_s3                   ggmm         converged  f =  5.0245409164e-01  it = 34      f_ev = 35      g_ev = 35      time = 0.01 s
+[750/864] LR_diabetes_s3                   ggmm-k       converged  f =  5.0245409164e-01  it = 34      f_ev = 35      g_ev = 35      time = 0.01 s
+[751/864] LR_diabetes_s3                   pgm          converged  f =  5.0245409169e-01  it = 34      f_ev = 45      g_ev = 35      time = 0.01 s
+[752/864] LR_diabetes_s3                   pgm-k        converged  f =  5.0245409165e-01  it = 29      f_ev = 34      g_ev = 30      time = 0.01 s
+[753/864] LR_diabetes_s3                   p+           converged  f =  5.2682282124e-01  it = 22      f_ev = 55      g_ev = 50      time = 0.02 s
+[754/864] LR_diabetes_s3                   p+m          converged  f =  5.2682282119e-01  it = 43      f_ev = 105     g_ev = 96      time = 0.03 s
+[755/864] LR_diabetes_s4                   ggmm         converged  f =  4.7813878764e-01  it = 36      f_ev = 38      g_ev = 37      time = 0.01 s
+[756/864] LR_diabetes_s4                   ggmm-k       converged  f =  4.7813878746e-01  it = 40      f_ev = 42      g_ev = 41      time = 0.02 s
+[757/864] LR_diabetes_s4                   pgm          converged  f =  4.7813878752e-01  it = 56      f_ev = 73      g_ev = 57      time = 0.02 s
+[758/864] LR_diabetes_s4                   pgm-k        converged  f =  4.9014869347e-01  it = 42      f_ev = 60      g_ev = 43      time = 0.02 s
+[759/864] LR_diabetes_s4                   p+           converged  f =  5.1265569886e-01  it = 40      f_ev = 116     g_ev = 98      time = 0.03 s
+[760/864] LR_diabetes_s4                   p+m          converged  f =  5.1548564812e-01  it = 57      f_ev = 132     g_ev = 123     time = 0.04 s
+[761/864] LR_diabetes_s5                   ggmm         converged  f =  4.7434063556e-01  it = 53      f_ev = 54      g_ev = 54      time = 0.02 s
+[762/864] LR_diabetes_s5                   ggmm-k       converged  f =  4.7434063556e-01  it = 53      f_ev = 54      g_ev = 54      time = 0.02 s
+[763/864] LR_diabetes_s5                   pgm          converged  f =  4.7434063565e-01  it = 49      f_ev = 64      g_ev = 50      time = 0.02 s
+[764/864] LR_diabetes_s5                   pgm-k        converged  f =  4.7434063549e-01  it = 43      f_ev = 49      g_ev = 44      time = 0.02 s
+[765/864] LR_diabetes_s5                   p+           converged  f =  5.0067084196e-01  it = 50      f_ev = 120     g_ev = 110     time = 0.04 s
+[766/864] LR_diabetes_s5                   p+m          converged  f =  5.0067084195e-01  it = 72      f_ev = 178     g_ev = 161     time = 0.05 s
+[767/864] LR_diabetes_s6                   ggmm         converged  f =  4.7264358857e-01  it = 62      f_ev = 63      g_ev = 63      time = 0.02 s
+[768/864] LR_diabetes_s6                   ggmm-k       converged  f =  4.7264358857e-01  it = 62      f_ev = 63      g_ev = 63      time = 0.02 s
+[769/864] LR_diabetes_s6                   pgm          converged  f =  4.7264358866e-01  it = 73      f_ev = 121     g_ev = 74      time = 0.03 s
+[770/864] LR_diabetes_s6                   pgm-k        converged  f =  4.7264358868e-01  it = 40      f_ev = 49      g_ev = 41      time = 0.01 s
+[771/864] LR_diabetes_s6                   p+           converged  f =  4.7635352093e-01  it = 47      f_ev = 114     g_ev = 104     time = 0.03 s
+[772/864] LR_diabetes_s6                   p+m          converged  f =  4.7635352102e-01  it = 91      f_ev = 236     g_ev = 209     time = 0.06 s
+[773/864] LR_diabetes_s7                   ggmm         converged  f =  4.7113704895e-01  it = 82      f_ev = 86      g_ev = 83      time = 0.03 s
+[774/864] LR_diabetes_s7                   ggmm-k       converged  f =  4.7113704895e-01  it = 82      f_ev = 86      g_ev = 83      time = 0.03 s
+[775/864] LR_diabetes_s7                   pgm          converged  f =  4.7113704906e-01  it = 39      f_ev = 43      g_ev = 40      time = 0.01 s
+[776/864] LR_diabetes_s7                   pgm-k        converged  f =  4.7113704891e-01  it = 46      f_ev = 53      g_ev = 47      time = 0.02 s
+[777/864] LR_diabetes_s7                   p+           converged  f =  4.7113704892e-01  it = 59      f_ev = 136     g_ev = 127     time = 0.04 s
+[778/864] LR_diabetes_s7                   p+m          converged  f =  4.7113704901e-01  it = 82      f_ev = 212     g_ev = 188     time = 0.06 s
+[779/864] LR_diabetes_s8                   ggmm         converged  f =  4.7112346553e-01  it = 70      f_ev = 72      g_ev = 71      time = 0.03 s
+[780/864] LR_diabetes_s8                   ggmm-k       converged  f =  4.7112346553e-01  it = 70      f_ev = 72      g_ev = 71      time = 0.03 s
+[781/864] LR_diabetes_s8                   pgm          converged  f =  4.7112346525e-01  it = 51      f_ev = 54      g_ev = 52      time = 0.02 s
+[782/864] LR_diabetes_s8                   pgm-k        converged  f =  4.7112346525e-01  it = 51      f_ev = 54      g_ev = 52      time = 0.02 s
+[783/864] LR_diabetes_s8                   p+           converged  f =  4.7112346533e-01  it = 28      f_ev = 60      g_ev = 58      time = 0.02 s
+[784/864] LR_diabetes_s8                   p+m          converged  f =  4.7112346537e-01  it = 59      f_ev = 166     g_ev = 142     time = 0.04 s
+[785/864] LR_breast-cancer_s3              ggmm         converged  f =  1.6085927894e-01  it = 25      f_ev = 27      g_ev = 26      time = 0.01 s
+[786/864] LR_breast-cancer_s3              ggmm-k       converged  f =  1.6085928067e-01  it = 29      f_ev = 32      g_ev = 30      time = 0.02 s
+[787/864] LR_breast-cancer_s3              pgm          converged  f =  1.5155289259e-01  it = 88      f_ev = 159     g_ev = 89      time = 0.05 s
+[788/864] LR_breast-cancer_s3              pgm-k        converged  f =  1.5155289217e-01  it = 97      f_ev = 134     g_ev = 98      time = 0.03 s
+[789/864] LR_breast-cancer_s3              p+           converged  f =  1.9216077833e-01  it = 14      f_ev = 31      g_ev = 30      time = 0.01 s
+[790/864] LR_breast-cancer_s3              p+m          converged  f =  1.9216077989e-01  it = 16      f_ev = 41      g_ev = 37      time = 0.01 s
+[791/864] LR_breast-cancer_s4              ggmm         converged  f =  1.2092169420e-01  it = 41      f_ev = 43      g_ev = 42      time = 0.01 s
+[792/864] LR_breast-cancer_s4              ggmm-k       converged  f =  1.2092169387e-01  it = 51      f_ev = 53      g_ev = 52      time = 0.02 s
+[793/864] LR_breast-cancer_s4              pgm          converged  f =  1.2092169448e-01  it = 36      f_ev = 46      g_ev = 37      time = 0.01 s
+[794/864] LR_breast-cancer_s4              pgm-k        converged  f =  1.2092169555e-01  it = 36      f_ev = 48      g_ev = 37      time = 0.01 s
+[795/864] LR_breast-cancer_s4              p+           converged  f =  1.9033330894e-01  it = 15      f_ev = 31      g_ev = 31      time = 0.01 s
+[796/864] LR_breast-cancer_s4              p+m          converged  f =  1.9033330950e-01  it = 20      f_ev = 41      g_ev = 41      time = 0.01 s
+[797/864] LR_breast-cancer_s5              ggmm         converged  f =  1.1452600402e-01  it = 37      f_ev = 38      g_ev = 38      time = 0.01 s
+[798/864] LR_breast-cancer_s5              ggmm-k       converged  f =  1.1452600402e-01  it = 37      f_ev = 38      g_ev = 38      time = 0.01 s
+[799/864] LR_breast-cancer_s5              pgm          converged  f =  1.1452600440e-01  it = 36      f_ev = 41      g_ev = 37      time = 0.01 s
+[800/864] LR_breast-cancer_s5              pgm-k        converged  f =  1.1452600406e-01  it = 38      f_ev = 41      g_ev = 39      time = 0.01 s
+[801/864] LR_breast-cancer_s5              p+           converged  f =  1.8855328477e-01  it = 18      f_ev = 38      g_ev = 37      time = 0.01 s
+[802/864] LR_breast-cancer_s5              p+m          converged  f =  1.8855328536e-01  it = 23      f_ev = 52      g_ev = 49      time = 0.01 s
+[803/864] LR_breast-cancer_s6              ggmm         converged  f =  1.1142014817e-01  it = 36      f_ev = 37      g_ev = 37      time = 0.01 s
+[804/864] LR_w1a_s7                        pgm          converged  f =  2.7572422320e-01  it = 5614    f_ev = 67247   g_ev = 5615    time = 19.08 s
+[805/864] LR_breast-cancer_s6              ggmm-k       converged  f =  1.1142014817e-01  it = 36      f_ev = 37      g_ev = 37      time = 0.01 s
+[806/864] LR_breast-cancer_s6              pgm          converged  f =  1.1142014961e-01  it = 47      f_ev = 55      g_ev = 48      time = 0.01 s
+[807/864] LR_breast-cancer_s6              pgm-k        converged  f =  1.1142014808e-01  it = 47      f_ev = 56      g_ev = 48      time = 0.02 s
+[808/864] LR_breast-cancer_s6              p+           converged  f =  1.8773434332e-01  it = 18      f_ev = 38      g_ev = 37      time = 0.01 s
+[809/864] LR_breast-cancer_s7              ggmm         converged  f =  1.0972807297e-01  it = 36      f_ev = 38      g_ev = 37      time = 0.01 s
+[810/864] LR_breast-cancer_s6              p+m          converged  f =  1.8773434476e-01  it = 27      f_ev = 58      g_ev = 56      time = 0.02 s
+[811/864] LR_breast-cancer_s7              pgm          converged  f =  1.0972807430e-01  it = 33      f_ev = 37      g_ev = 34      time = 0.01 s
+[812/864] LR_breast-cancer_s7              ggmm-k       converged  f =  1.0972807297e-01  it = 36      f_ev = 38      g_ev = 37      time = 0.01 s
+[813/864] LR_breast-cancer_s7              p+           converged  f =  1.4660094038e-01  it = 15      f_ev = 32      g_ev = 31      time = 0.01 s
+[814/864] LR_breast-cancer_s7              pgm-k        converged  f =  1.0972807200e-01  it = 32      f_ev = 36      g_ev = 33      time = 0.01 s
+[815/864] LR_breast-cancer_s7              p+m          converged  f =  1.4660094064e-01  it = 23      f_ev = 50      g_ev = 48      time = 0.01 s
+[816/864] LR_breast-cancer_s8              ggmm         converged  f =  1.0930152359e-01  it = 37      f_ev = 38      g_ev = 38      time = 0.01 s
+[817/864] LR_breast-cancer_s8              ggmm-k       converged  f =  1.0930152359e-01  it = 37      f_ev = 38      g_ev = 38      time = 0.01 s
+[818/864] LR_breast-cancer_s8              pgm          converged  f =  1.0884549606e-01  it = 48      f_ev = 51      g_ev = 49      time = 0.01 s
+[819/864] LR_breast-cancer_s8              p+           converged  f =  1.4552389153e-01  it = 17      f_ev = 36      g_ev = 35      time = 0.01 s
+[820/864] LR_breast-cancer_s8              pgm-k        converged  f =  1.0884549606e-01  it = 48      f_ev = 52      g_ev = 49      time = 0.01 s
+[821/864] LR_heart_s3                      ggmm         converged  f =  4.2387449015e-01  it = 15      f_ev = 16      g_ev = 16      time = 0.01 s
+[822/864] LR_breast-cancer_s8              p+m          converged  f =  1.4552389161e-01  it = 26      f_ev = 56      g_ev = 54      time = 0.01 s
+[823/864] LR_heart_s3                      ggmm-k       converged  f =  4.2387449015e-01  it = 15      f_ev = 16      g_ev = 16      time = 0.01 s
+[824/864] LR_heart_s3                      pgm-k        converged  f =  4.2387449008e-01  it = 14      f_ev = 16      g_ev = 15      time = 0.00 s
+[825/864] LR_heart_s3                      pgm          converged  f =  4.2387449010e-01  it = 18      f_ev = 24      g_ev = 19      time = 0.01 s
+[826/864] LR_heart_s3                      p+           converged  f =  4.6624204912e-01  it = 9       f_ev = 20      g_ev = 19      time = 0.01 s
+[827/864] LR_heart_s3                      p+m          converged  f =  4.6624204914e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.01 s
+[828/864] LR_heart_s4                      ggmm         converged  f =  4.0714133417e-01  it = 85      f_ev = 89      g_ev = 86      time = 0.03 s
+[829/864] LR_heart_s4                      ggmm-k       converged  f =  4.0714133420e-01  it = 83      f_ev = 87      g_ev = 84      time = 0.03 s
+[830/864] LR_heart_s4                      pgm-k        converged  f =  4.0714133417e-01  it = 20      f_ev = 24      g_ev = 21      time = 0.01 s
+[831/864] LR_heart_s4                      p+           converged  f =  4.6483097035e-01  it = 10      f_ev = 22      g_ev = 21      time = 0.01 s
+[832/864] LR_heart_s4                      pgm          converged  f =  4.0714133429e-01  it = 69      f_ev = 115     g_ev = 70      time = 0.02 s
+[833/864] LR_heart_s5                      ggmm         converged  f =  3.9397634208e-01  it = 22      f_ev = 24      g_ev = 23      time = 0.01 s
+[834/864] LR_heart_s4                      p+m          converged  f =  4.6483097034e-01  it = 13      f_ev = 28      g_ev = 27      time = 0.01 s
+[835/864] LR_heart_s5                      ggmm-k       converged  f =  3.9397634211e-01  it = 27      f_ev = 30      g_ev = 28      time = 0.01 s
+[836/864] LR_heart_s5                      pgm-k        converged  f =  3.9397634205e-01  it = 46      f_ev = 52      g_ev = 47      time = 0.01 s
+[837/864] LR_heart_s5                      p+           converged  f =  4.3683150009e-01  it = 12      f_ev = 28      g_ev = 26      time = 0.01 s
+[838/864] LR_heart_s5                      pgm          converged  f =  3.9397634218e-01  it = 54      f_ev = 84      g_ev = 55      time = 0.03 s
+[839/864] LR_heart_s5                      p+m          converged  f =  4.3683150011e-01  it = 18      f_ev = 40      g_ev = 38      time = 0.01 s
+[840/864] LR_heart_s6                      ggmm-k       converged  f =  3.8008222360e-01  it = 44      f_ev = 49      g_ev = 45      time = 0.01 s
+[841/864] LR_heart_s6                      ggmm         converged  f =  3.8008222359e-01  it = 48      f_ev = 54      g_ev = 49      time = 0.03 s
+[842/864] LR_heart_s6                      pgm          converged  f =  3.8008222369e-01  it = 28      f_ev = 51      g_ev = 29      time = 0.01 s
+[843/864] LR_heart_s6                      pgm-k        converged  f =  3.8008222355e-01  it = 21      f_ev = 25      g_ev = 22      time = 0.01 s
+[844/864] LR_heart_s6                      p+           converged  f =  3.8008222360e-01  it = 24      f_ev = 58      g_ev = 53      time = 0.01 s
+[845/864] LR_heart_s7                      ggmm         converged  f =  3.7181559422e-01  it = 18      f_ev = 19      g_ev = 19      time = 0.01 s
+[846/864] LR_heart_s7                      ggmm-k       converged  f =  3.7181559422e-01  it = 18      f_ev = 19      g_ev = 19      time = 0.01 s
+[847/864] LR_heart_s6                      p+m          converged  f =  3.8008222360e-01  it = 35      f_ev = 94      g_ev = 82      time = 0.04 s
+[848/864] LR_heart_s7                      pgm          converged  f =  3.7307428721e-01  it = 109     f_ev = 187     g_ev = 110     time = 0.04 s
+[849/864] LR_heart_s7                      p+           converged  f =  3.7923369695e-01  it = 17      f_ev = 36      g_ev = 35      time = 0.01 s
+[850/864] LR_heart_s7                      pgm-k        converged  f =  3.7307428704e-01  it = 68      f_ev = 83      g_ev = 69      time = 0.03 s
+[851/864] LR_heart_s7                      p+m          converged  f =  3.7923369729e-01  it = 26      f_ev = 56      g_ev = 54      time = 0.01 s
+[852/864] LR_heart_s8                      ggmm         converged  f =  3.6515017052e-01  it = 25      f_ev = 26      g_ev = 26      time = 0.01 s
+[853/864] LR_heart_s8                      ggmm-k       converged  f =  3.6515017052e-01  it = 25      f_ev = 26      g_ev = 26      time = 0.01 s
+[854/864] LR_heart_s8                      pgm-k        converged  f =  3.6439389495e-01  it = 81      f_ev = 98      g_ev = 82      time = 0.02 s
+[855/864] LR_heart_s8                      p+           converged  f =  3.7083734043e-01  it = 13      f_ev = 30      g_ev = 28      time = 0.01 s
+[856/864] LR_heart_s8                      p+m          converged  f =  3.7083734037e-01  it = 21      f_ev = 46      g_ev = 44      time = 0.01 s
+[857/864] LR_heart_s8                      pgm          converged  f =  3.6439389491e-01  it = 158     f_ev = 230     g_ev = 159     time = 0.07 s
+[858/864] LR_w1a_s8                        pgm          converged  f =  2.6284497847e-01  it = 5263    f_ev = 62492   g_ev = 5264    time = 18.68 s
+[859/864] LR_mushrooms_s5                  pgm          converged  f =  1.3690715931e-01  it = 10916   f_ev = 142051  g_ev = 10917   time = 99.90 s
+[860/864] LR_colon-cancer_s6               pgm-k        converged  f =  3.6061677016e-03  it = 58776   f_ev = 127757  g_ev = 58777   time = 92.65 s
+[861/864] LR_mushrooms_s3                  pgm          converged  f =  1.6616000849e-01  it = 12900   f_ev = 170853  g_ev = 12901   time = 120.52 s
+[862/864] LR_real-sim_s8                   pgm-k        converged  f =  3.9094412469e-01  it = 5774    f_ev = 37819   g_ev = 5775    time = 451.23 s
+[863/864] LR_real-sim_s7                   pgm-k        max_time   f =  4.1195219588e-01  it = 7306    f_ev = 40486   g_ev = 7307    time = 600.12 s
+[864/864] LR_real-sim_s8                   pgm          max_time   f =  3.9102633204e-01  it = 4772    f_ev = 46779   g_ev = 4773    time = 600.04 s

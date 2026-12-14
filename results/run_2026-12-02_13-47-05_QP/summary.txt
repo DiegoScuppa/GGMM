@@ -1,0 +1,35 @@
+Instances: 300 (300 with all the solvers)
+
+Termination    converged    max_time    max_iter  small_step       error
+ggmm                 300           0           0           0           0
+ggmm-k               300           0           0           0           0
+pgm                  291           9           0           0           0
+pgm-k                300           0           0           0           0
+p+                   300           0           0           0           0
+p+m                  300           0           0           0           0
+
+Shifted geometric means relative to ggmm (failures = 2 x max on the instance; shifts {'time': 0.1, 'iters': 10, 'inner_iters': 10, 'f_evals': 10, 'g_evals': 10, 'evals': 10})
+solver               time        iters  inner_iters      f_evals      g_evals        evals
+ggmm                1.000        1.000        1.000        1.000        1.000        1.000
+ggmm-k              0.733        0.755        0.660        0.661        0.756        0.696
+pgm                11.693        8.891       30.594       30.457        8.843       22.914
+pgm-k               3.221        3.141        4.013        4.007        3.134        3.713
+p+                  0.689        0.502        0.333        0.640        1.003        0.774
+p+m                 0.947        0.853        0.619        1.202        1.801        1.430
+
+Final f: mean and max relative gap (f - f_best) / max(|f_best|, 1e-12), instances with f better / worse than ggmm (relative tolerance 1e-6)
+solver          mean gap     max gap   better    worse
+ggmm              5.83%      96.54%        0        0
+ggmm-k            4.28%      79.07%      106       78
+pgm              10.79%      96.54%       84      177
+pgm-k             5.94%      71.13%      123      151
+p+               22.88%      97.28%       21      270
+p+m              21.87%      96.70%       25      267
+
+Fraction of wins (tau = 1 in the profiles)
+time        ggmm 0.06  ggmm-k 0.35  pgm 0.00  pgm-k 0.08  p+ 0.48  p+m 0.03
+iters       ggmm 0.04  ggmm-k 0.20  pgm 0.00  pgm-k 0.03  p+ 0.74  p+m 0.01
+f_evals     ggmm 0.07  ggmm-k 0.45  pgm 0.00  pgm-k 0.05  p+ 0.45  p+m 0.00
+g_evals     ggmm 0.15  ggmm-k 0.61  pgm 0.00  pgm-k 0.09  p+ 0.17  p+m 0.00
+evals       ggmm 0.10  ggmm-k 0.54  pgm 0.00  pgm-k 0.07  p+ 0.30  p+m 0.00
+f_val       ggmm 0.25  ggmm-k 0.35  pgm 0.07  pgm-k 0.29  p+ 0.02  p+m 0.02
